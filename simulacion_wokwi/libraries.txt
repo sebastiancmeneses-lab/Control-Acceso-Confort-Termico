@@ -1,0 +1,7 @@
+# Librerias para Wokwi
+Keypad
+LiquidCrystal
+MFRC522
+DHT sensor library
+Adafruit Unified Sensor
+AsyncTaskLib
