@@ -1,0 +1,8 @@
+{
+  "name": "Sensor Hall",
+  "author": "Proyecto ARQ",
+  "pins": ["VCC", "OUT", "GND", "", "", ""],
+  "controls": [
+    { "id": "iman", "label": "Iman presente (1 = puerta cerrada)", "type": "range", "min": 0, "max": 1, "step": 1 }
+  ]
+}
