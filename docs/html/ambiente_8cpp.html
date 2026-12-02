@@ -1,0 +1,460 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Referencia del archivo firmware/acceso_confort/ambiente.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - RFID, clave, PMV y ventilacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a class="el" href="dir_1e9a161b12b4d4d56e2d72b53e0f20c4.html">acceso_confort</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funciones</a> &#124;
+<a href="#var-members">Variables</a>  </div>
+  <div class="headertitle"><div class="title">Referencia del archivo ambiente.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>PMV estimado y ventilacion personalizada por perfil y ocupacion.  
+<a href="#details">Más...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="ambiente_8h_source.html">ambiente.h</a>&quot;</code><br />
+<code>#include &lt;DHT.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="config_8h_source.html">config.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="pmv_8h_source.html">pmv.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="reloj_8h_source.html">reloj.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="usuarios_8h_source.html">usuarios.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependencias incluidas en ambiente.cpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="ambiente_8cpp__incl.svg" width="411" height="271"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="ambiente_8cpp_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:a4b7ea6433b47464de24232975b2ecb17" id="r_a4b7ea6433b47464de24232975b2ecb17"><td class="memItemLeft" align="right" valign="top"><a id="a4b7ea6433b47464de24232975b2ecb17" name="a4b7ea6433b47464de24232975b2ecb17"></a>
+static DHT&#160;</td><td class="memItemRight" valign="bottom"><b>dht</b> (<a class="el" href="config_8h.html#a1edcf36250b3ad22c3d8a62390c4968c">PIN_DHT</a>, <a class="el" href="config_8h.html#a8150d425fbcb339f12eee8e230883574">TIPO_DHT</a>)</td></tr>
+<tr class="memdesc:a4b7ea6433b47464de24232975b2ecb17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sensor de temperatura y humedad. <br /></td></tr>
+<tr class="separator:a4b7ea6433b47464de24232975b2ecb17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a49a7fe75f67724c0a3cb9e50afdf9c5b" id="r_a49a7fe75f67724c0a3cb9e50afdf9c5b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#a49a7fe75f67724c0a3cb9e50afdf9c5b">rele</a> (bool encender)</td></tr>
+<tr class="memdesc:a49a7fe75f67724c0a3cb9e50afdf9c5b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Activa o desactiva el rele respetando la polaridad del modulo.  <br /></td></tr>
+<tr class="separator:a49a7fe75f67724c0a3cb9e50afdf9c5b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae91286f9b1616b058d7f8c6ca732e5db" id="r_ae91286f9b1616b058d7f8c6ca732e5db"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#ae91286f9b1616b058d7f8c6ca732e5db">ambienteIniciar</a> ()</td></tr>
+<tr class="memdesc:ae91286f9b1616b058d7f8c6ca732e5db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fija el rele apagado, habilita su pin e inicia el DHT.  <br /></td></tr>
+<tr class="separator:ae91286f9b1616b058d7f8c6ca732e5db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6160af8ed50228cc0672ee8e09195254" id="r_a6160af8ed50228cc0672ee8e09195254"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#a6160af8ed50228cc0672ee8e09195254">ambienteLeerDht</a> ()</td></tr>
+<tr class="memdesc:a6160af8ed50228cc0672ee8e09195254"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea: DHT.  <br /></td></tr>
+<tr class="separator:a6160af8ed50228cc0672ee8e09195254"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1bccd0f76229f24f616925d75916ffa2" id="r_a1bccd0f76229f24f616925d75916ffa2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#a1bccd0f76229f24f616925d75916ffa2">ambienteLeerAnalogos</a> ()</td></tr>
+<tr class="memdesc:a1bccd0f76229f24f616925d75916ffa2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea: luz y temperatura radiante.  <br /></td></tr>
+<tr class="separator:a1bccd0f76229f24f616925d75916ffa2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af5fe88f94d4ee3162db8d23d92b3d1a0" id="r_af5fe88f94d4ee3162db8d23d92b3d1a0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#af5fe88f94d4ee3162db8d23d92b3d1a0">ambientePresencia</a> (uint8_t i, bool esta)</td></tr>
+<tr class="memdesc:af5fe88f94d4ee3162db8d23d92b3d1a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Marca si el usuario <code>i</code> esta dentro.  <br /></td></tr>
+<tr class="separator:af5fe88f94d4ee3162db8d23d92b3d1a0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7a89541e8e0a9c82894098256c4b68c" id="r_af7a89541e8e0a9c82894098256c4b68c"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structAmbiente.html">Ambiente</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#af7a89541e8e0a9c82894098256c4b68c">ambiente</a> ()</td></tr>
+<tr class="separator:af7a89541e8e0a9c82894098256c4b68c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74c5728cb4b02bd390b015f2e47ded1e" id="r_a74c5728cb4b02bd390b015f2e47ded1e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#a74c5728cb4b02bd390b015f2e47ded1e">ambienteControlar</a> ()</td></tr>
+<tr class="memdesc:a74c5728cb4b02bd390b015f2e47ded1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea: PMV y ventilador.  <br /></td></tr>
+<tr class="separator:a74c5728cb4b02bd390b015f2e47ded1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a7743391d7e8e5312c381d04848b453dd" id="r_a7743391d7e8e5312c381d04848b453dd"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structAmbiente.html">Ambiente</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#a7743391d7e8e5312c381d04848b453dd">amb</a> = {0, 0, 0, 0, 0, 0, false, false}</td></tr>
+<tr class="memdesc:a7743391d7e8e5312c381d04848b453dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Estado ambiental actual.  <br /></td></tr>
+<tr class="separator:a7743391d7e8e5312c381d04848b453dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adfba0f6544f2c8da88f4ecfd7e44ac55" id="r_adfba0f6544f2c8da88f4ecfd7e44ac55"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#adfba0f6544f2c8da88f4ecfd7e44ac55">dentro</a> [<a class="el" href="usuarios_8h.html#afd946bc9f8ad730840a32317a3ce22cd">NUM_USUARIOS</a>] = {false, false, false}</td></tr>
+<tr class="memdesc:adfba0f6544f2c8da88f4ecfd7e44ac55"><td class="mdescLeft">&#160;</td><td class="mdescRight">Presencia por usuario.  <br /></td></tr>
+<tr class="separator:adfba0f6544f2c8da88f4ecfd7e44ac55"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acc05bfa27c9912129109396c64633ad4" id="r_acc05bfa27c9912129109396c64633ad4"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structTemporizador.html">Temporizador</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#acc05bfa27c9912129109396c64633ad4">minimoRele</a></td></tr>
+<tr class="memdesc:acc05bfa27c9912129109396c64633ad4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tiempo minimo entre cambios del rele.  <br /></td></tr>
+<tr class="separator:acc05bfa27c9912129109396c64633ad4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1da8ddcbda77777abc80aa62b421cdd1" id="r_a1da8ddcbda77777abc80aa62b421cdd1"><td class="memItemLeft" align="right" valign="top">static uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="ambiente_8cpp.html#a1da8ddcbda77777abc80aa62b421cdd1">fallosDht</a> = 0</td></tr>
+<tr class="memdesc:a1da8ddcbda77777abc80aa62b421cdd1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lecturas consecutivas fallidas del DHT.  <br /></td></tr>
+<tr class="separator:a1da8ddcbda77777abc80aa62b421cdd1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>PMV estimado y ventilacion personalizada por perfil y ocupacion. </p>
+<p>El PMV de control se calcula con aire en calma (0,1 m/s): representa la necesidad de ventilar y no cambia al encender el ventilador, lo que evita que el propio actuador provoque oscilaciones. </p>
+
+<p class="definition">Definición en el archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+</div><h2 class="groupheader">Documentación de funciones</h2>
+<a id="af7a89541e8e0a9c82894098256c4b68c" name="af7a89541e8e0a9c82894098256c4b68c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7a89541e8e0a9c82894098256c4b68c">&#9670;&#160;</a></span>ambiente()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="structAmbiente.html">Ambiente</a> &amp; ambiente </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Devuelve</dt><dd>Estado ambiental actual. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00062">62</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="ambiente_8cpp_af7a89541e8e0a9c82894098256c4b68c_icgraph.svg" width="251" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a74c5728cb4b02bd390b015f2e47ded1e" name="a74c5728cb4b02bd390b015f2e47ded1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74c5728cb4b02bd390b015f2e47ded1e">&#9670;&#160;</a></span>ambienteControlar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ambienteControlar </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea: PMV y ventilador. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00064">64</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="ambiente_8cpp_a74c5728cb4b02bd390b015f2e47ded1e_cgraph.svg" width="372" height="234"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae91286f9b1616b058d7f8c6ca732e5db" name="ae91286f9b1616b058d7f8c6ca732e5db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae91286f9b1616b058d7f8c6ca732e5db">&#9670;&#160;</a></span>ambienteIniciar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ambienteIniciar </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fija el rele apagado, habilita su pin e inicia el DHT. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00028">28</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="ambiente_8cpp_ae91286f9b1616b058d7f8c6ca732e5db_cgraph.svg" width="226" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="ambiente_8cpp_ae91286f9b1616b058d7f8c6ca732e5db_icgraph.svg" width="242" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a1bccd0f76229f24f616925d75916ffa2" name="a1bccd0f76229f24f616925d75916ffa2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1bccd0f76229f24f616925d75916ffa2">&#9670;&#160;</a></span>ambienteLeerAnalogos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ambienteLeerAnalogos </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea: luz y temperatura radiante. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00048">48</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+
+</div>
+</div>
+<a id="a6160af8ed50228cc0672ee8e09195254" name="a6160af8ed50228cc0672ee8e09195254"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6160af8ed50228cc0672ee8e09195254">&#9670;&#160;</a></span>ambienteLeerDht()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ambienteLeerDht </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea: DHT. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00034">34</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="ambiente_8cpp_a6160af8ed50228cc0672ee8e09195254_cgraph.svg" width="236" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="af5fe88f94d4ee3162db8d23d92b3d1a0" name="af5fe88f94d4ee3162db8d23d92b3d1a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5fe88f94d4ee3162db8d23d92b3d1a0">&#9670;&#160;</a></span>ambientePresencia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ambientePresencia </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>i</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>esta</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Marca si el usuario <code>i</code> esta dentro. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00061">61</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="ambiente_8cpp_af5fe88f94d4ee3162db8d23d92b3d1a0_icgraph.svg" width="598" height="135"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a49a7fe75f67724c0a3cb9e50afdf9c5b" name="a49a7fe75f67724c0a3cb9e50afdf9c5b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a49a7fe75f67724c0a3cb9e50afdf9c5b">&#9670;&#160;</a></span>rele()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void rele </td>
+          <td>(</td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>encender</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Activa o desactiva el rele respetando la polaridad del modulo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00023">23</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="ambiente_8cpp_a49a7fe75f67724c0a3cb9e50afdf9c5b_icgraph.svg" width="250" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">Documentación de variables</h2>
+<a id="a7743391d7e8e5312c381d04848b453dd" name="a7743391d7e8e5312c381d04848b453dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7743391d7e8e5312c381d04848b453dd">&#9670;&#160;</a></span>amb</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structAmbiente.html">Ambiente</a> amb = {0, 0, 0, 0, 0, 0, false, false}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Estado ambiental actual. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00017">17</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+
+</div>
+</div>
+<a id="adfba0f6544f2c8da88f4ecfd7e44ac55" name="adfba0f6544f2c8da88f4ecfd7e44ac55"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adfba0f6544f2c8da88f4ecfd7e44ac55">&#9670;&#160;</a></span>dentro</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool dentro[<a class="el" href="usuarios_8h.html#afd946bc9f8ad730840a32317a3ce22cd">NUM_USUARIOS</a>] = {false, false, false}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Presencia por usuario. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00018">18</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+
+</div>
+</div>
+<a id="a1da8ddcbda77777abc80aa62b421cdd1" name="a1da8ddcbda77777abc80aa62b421cdd1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1da8ddcbda77777abc80aa62b421cdd1">&#9670;&#160;</a></span>fallosDht</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t fallosDht = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Lecturas consecutivas fallidas del DHT. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00020">20</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+
+</div>
+</div>
+<a id="acc05bfa27c9912129109396c64633ad4" name="acc05bfa27c9912129109396c64633ad4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc05bfa27c9912129109396c64633ad4">&#9670;&#160;</a></span>minimoRele</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structTemporizador.html">Temporizador</a> minimoRele</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tiempo minimo entre cambios del rele. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="ambiente_8cpp_source.html#l00019">19</a> del archivo <a class="el" href="ambiente_8cpp_source.html">ambiente.cpp</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

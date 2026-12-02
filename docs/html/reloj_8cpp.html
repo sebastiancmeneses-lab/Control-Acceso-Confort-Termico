@@ -1,0 +1,258 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Referencia del archivo firmware/acceso_confort/reloj.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - RFID, clave, PMV y ventilacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a class="el" href="dir_1e9a161b12b4d4d56e2d72b53e0f20c4.html">acceso_confort</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funciones</a> &#124;
+<a href="#var-members">Variables</a>  </div>
+  <div class="headertitle"><div class="title">Referencia del archivo reloj.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementacion del reloj por millis().  
+<a href="#details">Más...</a></p>
+<div class="textblock"><code>#include &quot;<a class="el" href="reloj_8h_source.html">reloj.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependencias incluidas en reloj.cpp:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="reloj_8cpp__incl.svg" width="194" height="198"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="reloj_8cpp_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:a536ac0c327c87325e11eb581cc7381df" id="r_a536ac0c327c87325e11eb581cc7381df"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="reloj_8cpp.html#a536ac0c327c87325e11eb581cc7381df">relojAjustar</a> (unsigned int minutosDelDia)</td></tr>
+<tr class="memdesc:a536ac0c327c87325e11eb581cc7381df"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ajusta la hora.  <br /></td></tr>
+<tr class="separator:a536ac0c327c87325e11eb581cc7381df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c745572664718c15f7fbb17568402f8" id="r_a1c745572664718c15f7fbb17568402f8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="reloj_8cpp.html#a1c745572664718c15f7fbb17568402f8">relojActualizar</a> ()</td></tr>
+<tr class="memdesc:a1c745572664718c15f7fbb17568402f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Acumula los segundos transcurridos; llamar con frecuencia.  <br /></td></tr>
+<tr class="separator:a1c745572664718c15f7fbb17568402f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6b3bfb3cf59e8b02c49a1db45ced9434" id="r_a6b3bfb3cf59e8b02c49a1db45ced9434"><td class="memItemLeft" align="right" valign="top">unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="reloj_8cpp.html#a6b3bfb3cf59e8b02c49a1db45ced9434">relojMinutos</a> ()</td></tr>
+<tr class="separator:a6b3bfb3cf59e8b02c49a1db45ced9434"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a0dae016a35ebef707007b8098af199ad" id="r_a0dae016a35ebef707007b8098af199ad"><td class="memItemLeft" align="right" valign="top">static unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="reloj_8cpp.html#a0dae016a35ebef707007b8098af199ad">segundosDia</a> = 8UL * 3600</td></tr>
+<tr class="memdesc:a0dae016a35ebef707007b8098af199ad"><td class="mdescLeft">&#160;</td><td class="mdescRight">Segundos desde las 00:00 (inicia 08:00)  <br /></td></tr>
+<tr class="separator:a0dae016a35ebef707007b8098af199ad"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa6fea9ce86ed0f309c7790bc597149f2" id="r_aa6fea9ce86ed0f309c7790bc597149f2"><td class="memItemLeft" align="right" valign="top">static unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="reloj_8cpp.html#aa6fea9ce86ed0f309c7790bc597149f2">marca</a> = 0</td></tr>
+<tr class="memdesc:aa6fea9ce86ed0f309c7790bc597149f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ultimo instante contado de millis()  <br /></td></tr>
+<tr class="separator:aa6fea9ce86ed0f309c7790bc597149f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Implementacion del reloj por millis(). </p>
+
+<p class="definition">Definición en el archivo <a class="el" href="reloj_8cpp_source.html">reloj.cpp</a>.</p>
+</div><h2 class="groupheader">Documentación de funciones</h2>
+<a id="a1c745572664718c15f7fbb17568402f8" name="a1c745572664718c15f7fbb17568402f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c745572664718c15f7fbb17568402f8">&#9670;&#160;</a></span>relojActualizar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void relojActualizar </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Acumula los segundos transcurridos; llamar con frecuencia. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="reloj_8cpp_source.html#l00012">12</a> del archivo <a class="el" href="reloj_8cpp_source.html">reloj.cpp</a>.</p>
+
+</div>
+</div>
+<a id="a536ac0c327c87325e11eb581cc7381df" name="a536ac0c327c87325e11eb581cc7381df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a536ac0c327c87325e11eb581cc7381df">&#9670;&#160;</a></span>relojAjustar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void relojAjustar </td>
+          <td>(</td>
+          <td class="paramtype">unsigned int&#160;</td>
+          <td class="paramname"><em>minutosDelDia</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ajusta la hora. </p>
+<dl class="params"><dt>Parámetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">minutosDelDia</td><td>0..1439. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definición en la línea <a class="el" href="reloj_8cpp_source.html#l00007">7</a> del archivo <a class="el" href="reloj_8cpp_source.html">reloj.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="reloj_8cpp_a536ac0c327c87325e11eb581cc7381df_icgraph.svg" width="406" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6b3bfb3cf59e8b02c49a1db45ced9434" name="a6b3bfb3cf59e8b02c49a1db45ced9434"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b3bfb3cf59e8b02c49a1db45ced9434">&#9670;&#160;</a></span>relojMinutos()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned int relojMinutos </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Devuelve</dt><dd>Minutos transcurridos desde las 00:00. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="reloj_8cpp_source.html#l00019">19</a> del archivo <a class="el" href="reloj_8cpp_source.html">reloj.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="reloj_8cpp_a6b3bfb3cf59e8b02c49a1db45ced9434_icgraph.svg" width="428" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">Documentación de variables</h2>
+<a id="aa6fea9ce86ed0f309c7790bc597149f2" name="aa6fea9ce86ed0f309c7790bc597149f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6fea9ce86ed0f309c7790bc597149f2">&#9670;&#160;</a></span>marca</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned long marca = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ultimo instante contado de millis() </p>
+
+<p class="definition">Definición en la línea <a class="el" href="reloj_8cpp_source.html#l00005">5</a> del archivo <a class="el" href="reloj_8cpp_source.html">reloj.cpp</a>.</p>
+
+</div>
+</div>
+<a id="a0dae016a35ebef707007b8098af199ad" name="a0dae016a35ebef707007b8098af199ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0dae016a35ebef707007b8098af199ad">&#9670;&#160;</a></span>segundosDia</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsigned long segundosDia = 8UL * 3600</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Segundos desde las 00:00 (inicia 08:00) </p>
+
+<p class="definition">Definición en la línea <a class="el" href="reloj_8cpp_source.html#l00004">4</a> del archivo <a class="el" href="reloj_8cpp_source.html">reloj.cpp</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

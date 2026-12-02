@@ -1,0 +1,9 @@
+<map id="firmware/acceso_confort/usuarios.h" name="firmware/acceso_confort/usuarios.h">
+<area shape="rect" id="Node000001" title="Usuarios, perfiles, horarios y contrasenas persistentes en EEPROM." alt="" coords="212,5,395,45"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html" title=" " alt="" coords="5,93,188,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="246,53,143,96,141,91,244,48"/>
+<area shape="rect" id="Node000003" href="$ambiente_8cpp.html" title="PMV estimado y ventilacion personalizada por perfil y ocupacion." alt="" coords="212,93,395,133"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="306,59,306,93,301,93,301,59"/>
+<area shape="rect" id="Node000004" href="$usuarios_8cpp.html" title="Gestion de usuarios y EEPROM." alt="" coords="419,93,601,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="362,48,466,91,464,96,360,53"/>
+</map>

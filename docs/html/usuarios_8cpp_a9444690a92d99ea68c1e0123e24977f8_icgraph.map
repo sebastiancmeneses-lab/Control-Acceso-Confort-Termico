@@ -1,0 +1,16 @@
+<map id="usuario" name="usuario">
+<area shape="rect" id="Node000001" title=" " alt="" coords="351,104,421,129"/>
+<area shape="rect" id="Node000002" href="$ambiente_8cpp.html#a74c5728cb4b02bd390b015f2e47ded1e" title="Tarea: PMV y ventilador." alt="" coords="159,5,303,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="363,96,335,69,301,44,277,33,280,28,304,40,338,65,366,92"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#ae90be72bd1876328a29eaa1d0dd6875e" title="Reacciona a una tarjeta leida segun el estado: registro, asignacion o acceso." alt="" coords="169,55,292,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="336,104,271,83,272,78,338,99"/>
+<area shape="rect" id="Node000005" href="$acceso__confort_8ino.html#ae254b2ab066de754468d37cdb4f942c9" title="Tarea (200 ms): arma las dos lineas de la LCD segun el estado." alt="" coords="177,104,285,129"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="337,119,285,119,285,114,337,114"/>
+<area shape="rect" id="Node000006" href="$acceso__confort_8ino.html#a2fbef092d4af63fd0e2b913a60d68f49" title="Tarea (10 ms): lee el teclado y actua segun el estado de la FSM." alt="" coords="5,180,111,205"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="338,134,303,143,111,185,110,180,302,138,337,129"/>
+<area shape="rect" id="Node000007" href="$acceso__confort_8ino.html#ab79e2e2f7d07aa3f06ba84ad17a1ee3d" title="Procesa una tecla dentro del menu de administrador." alt="" coords="183,205,279,231"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="364,141,336,165,304,188,266,208,264,203,301,184,333,161,360,137"/>
+<area shape="rect" id="Node000004" href="$acceso__confort_8ino.html#a962527199e1a144cb05ae59712a2f846" title="Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s." alt="" coords="10,55,106,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="155,70,106,70,106,65,155,65"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="169,212,110,203,111,198,169,206"/>
+</map>

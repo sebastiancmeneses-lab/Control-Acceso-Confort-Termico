@@ -1,0 +1,7 @@
+<map id="usuarioCambiarPin" name="usuarioCambiarPin">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,151,31"/>
+<area shape="rect" id="Node000002" href="$usuarios_8cpp.html#a62edd57d40b70dcb1874144e90c28193" title="Escribe los usuarios en EEPROM (solo bytes que cambian)." alt="" coords="199,5,328,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,15,185,15,185,21,151,21"/>
+<area shape="rect" id="Node000003" href="$usuarios_8cpp.html#a0da9116d77aaf54242ea5b3c063c23a5" title=" " alt="" coords="376,5,481,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="328,15,362,15,362,21,328,21"/>
+</map>

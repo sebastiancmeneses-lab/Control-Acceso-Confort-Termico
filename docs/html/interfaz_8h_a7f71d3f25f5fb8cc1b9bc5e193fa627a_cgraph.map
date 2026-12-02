@@ -1,0 +1,5 @@
+<map id="interfazIniciar" name="interfazIniciar">
+<area shape="rect" id="Node000001" title="Inicia la LCD y configura los pines del LED y del buzzer." alt="" coords="5,5,117,31"/>
+<area shape="rect" id="Node000002" href="$interfaz_8cpp.html#a3365eddba83d004db359a0a33482d254" title="Pantalla 16x2." alt="" coords="165,5,207,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="118,15,151,15,151,21,118,21"/>
+</map>

@@ -1,0 +1,12 @@
+<map id="usuariosIniciar" name="usuariosIniciar">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,123,31"/>
+<area shape="rect" id="Node000002" href="$usuarios_8cpp.html#a0da9116d77aaf54242ea5b3c063c23a5" title=" " alt="" coords="559,31,664,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,11,297,4,404,6,511,15,557,25,556,30,510,21,404,12,297,10,123,16"/>
+<area shape="rect" id="Node000003" href="$usuarios_8cpp.html#a137b7dfef4923a741d4cdab49c9cf785" title="Asigna una tarjeta a un puesto y restablece su clave inicial." alt="" coords="171,31,333,56"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="123,23,158,28,157,33,123,29"/>
+<area shape="rect" id="Node000004" href="$usuarios_8cpp.html#adc0b58750a7819a4d3399176eeb0d0c0" title=" " alt="" coords="389,31,503,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="333,41,375,41,375,46,333,46"/>
+<area shape="rect" id="Node000005" href="$usuarios_8cpp.html#a62edd57d40b70dcb1874144e90c28193" title="Escribe los usuarios en EEPROM (solo bytes que cambian)." alt="" coords="381,80,511,105"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="303,53,382,74,381,79,302,59"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="488,77,554,58,556,63,490,83"/>
+</map>

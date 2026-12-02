@@ -1,0 +1,7 @@
+<map id="denegar" name="denegar">
+<area shape="rect" id="Node000001" title="Denegacion que no cuenta como intento (horario, tarjeta inactiva)." alt="" coords="320,5,395,31"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#ae90be72bd1876328a29eaa1d0dd6875e" title="Reacciona a una tarjeta leida segun el estado: registro, asignacion o acceso." alt="" coords="149,5,272,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="306,21,272,21,272,15,306,15"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#a962527199e1a144cb05ae59712a2f846" title="Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s." alt="" coords="5,5,101,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="136,21,102,21,102,15,136,15"/>
+</map>

@@ -1,0 +1,12 @@
+<map id="firmware/acceso_confort/usuarios.cpp" name="firmware/acceso_confort/usuarios.cpp">
+<area shape="rect" id="Node000001" title="Gestion de usuarios y EEPROM." alt="" coords="15,5,197,45"/>
+<area shape="rect" id="Node000002" href="$usuarios_8h.html" title="Usuarios, perfiles, horarios y contrasenas persistentes en EEPROM." alt="" coords="5,93,95,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="95,47,68,84,64,80,90,44"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="119,93,208,119"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="122,44,149,80,145,84,118,47"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="8,240,92,265"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="50,120,41,167,41,198,46,226,41,227,36,198,35,166,44,119"/>
+<area shape="rect" id="Node000004" href="$config_8h.html" title="Pines, tiempos y opciones de hardware. Es el unico archivo que cambia entre la simulacion y el montaj..." alt="" coords="51,167,124,192"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="59,118,77,153,73,156,54,120"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="84,194,65,229,60,227,79,191"/>
+</map>
