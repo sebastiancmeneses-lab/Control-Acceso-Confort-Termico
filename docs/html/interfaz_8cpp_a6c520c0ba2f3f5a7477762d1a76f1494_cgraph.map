@@ -1,0 +1,9 @@
+<map id="interfazSenal" name="interfazSenal">
+<area shape="rect" id="Node000001" title="Selecciona el patron de LED y buzzer." alt="" coords="5,31,113,56"/>
+<area shape="rect" id="Node000002" href="$interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a" title="Tarea: actualiza parpadeos y pitidos." alt="" coords="161,31,349,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,41,148,41,148,46,113,46"/>
+<area shape="rect" id="Node000003" href="$interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805" title="Fija el color del LED RGB (0 a 255 por canal)." alt="" coords="403,5,457,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="343,28,389,21,389,26,344,33"/>
+<area shape="rect" id="Node000004" href="$interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727" title="Emite un tono con tone() o lo detiene con 0; evita reiniciarlo si no cambia." alt="" coords="397,55,463,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="348,53,384,58,383,64,347,59"/>
+</map>

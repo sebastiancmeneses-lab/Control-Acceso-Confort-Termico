@@ -1,0 +1,5 @@
+<map id="interfazLinea" name="interfazLinea">
+<area shape="rect" id="Node000001" title="Escribe una linea completa; solo toca la LCD si el texto cambia." alt="" coords="5,5,112,31"/>
+<area shape="rect" id="Node000002" href="$interfaz_8cpp.html#a3365eddba83d004db359a0a33482d254" title="Pantalla 16x2." alt="" coords="160,5,201,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="112,15,146,15,146,21,112,21"/>
+</map>

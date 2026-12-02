@@ -1,0 +1,5 @@
+<map id="ambienteIniciar" name="ambienteIniciar">
+<area shape="rect" id="Node000001" title="Fija el rele apagado, habilita su pin e inicia el DHT." alt="" coords="112,5,236,31"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#a4fc01d736fe50cf5b977f755b675f11d" title="Inicializa perifericos, carga usuarios, configura la FSM y arranca las tareas." alt="" coords="5,5,64,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,21,64,21,64,15,99,15"/>
+</map>

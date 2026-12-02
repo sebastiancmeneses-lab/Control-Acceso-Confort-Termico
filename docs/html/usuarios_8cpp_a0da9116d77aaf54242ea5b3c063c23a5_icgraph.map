@@ -1,0 +1,24 @@
+<map id="sumaControl" name="sumaControl">
+<area shape="rect" id="Node000001" title=" " alt="" coords="708,130,813,155"/>
+<area shape="rect" id="Node000002" href="$usuarios_8cpp.html#a62edd57d40b70dcb1874144e90c28193" title="Escribe los usuarios en EEPROM (solo bytes que cambian)." alt="" coords="531,79,660,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="704,128,637,107,638,102,706,123"/>
+<area shape="rect" id="Node000008" href="$usuarios_8cpp.html#a951975a32f1fdccd581175d7a82a05cc" title=" " alt="" coords="152,178,269,203"/>
+<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="694,151,270,188,269,183,694,145"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#a2fbef092d4af63fd0e2b913a60d68f49" title="Tarea (10 ms): lee el teclado y actua segun el estado de la FSM." alt="" coords="158,30,263,55"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="568,71,529,42,482,19,451,13,420,9,357,11,299,20,251,32,250,27,298,15,356,6,420,4,452,7,484,14,532,38,571,67"/>
+<area shape="rect" id="Node000004" href="$acceso__confort_8ino.html#ab79e2e2f7d07aa3f06ba84ad17a1ee3d" title="Procesa una tecla dentro del menu de administrador." alt="" coords="353,30,449,55"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="531,78,449,57,450,52,532,73"/>
+<area shape="rect" id="Node000005" href="$usuarios_8cpp.html#a137b7dfef4923a741d4cdab49c9cf785" title="Asigna una tarjeta a un puesto y restablece su clave inicial." alt="" coords="320,128,483,154"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="532,110,453,131,452,126,531,105"/>
+<area shape="rect" id="Node000010" href="$usuarios_8cpp.html#a526838221454c366c5c2bd2b8331bcaa" title=" " alt="" coords="329,79,474,104"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="517,94,474,94,474,89,517,89"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="339,45,264,45,264,40,339,40"/>
+<area shape="rect" id="Node000006" href="$acceso__confort_8ino.html#ae90be72bd1876328a29eaa1d0dd6875e" title="Reacciona a una tarjeta leida segun el estado: registro, asignacion o acceso." alt="" coords="149,128,272,154"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="306,144,272,144,272,138,306,138"/>
+<area shape="poly" id="edge8_Node000005_Node000008" title=" " alt="" coords="339,160,262,180,260,175,338,155"/>
+<area shape="rect" id="Node000007" href="$acceso__confort_8ino.html#a962527199e1a144cb05ae59712a2f846" title="Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s." alt="" coords="5,128,101,154"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="136,144,102,144,102,138,136,138"/>
+<area shape="rect" id="Node000009" href="$acceso__confort_8ino.html#a4fc01d736fe50cf5b977f755b675f11d" title="Inicializa perifericos, carga usuarios, configura la FSM y arranca las tareas." alt="" coords="24,178,83,203"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="138,193,83,193,83,188,138,188"/>
+<area shape="poly" id="edge11_Node000010_Node000003" title=" " alt="" coords="338,78,260,58,262,53,339,73"/>
+</map>

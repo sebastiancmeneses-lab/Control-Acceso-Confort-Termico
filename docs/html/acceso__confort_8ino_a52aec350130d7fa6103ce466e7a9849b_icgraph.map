@@ -1,0 +1,12 @@
+<map id="avisar" name="avisar">
+<area shape="rect" id="Node000001" title="Muestra un mensaje breve (1,5 s) en la segunda linea de la LCD." alt="" coords="329,56,392,81"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#ae90be72bd1876328a29eaa1d0dd6875e" title="Reacciona a una tarjeta leida segun el estado: registro, asignacion o acceso." alt="" coords="159,5,281,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="315,55,255,33,257,28,317,50"/>
+<area shape="rect" id="Node000004" href="$acceso__confort_8ino.html#a2fbef092d4af63fd0e2b913a60d68f49" title="Tarea (10 ms): lee el teclado y actua segun el estado de la FSM." alt="" coords="5,81,111,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="316,75,111,92,111,87,315,70"/>
+<area shape="rect" id="Node000005" href="$acceso__confort_8ino.html#ab79e2e2f7d07aa3f06ba84ad17a1ee3d" title="Procesa una tecla dentro del menu de administrador." alt="" coords="172,107,268,132"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="317,87,257,109,255,104,315,82"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#a962527199e1a144cb05ae59712a2f846" title="Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s." alt="" coords="10,5,106,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="145,21,106,21,106,15,145,15"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="158,112,111,105,111,100,159,107"/>
+</map>

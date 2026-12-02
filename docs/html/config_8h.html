@@ -1,0 +1,1059 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Referencia del archivo firmware/acceso_confort/config.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - RFID, clave, PMV y ventilacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a class="el" href="dir_1e9a161b12b4d4d56e2d72b53e0f20c4.html">acceso_confort</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#define-members">defines</a> &#124;
+<a href="#var-members">Variables</a>  </div>
+  <div class="headertitle"><div class="title">Referencia del archivo config.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Pines, tiempos y opciones de hardware. Es el unico archivo que cambia entre la simulacion y el montaje fisico.  
+<a href="#details">Más...</a></p>
+<div class="textblock"><code>#include &lt;Arduino.h&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependencias incluidas en config.h:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="config_8h__incl.svg" width="194" height="124"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Gráfico de los archivos que directa o indirectamente incluyen a este archivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="config_8h__dep__incl.svg" width="659" height="227"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="config_8h_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="define-members" name="define-members"></a>
+defines</h2></td></tr>
+<tr class="memitem:a3c556c07b9c341ebc322d8d2d740bbc5" id="r_a3c556c07b9c341ebc322d8d2d740bbc5"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a3c556c07b9c341ebc322d8d2d740bbc5">SIMULACION_WOKWI</a>&#160;&#160;&#160;0</td></tr>
+<tr class="separator:a3c556c07b9c341ebc322d8d2d740bbc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c047511a80925fd5cc47faeef1069f1" id="r_a9c047511a80925fd5cc47faeef1069f1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a9c047511a80925fd5cc47faeef1069f1">BORRAR_EEPROM</a>&#160;&#160;&#160;0</td></tr>
+<tr class="separator:a9c047511a80925fd5cc47faeef1069f1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7aed993be463a82ffb925f2f98d03250" id="r_a7aed993be463a82ffb925f2f98d03250"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a7aed993be463a82ffb925f2f98d03250">USAR_NTC</a>&#160;&#160;&#160;0</td></tr>
+<tr class="separator:a7aed993be463a82ffb925f2f98d03250"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8150d425fbcb339f12eee8e230883574" id="r_a8150d425fbcb339f12eee8e230883574"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a8150d425fbcb339f12eee8e230883574">TIPO_DHT</a>&#160;&#160;&#160;DHT11</td></tr>
+<tr class="memdesc:a8150d425fbcb339f12eee8e230883574"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sensor real del curso.  <br /></td></tr>
+<tr class="separator:a8150d425fbcb339f12eee8e230883574"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7fbdb996872e5b4e7e13e2862278468" id="r_ae7fbdb996872e5b4e7e13e2862278468"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#ae7fbdb996872e5b4e7e13e2862278468">RELE_NIVEL_ON</a>&#160;&#160;&#160;HIGH</td></tr>
+<tr class="memdesc:ae7fbdb996872e5b4e7e13e2862278468"><td class="mdescLeft">&#160;</td><td class="mdescRight">Modulo HW-482.  <br /></td></tr>
+<tr class="separator:ae7fbdb996872e5b4e7e13e2862278468"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a76f5e1e908e5ac83a7d9ec8253e02f" id="r_a5a76f5e1e908e5ac83a7d9ec8253e02f"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a5a76f5e1e908e5ac83a7d9ec8253e02f">HALL_PUERTA_CERRADA</a>&#160;&#160;&#160;LOW</td></tr>
+<tr class="memdesc:a5a76f5e1e908e5ac83a7d9ec8253e02f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Solo se usa si HALL_ANALOGICO es 0.  <br /></td></tr>
+<tr class="separator:a5a76f5e1e908e5ac83a7d9ec8253e02f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a43304fed43ad861bfe2435df431d6619" id="r_a43304fed43ad861bfe2435df431d6619"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a43304fed43ad861bfe2435df431d6619">HALL_ANALOGICO</a>&#160;&#160;&#160;1</td></tr>
+<tr class="memdesc:a43304fed43ad861bfe2435df431d6619"><td class="mdescLeft">&#160;</td><td class="mdescRight">Modulo HW-509 leido por su salida AO.  <br /></td></tr>
+<tr class="separator:a43304fed43ad861bfe2435df431d6619"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a366703ad26728fe153b9408e3c1e15bf" id="r_a366703ad26728fe153b9408e3c1e15bf"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a366703ad26728fe153b9408e3c1e15bf">RGB_ANODO_COMUN</a>&#160;&#160;&#160;0</td></tr>
+<tr class="memdesc:a366703ad26728fe153b9408e3c1e15bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Verificar con el modulo RGB real.  <br /></td></tr>
+<tr class="separator:a366703ad26728fe153b9408e3c1e15bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17b89721e18a34610929bbe8ffce6cde" id="r_a17b89721e18a34610929bbe8ffce6cde"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a17b89721e18a34610929bbe8ffce6cde">LUZ_INVERTIDA</a>&#160;&#160;&#160;1</td></tr>
+<tr class="memdesc:a17b89721e18a34610929bbe8ffce6cde"><td class="mdescLeft">&#160;</td><td class="mdescRight">1: la lectura sube cuando hay menos luz  <br /></td></tr>
+<tr class="separator:a17b89721e18a34610929bbe8ffce6cde"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:ab42c733f4f893db4a7afb94cb40f1d80" id="r_ab42c733f4f893db4a7afb94cb40f1d80"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#ab42c733f4f893db4a7afb94cb40f1d80">MAX_INTENTOS</a> = 3</td></tr>
+<tr class="memdesc:ab42c733f4f893db4a7afb94cb40f1d80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fallos permitidos antes del bloqueo.  <br /></td></tr>
+<tr class="separator:ab42c733f4f893db4a7afb94cb40f1d80"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a775a81ba55177cea973ea2c5df64a4c6" id="r_a775a81ba55177cea973ea2c5df64a4c6"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a775a81ba55177cea973ea2c5df64a4c6">USOS_PARA_CAMBIO</a> = 4</td></tr>
+<tr class="memdesc:a775a81ba55177cea973ea2c5df64a4c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Usos de una clave antes de exigir cambio.  <br /></td></tr>
+<tr class="separator:a775a81ba55177cea973ea2c5df64a4c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa420910adea10fe787e92039e768dcd2" id="r_aa420910adea10fe787e92039e768dcd2"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#aa420910adea10fe787e92039e768dcd2">PIN_MIN</a> = 4</td></tr>
+<tr class="memdesc:aa420910adea10fe787e92039e768dcd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Digitos minimos de la clave.  <br /></td></tr>
+<tr class="separator:aa420910adea10fe787e92039e768dcd2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9fcded597259c646a0e3460f442ee72c" id="r_a9fcded597259c646a0e3460f442ee72c"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a9fcded597259c646a0e3460f442ee72c">PIN_MAX</a> = 6</td></tr>
+<tr class="memdesc:a9fcded597259c646a0e3460f442ee72c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Digitos maximos de la clave.  <br /></td></tr>
+<tr class="separator:a9fcded597259c646a0e3460f442ee72c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr><td colspan="2"><div class="groupHeader">Pines</div></td></tr>
+<tr class="memitem:a122546ed012fb4e1a30d3e5eb4c68bc5" id="r_a122546ed012fb4e1a30d3e5eb4c68bc5"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a122546ed012fb4e1a30d3e5eb4c68bc5">PIN_LCD_RS</a> = 12</td></tr>
+<tr class="memdesc:a122546ed012fb4e1a30d3e5eb4c68bc5"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD: seleccion de registro.  <br /></td></tr>
+<tr class="separator:a122546ed012fb4e1a30d3e5eb4c68bc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9e0662166caae5ae41459cf73cf5e208" id="r_a9e0662166caae5ae41459cf73cf5e208"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a9e0662166caae5ae41459cf73cf5e208">PIN_LCD_E</a> = 11</td></tr>
+<tr class="memdesc:a9e0662166caae5ae41459cf73cf5e208"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD: habilitacion.  <br /></td></tr>
+<tr class="separator:a9e0662166caae5ae41459cf73cf5e208"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8ccb3413b133ad2d2ffb61655fbba4b5" id="r_a8ccb3413b133ad2d2ffb61655fbba4b5"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a8ccb3413b133ad2d2ffb61655fbba4b5">PIN_LCD_D4</a> = 5</td></tr>
+<tr class="memdesc:a8ccb3413b133ad2d2ffb61655fbba4b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD: dato 4.  <br /></td></tr>
+<tr class="separator:a8ccb3413b133ad2d2ffb61655fbba4b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af77a2bf4190b655599d5a9762bfa84aa" id="r_af77a2bf4190b655599d5a9762bfa84aa"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#af77a2bf4190b655599d5a9762bfa84aa">PIN_LCD_D5</a> = 4</td></tr>
+<tr class="memdesc:af77a2bf4190b655599d5a9762bfa84aa"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD: dato 5.  <br /></td></tr>
+<tr class="separator:af77a2bf4190b655599d5a9762bfa84aa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a579374f655e4bc3dd5c1707837d77541" id="r_a579374f655e4bc3dd5c1707837d77541"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a579374f655e4bc3dd5c1707837d77541">PIN_LCD_D6</a> = 3</td></tr>
+<tr class="memdesc:a579374f655e4bc3dd5c1707837d77541"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD: dato 6.  <br /></td></tr>
+<tr class="separator:a579374f655e4bc3dd5c1707837d77541"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae6659a66509a1952a3bbe473405c6598" id="r_ae6659a66509a1952a3bbe473405c6598"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#ae6659a66509a1952a3bbe473405c6598">PIN_LCD_D7</a> = 2</td></tr>
+<tr class="memdesc:ae6659a66509a1952a3bbe473405c6598"><td class="mdescLeft">&#160;</td><td class="mdescRight">LCD: dato 7.  <br /></td></tr>
+<tr class="separator:ae6659a66509a1952a3bbe473405c6598"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c33378ecf7e293591cd9f766df065a1" id="r_a0c33378ecf7e293591cd9f766df065a1"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a0c33378ecf7e293591cd9f766df065a1">PIN_FILAS</a> [4] = {23, 25, 27, 29}</td></tr>
+<tr class="memdesc:a0c33378ecf7e293591cd9f766df065a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teclado: filas 1 a 4.  <br /></td></tr>
+<tr class="separator:a0c33378ecf7e293591cd9f766df065a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9317d895cea521c380356b2a37d86291" id="r_a9317d895cea521c380356b2a37d86291"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a9317d895cea521c380356b2a37d86291">PIN_COLUMNAS</a> [4] = {31, 33, 35, 37}</td></tr>
+<tr class="memdesc:a9317d895cea521c380356b2a37d86291"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teclado: columnas 1 a 4.  <br /></td></tr>
+<tr class="separator:a9317d895cea521c380356b2a37d86291"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1df9bb9b85de38e2f4ca530e214e5d1" id="r_aa1df9bb9b85de38e2f4ca530e214e5d1"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#aa1df9bb9b85de38e2f4ca530e214e5d1">PIN_RFID_SS</a> = 53</td></tr>
+<tr class="memdesc:aa1df9bb9b85de38e2f4ca530e214e5d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">RC522: SDA/SS (SPI: SCK 52, MOSI 51, MISO 50)  <br /></td></tr>
+<tr class="separator:aa1df9bb9b85de38e2f4ca530e214e5d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2935462261bbe8fcfa4b82a28797b16c" id="r_a2935462261bbe8fcfa4b82a28797b16c"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a2935462261bbe8fcfa4b82a28797b16c">PIN_RFID_RST</a> = 49</td></tr>
+<tr class="memdesc:a2935462261bbe8fcfa4b82a28797b16c"><td class="mdescLeft">&#160;</td><td class="mdescRight">RC522: reinicio.  <br /></td></tr>
+<tr class="separator:a2935462261bbe8fcfa4b82a28797b16c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a68f0ff1b1fa655ba481cb5c6df3c7300" id="r_a68f0ff1b1fa655ba481cb5c6df3c7300"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a68f0ff1b1fa655ba481cb5c6df3c7300">PIN_RGB_R</a> = 7</td></tr>
+<tr class="memdesc:a68f0ff1b1fa655ba481cb5c6df3c7300"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED RGB: rojo (con 220 ohm)  <br /></td></tr>
+<tr class="separator:a68f0ff1b1fa655ba481cb5c6df3c7300"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f57d998ecadf34613955be49ff7ee12" id="r_a6f57d998ecadf34613955be49ff7ee12"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a6f57d998ecadf34613955be49ff7ee12">PIN_RGB_G</a> = 6</td></tr>
+<tr class="memdesc:a6f57d998ecadf34613955be49ff7ee12"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED RGB: verde (con 220 ohm)  <br /></td></tr>
+<tr class="separator:a6f57d998ecadf34613955be49ff7ee12"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad0e651acd687d69537002013e08ecca9" id="r_ad0e651acd687d69537002013e08ecca9"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#ad0e651acd687d69537002013e08ecca9">PIN_RGB_B</a> = 13</td></tr>
+<tr class="memdesc:ad0e651acd687d69537002013e08ecca9"><td class="mdescLeft">&#160;</td><td class="mdescRight">LED RGB: azul (con 220 ohm)  <br /></td></tr>
+<tr class="separator:ad0e651acd687d69537002013e08ecca9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4efc8393d12a9f5a9689e8786e596386" id="r_a4efc8393d12a9f5a9689e8786e596386"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a4efc8393d12a9f5a9689e8786e596386">PIN_BUZZER</a> = 8</td></tr>
+<tr class="memdesc:a4efc8393d12a9f5a9689e8786e596386"><td class="mdescLeft">&#160;</td><td class="mdescRight">Buzzer activo por modulo.  <br /></td></tr>
+<tr class="separator:a4efc8393d12a9f5a9689e8786e596386"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0bde73258e655c61e870e08ce8803e35" id="r_a0bde73258e655c61e870e08ce8803e35"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a0bde73258e655c61e870e08ce8803e35">PIN_RELE</a> = 41</td></tr>
+<tr class="memdesc:a0bde73258e655c61e870e08ce8803e35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Rele del ventilador.  <br /></td></tr>
+<tr class="separator:a0bde73258e655c61e870e08ce8803e35"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab51f4992d61036e664beb39e6f8147f" id="r_aab51f4992d61036e664beb39e6f8147f"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#aab51f4992d61036e664beb39e6f8147f">PIN_HALL</a> = 43</td></tr>
+<tr class="memdesc:aab51f4992d61036e664beb39e6f8147f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hall digital (solo simulacion)  <br /></td></tr>
+<tr class="separator:aab51f4992d61036e664beb39e6f8147f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6a72ffdcf6ae08020218da1ad1a69236" id="r_a6a72ffdcf6ae08020218da1ad1a69236"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a6a72ffdcf6ae08020218da1ad1a69236">PIN_HALL_AO</a> = A1</td></tr>
+<tr class="memdesc:a6a72ffdcf6ae08020218da1ad1a69236"><td class="mdescLeft">&#160;</td><td class="mdescRight">Hall analogico (montaje fisico)  <br /></td></tr>
+<tr class="separator:a6a72ffdcf6ae08020218da1ad1a69236"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0591473043cbb71ee2b3f20cdf8ee1a8" id="r_a0591473043cbb71ee2b3f20cdf8ee1a8"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a0591473043cbb71ee2b3f20cdf8ee1a8">HALL_REPOSO</a> = 524</td></tr>
+<tr class="memdesc:a0591473043cbb71ee2b3f20cdf8ee1a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lectura sin iman, medida en el montaje.  <br /></td></tr>
+<tr class="separator:a0591473043cbb71ee2b3f20cdf8ee1a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3dba43a5041ba320399a9dab4d9f0157" id="r_a3dba43a5041ba320399a9dab4d9f0157"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a3dba43a5041ba320399a9dab4d9f0157">HALL_UMBRAL_CERRADA</a> = 80</td></tr>
+<tr class="memdesc:a3dba43a5041ba320399a9dab4d9f0157"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cambio minimo para dar puerta cerrada.  <br /></td></tr>
+<tr class="separator:a3dba43a5041ba320399a9dab4d9f0157"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8050550acaa406b03d336c1479695646" id="r_a8050550acaa406b03d336c1479695646"><td class="memItemLeft" align="right" valign="top">const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a8050550acaa406b03d336c1479695646">HALL_UMBRAL_ABIERTA</a> = 40</td></tr>
+<tr class="memdesc:a8050550acaa406b03d336c1479695646"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cambio maximo para dar puerta abierta.  <br /></td></tr>
+<tr class="separator:a8050550acaa406b03d336c1479695646"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1edcf36250b3ad22c3d8a62390c4968c" id="r_a1edcf36250b3ad22c3d8a62390c4968c"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a1edcf36250b3ad22c3d8a62390c4968c">PIN_DHT</a> = 47</td></tr>
+<tr class="memdesc:a1edcf36250b3ad22c3d8a62390c4968c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Datos del DHT11.  <br /></td></tr>
+<tr class="separator:a1edcf36250b3ad22c3d8a62390c4968c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24f812163571f545b0dcea1f55a574c2" id="r_a24f812163571f545b0dcea1f55a574c2"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a24f812163571f545b0dcea1f55a574c2">PIN_LUZ</a> = A0</td></tr>
+<tr class="memdesc:a24f812163571f545b0dcea1f55a574c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sensor de luz analogico.  <br /></td></tr>
+<tr class="separator:a24f812163571f545b0dcea1f55a574c2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb6f96d495a9328399da207b592a348b" id="r_aeb6f96d495a9328399da207b592a348b"><td class="memItemLeft" align="right" valign="top">const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#aeb6f96d495a9328399da207b592a348b">PIN_NTC</a> = A2</td></tr>
+<tr class="memdesc:aeb6f96d495a9328399da207b592a348b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reservado: sensor analogico de temperatura.  <br /></td></tr>
+<tr class="separator:aeb6f96d495a9328399da207b592a348b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr><td colspan="2"><div class="groupHeader">Tiempos en milisegundos</div></td></tr>
+<tr class="memitem:a918e2e591c2d1c748cf3bcda3cc0f150" id="r_a918e2e591c2d1c748cf3bcda3cc0f150"><td class="memItemLeft" align="right" valign="top">const unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a918e2e591c2d1c748cf3bcda3cc0f150">T_APERTURA</a> = 8000</td></tr>
+<tr class="memdesc:a918e2e591c2d1c748cf3bcda3cc0f150"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tiempo con la cerradura habilitada (OPEN)  <br /></td></tr>
+<tr class="separator:a918e2e591c2d1c748cf3bcda3cc0f150"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0afeb4ff05dcd64af7032d23f911e5d7" id="r_a0afeb4ff05dcd64af7032d23f911e5d7"><td class="memItemLeft" align="right" valign="top">const unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a0afeb4ff05dcd64af7032d23f911e5d7">T_ERROR</a> = 2500</td></tr>
+<tr class="memdesc:a0afeb4ff05dcd64af7032d23f911e5d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Duracion del estado ERR.  <br /></td></tr>
+<tr class="separator:a0afeb4ff05dcd64af7032d23f911e5d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa2a778fef6359d050302a682ec92fad9" id="r_aa2a778fef6359d050302a682ec92fad9"><td class="memItemLeft" align="right" valign="top">const unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#aa2a778fef6359d050302a682ec92fad9">T_BLOQUEO</a> = 30000</td></tr>
+<tr class="memdesc:aa2a778fef6359d050302a682ec92fad9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bloqueo tras agotar los intentos.  <br /></td></tr>
+<tr class="separator:aa2a778fef6359d050302a682ec92fad9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af5e20bb574dfa2809a3b594c875afed8" id="r_af5e20bb574dfa2809a3b594c875afed8"><td class="memItemLeft" align="right" valign="top">const unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#af5e20bb574dfa2809a3b594c875afed8">T_ALARMA</a> = 15000</td></tr>
+<tr class="memdesc:af5e20bb574dfa2809a3b594c875afed8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Duracion minima de la alarma de intrusion.  <br /></td></tr>
+<tr class="separator:af5e20bb574dfa2809a3b594c875afed8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a40ee81aa60850eb5a28c98d10fcb6e0d" id="r_a40ee81aa60850eb5a28c98d10fcb6e0d"><td class="memItemLeft" align="right" valign="top">const unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a40ee81aa60850eb5a28c98d10fcb6e0d">T_PIN</a> = 15000</td></tr>
+<tr class="memdesc:a40ee81aa60850eb5a28c98d10fcb6e0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tiempo para escribir la clave.  <br /></td></tr>
+<tr class="separator:a40ee81aa60850eb5a28c98d10fcb6e0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26c14a38c309c133173e4606182a361c" id="r_a26c14a38c309c133173e4606182a361c"><td class="memItemLeft" align="right" valign="top">const unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a26c14a38c309c133173e4606182a361c">T_PIN_NUEVO</a> = 30000</td></tr>
+<tr class="memdesc:a26c14a38c309c133173e4606182a361c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tiempo para definir la clave nueva.  <br /></td></tr>
+<tr class="separator:a26c14a38c309c133173e4606182a361c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a645200e6e92bbfd5913ec2d5b32ea0c8" id="r_a645200e6e92bbfd5913ec2d5b32ea0c8"><td class="memItemLeft" align="right" valign="top">const unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a645200e6e92bbfd5913ec2d5b32ea0c8">T_ADMIN</a> = 20000</td></tr>
+<tr class="memdesc:a645200e6e92bbfd5913ec2d5b32ea0c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inactividad maxima en el menu de administrador.  <br /></td></tr>
+<tr class="separator:a645200e6e92bbfd5913ec2d5b32ea0c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc573a2bc982c08f82d5864956910707" id="r_afc573a2bc982c08f82d5864956910707"><td class="memItemLeft" align="right" valign="top">const unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#afc573a2bc982c08f82d5864956910707">T_SALIDA</a> = 10000</td></tr>
+<tr class="memdesc:afc573a2bc982c08f82d5864956910707"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ventana para registrar una salida (tecla B)  <br /></td></tr>
+<tr class="separator:afc573a2bc982c08f82d5864956910707"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4693a0f51278f4515db48343aa8a0f63" id="r_a4693a0f51278f4515db48343aa8a0f63"><td class="memItemLeft" align="right" valign="top">const unsigned long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="config_8h.html#a4693a0f51278f4515db48343aa8a0f63">T_MIN_RELE</a> = 10000</td></tr>
+<tr class="memdesc:a4693a0f51278f4515db48343aa8a0f63"><td class="mdescLeft">&#160;</td><td class="mdescRight">Anti-oscilacion del ventilador.  <br /></td></tr>
+<tr class="separator:a4693a0f51278f4515db48343aa8a0f63"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>Pines, tiempos y opciones de hardware. Es el unico archivo que cambia entre la simulacion y el montaje fisico. </p>
+
+<p class="definition">Definición en el archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+</div><h2 class="groupheader">Documentación de «define»</h2>
+<a id="a9c047511a80925fd5cc47faeef1069f1" name="a9c047511a80925fd5cc47faeef1069f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c047511a80925fd5cc47faeef1069f1">&#9670;&#160;</a></span>BORRAR_EEPROM</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define BORRAR_EEPROM&#160;&#160;&#160;0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Poner en 1, cargar una vez y volver a 0 para borrar los usuarios guardados. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00013">13</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a43304fed43ad861bfe2435df431d6619" name="a43304fed43ad861bfe2435df431d6619"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43304fed43ad861bfe2435df431d6619">&#9670;&#160;</a></span>HALL_ANALOGICO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define HALL_ANALOGICO&#160;&#160;&#160;1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Modulo HW-509 leido por su salida AO. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00026">26</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a5a76f5e1e908e5ac83a7d9ec8253e02f" name="a5a76f5e1e908e5ac83a7d9ec8253e02f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a76f5e1e908e5ac83a7d9ec8253e02f">&#9670;&#160;</a></span>HALL_PUERTA_CERRADA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define HALL_PUERTA_CERRADA&#160;&#160;&#160;LOW</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Solo se usa si HALL_ANALOGICO es 0. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00025">25</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a17b89721e18a34610929bbe8ffce6cde" name="a17b89721e18a34610929bbe8ffce6cde"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17b89721e18a34610929bbe8ffce6cde">&#9670;&#160;</a></span>LUZ_INVERTIDA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define LUZ_INVERTIDA&#160;&#160;&#160;1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>1: la lectura sube cuando hay menos luz </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00030">30</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="ae7fbdb996872e5b4e7e13e2862278468" name="ae7fbdb996872e5b4e7e13e2862278468"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7fbdb996872e5b4e7e13e2862278468">&#9670;&#160;</a></span>RELE_NIVEL_ON</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RELE_NIVEL_ON&#160;&#160;&#160;HIGH</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Modulo HW-482. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00024">24</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a366703ad26728fe153b9408e3c1e15bf" name="a366703ad26728fe153b9408e3c1e15bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a366703ad26728fe153b9408e3c1e15bf">&#9670;&#160;</a></span>RGB_ANODO_COMUN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define RGB_ANODO_COMUN&#160;&#160;&#160;0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Verificar con el modulo RGB real. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00029">29</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a3c556c07b9c341ebc322d8d2d740bbc5" name="a3c556c07b9c341ebc322d8d2d740bbc5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c556c07b9c341ebc322d8d2d740bbc5">&#9670;&#160;</a></span>SIMULACION_WOKWI</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define SIMULACION_WOKWI&#160;&#160;&#160;0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>1 = simulacion en Wokwi, 0 = montaje fisico. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00011">11</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a8150d425fbcb339f12eee8e230883574" name="a8150d425fbcb339f12eee8e230883574"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8150d425fbcb339f12eee8e230883574">&#9670;&#160;</a></span>TIPO_DHT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define TIPO_DHT&#160;&#160;&#160;DHT11</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sensor real del curso. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00023">23</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a7aed993be463a82ffb925f2f98d03250" name="a7aed993be463a82ffb925f2f98d03250"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7aed993be463a82ffb925f2f98d03250">&#9670;&#160;</a></span>USAR_NTC</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define USAR_NTC&#160;&#160;&#160;0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>1 solo cuando se identifique el sensor analogico de temperatura (radiante). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00015">15</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Documentación de variables</h2>
+<a id="a0591473043cbb71ee2b3f20cdf8ee1a8" name="a0591473043cbb71ee2b3f20cdf8ee1a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0591473043cbb71ee2b3f20cdf8ee1a8">&#9670;&#160;</a></span>HALL_REPOSO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int HALL_REPOSO = 524</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Lectura sin iman, medida en el montaje. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00051">51</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a8050550acaa406b03d336c1479695646" name="a8050550acaa406b03d336c1479695646"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8050550acaa406b03d336c1479695646">&#9670;&#160;</a></span>HALL_UMBRAL_ABIERTA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int HALL_UMBRAL_ABIERTA = 40</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cambio maximo para dar puerta abierta. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00053">53</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a3dba43a5041ba320399a9dab4d9f0157" name="a3dba43a5041ba320399a9dab4d9f0157"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3dba43a5041ba320399a9dab4d9f0157">&#9670;&#160;</a></span>HALL_UMBRAL_CERRADA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const int HALL_UMBRAL_CERRADA = 80</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cambio minimo para dar puerta cerrada. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00052">52</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="ab42c733f4f893db4a7afb94cb40f1d80" name="ab42c733f4f893db4a7afb94cb40f1d80"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab42c733f4f893db4a7afb94cb40f1d80">&#9670;&#160;</a></span>MAX_INTENTOS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t MAX_INTENTOS = 3</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Fallos permitidos antes del bloqueo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00072">72</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a4efc8393d12a9f5a9689e8786e596386" name="a4efc8393d12a9f5a9689e8786e596386"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4efc8393d12a9f5a9689e8786e596386">&#9670;&#160;</a></span>PIN_BUZZER</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_BUZZER = 8</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Buzzer activo por modulo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00047">47</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a9317d895cea521c380356b2a37d86291" name="a9317d895cea521c380356b2a37d86291"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9317d895cea521c380356b2a37d86291">&#9670;&#160;</a></span>PIN_COLUMNAS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_COLUMNAS[4] = {31, 33, 35, 37}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Teclado: columnas 1 a 4. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00041">41</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a1edcf36250b3ad22c3d8a62390c4968c" name="a1edcf36250b3ad22c3d8a62390c4968c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1edcf36250b3ad22c3d8a62390c4968c">&#9670;&#160;</a></span>PIN_DHT</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_DHT = 47</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Datos del DHT11. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00054">54</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a0c33378ecf7e293591cd9f766df065a1" name="a0c33378ecf7e293591cd9f766df065a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c33378ecf7e293591cd9f766df065a1">&#9670;&#160;</a></span>PIN_FILAS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_FILAS[4] = {23, 25, 27, 29}</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Teclado: filas 1 a 4. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00040">40</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="aab51f4992d61036e664beb39e6f8147f" name="aab51f4992d61036e664beb39e6f8147f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab51f4992d61036e664beb39e6f8147f">&#9670;&#160;</a></span>PIN_HALL</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_HALL = 43</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Hall digital (solo simulacion) </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00049">49</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a6a72ffdcf6ae08020218da1ad1a69236" name="a6a72ffdcf6ae08020218da1ad1a69236"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a72ffdcf6ae08020218da1ad1a69236">&#9670;&#160;</a></span>PIN_HALL_AO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_HALL_AO = A1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Hall analogico (montaje fisico) </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00050">50</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a8ccb3413b133ad2d2ffb61655fbba4b5" name="a8ccb3413b133ad2d2ffb61655fbba4b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ccb3413b133ad2d2ffb61655fbba4b5">&#9670;&#160;</a></span>PIN_LCD_D4</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_LCD_D4 = 5</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LCD: dato 4. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00036">36</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="af77a2bf4190b655599d5a9762bfa84aa" name="af77a2bf4190b655599d5a9762bfa84aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af77a2bf4190b655599d5a9762bfa84aa">&#9670;&#160;</a></span>PIN_LCD_D5</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_LCD_D5 = 4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LCD: dato 5. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00037">37</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a579374f655e4bc3dd5c1707837d77541" name="a579374f655e4bc3dd5c1707837d77541"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a579374f655e4bc3dd5c1707837d77541">&#9670;&#160;</a></span>PIN_LCD_D6</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_LCD_D6 = 3</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LCD: dato 6. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00038">38</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="ae6659a66509a1952a3bbe473405c6598" name="ae6659a66509a1952a3bbe473405c6598"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6659a66509a1952a3bbe473405c6598">&#9670;&#160;</a></span>PIN_LCD_D7</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_LCD_D7 = 2</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LCD: dato 7. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00039">39</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a9e0662166caae5ae41459cf73cf5e208" name="a9e0662166caae5ae41459cf73cf5e208"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e0662166caae5ae41459cf73cf5e208">&#9670;&#160;</a></span>PIN_LCD_E</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_LCD_E = 11</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LCD: habilitacion. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00035">35</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a122546ed012fb4e1a30d3e5eb4c68bc5" name="a122546ed012fb4e1a30d3e5eb4c68bc5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a122546ed012fb4e1a30d3e5eb4c68bc5">&#9670;&#160;</a></span>PIN_LCD_RS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_LCD_RS = 12</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LCD: seleccion de registro. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00034">34</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a24f812163571f545b0dcea1f55a574c2" name="a24f812163571f545b0dcea1f55a574c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24f812163571f545b0dcea1f55a574c2">&#9670;&#160;</a></span>PIN_LUZ</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_LUZ = A0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Sensor de luz analogico. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00055">55</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a9fcded597259c646a0e3460f442ee72c" name="a9fcded597259c646a0e3460f442ee72c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fcded597259c646a0e3460f442ee72c">&#9670;&#160;</a></span>PIN_MAX</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_MAX = 6</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Digitos maximos de la clave. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00075">75</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="aa420910adea10fe787e92039e768dcd2" name="aa420910adea10fe787e92039e768dcd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa420910adea10fe787e92039e768dcd2">&#9670;&#160;</a></span>PIN_MIN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_MIN = 4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Digitos minimos de la clave. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00074">74</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="aeb6f96d495a9328399da207b592a348b" name="aeb6f96d495a9328399da207b592a348b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb6f96d495a9328399da207b592a348b">&#9670;&#160;</a></span>PIN_NTC</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_NTC = A2</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Reservado: sensor analogico de temperatura. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00056">56</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a0bde73258e655c61e870e08ce8803e35" name="a0bde73258e655c61e870e08ce8803e35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bde73258e655c61e870e08ce8803e35">&#9670;&#160;</a></span>PIN_RELE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_RELE = 41</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Rele del ventilador. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00048">48</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a2935462261bbe8fcfa4b82a28797b16c" name="a2935462261bbe8fcfa4b82a28797b16c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2935462261bbe8fcfa4b82a28797b16c">&#9670;&#160;</a></span>PIN_RFID_RST</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_RFID_RST = 49</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>RC522: reinicio. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00043">43</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="aa1df9bb9b85de38e2f4ca530e214e5d1" name="aa1df9bb9b85de38e2f4ca530e214e5d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1df9bb9b85de38e2f4ca530e214e5d1">&#9670;&#160;</a></span>PIN_RFID_SS</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_RFID_SS = 53</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>RC522: SDA/SS (SPI: SCK 52, MOSI 51, MISO 50) </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00042">42</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="ad0e651acd687d69537002013e08ecca9" name="ad0e651acd687d69537002013e08ecca9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0e651acd687d69537002013e08ecca9">&#9670;&#160;</a></span>PIN_RGB_B</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_RGB_B = 13</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LED RGB: azul (con 220 ohm) </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00046">46</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a6f57d998ecadf34613955be49ff7ee12" name="a6f57d998ecadf34613955be49ff7ee12"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f57d998ecadf34613955be49ff7ee12">&#9670;&#160;</a></span>PIN_RGB_G</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_RGB_G = 6</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LED RGB: verde (con 220 ohm) </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00045">45</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a68f0ff1b1fa655ba481cb5c6df3c7300" name="a68f0ff1b1fa655ba481cb5c6df3c7300"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a68f0ff1b1fa655ba481cb5c6df3c7300">&#9670;&#160;</a></span>PIN_RGB_R</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t PIN_RGB_R = 7</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>LED RGB: rojo (con 220 ohm) </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00044">44</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a645200e6e92bbfd5913ec2d5b32ea0c8" name="a645200e6e92bbfd5913ec2d5b32ea0c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a645200e6e92bbfd5913ec2d5b32ea0c8">&#9670;&#160;</a></span>T_ADMIN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long T_ADMIN = 20000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inactividad maxima en el menu de administrador. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00067">67</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="af5e20bb574dfa2809a3b594c875afed8" name="af5e20bb574dfa2809a3b594c875afed8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af5e20bb574dfa2809a3b594c875afed8">&#9670;&#160;</a></span>T_ALARMA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long T_ALARMA = 15000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Duracion minima de la alarma de intrusion. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00064">64</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a918e2e591c2d1c748cf3bcda3cc0f150" name="a918e2e591c2d1c748cf3bcda3cc0f150"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a918e2e591c2d1c748cf3bcda3cc0f150">&#9670;&#160;</a></span>T_APERTURA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long T_APERTURA = 8000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tiempo con la cerradura habilitada (OPEN) </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00061">61</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="aa2a778fef6359d050302a682ec92fad9" name="aa2a778fef6359d050302a682ec92fad9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2a778fef6359d050302a682ec92fad9">&#9670;&#160;</a></span>T_BLOQUEO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long T_BLOQUEO = 30000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Bloqueo tras agotar los intentos. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00063">63</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a0afeb4ff05dcd64af7032d23f911e5d7" name="a0afeb4ff05dcd64af7032d23f911e5d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0afeb4ff05dcd64af7032d23f911e5d7">&#9670;&#160;</a></span>T_ERROR</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long T_ERROR = 2500</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Duracion del estado ERR. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00062">62</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a4693a0f51278f4515db48343aa8a0f63" name="a4693a0f51278f4515db48343aa8a0f63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4693a0f51278f4515db48343aa8a0f63">&#9670;&#160;</a></span>T_MIN_RELE</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long T_MIN_RELE = 10000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Anti-oscilacion del ventilador. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00069">69</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a40ee81aa60850eb5a28c98d10fcb6e0d" name="a40ee81aa60850eb5a28c98d10fcb6e0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40ee81aa60850eb5a28c98d10fcb6e0d">&#9670;&#160;</a></span>T_PIN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long T_PIN = 15000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tiempo para escribir la clave. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00065">65</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a26c14a38c309c133173e4606182a361c" name="a26c14a38c309c133173e4606182a361c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26c14a38c309c133173e4606182a361c">&#9670;&#160;</a></span>T_PIN_NUEVO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long T_PIN_NUEVO = 30000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tiempo para definir la clave nueva. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00066">66</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="afc573a2bc982c08f82d5864956910707" name="afc573a2bc982c08f82d5864956910707"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc573a2bc982c08f82d5864956910707">&#9670;&#160;</a></span>T_SALIDA</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const unsigned long T_SALIDA = 10000</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ventana para registrar una salida (tecla B) </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00068">68</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+<a id="a775a81ba55177cea973ea2c5df64a4c6" name="a775a81ba55177cea973ea2c5df64a4c6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a775a81ba55177cea973ea2c5df64a4c6">&#9670;&#160;</a></span>USOS_PARA_CAMBIO</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const uint8_t USOS_PARA_CAMBIO = 4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Usos de una clave antes de exigir cambio. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="config_8h_source.html#l00073">73</a> del archivo <a class="el" href="config_8h_source.html">config.h</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

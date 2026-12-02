@@ -1,0 +1,126 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Archivo de código fuente firmware/acceso_confort/pmv.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - RFID, clave, PMV y ventilacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a class="el" href="dir_1e9a161b12b4d4d56e2d72b53e0f20c4.html">acceso_confort</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">pmv.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="pmv_8cpp.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &quot;<a class="code" href="pmv_8h.html">pmv.h</a>&quot;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;math.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span> </div>
+<div class="foldopen" id="foldopen00005" data-start="{" data-end="}">
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno"><a class="line" href="pmv_8cpp.html#a60eb5da0a781c54523f64f3fc22d1687">    5</a></span><span class="keywordtype">float</span> <a class="code hl_function" href="pmv_8cpp.html#a60eb5da0a781c54523f64f3fc22d1687">calcularPmv</a>(<span class="keywordtype">float</span> ta, <span class="keywordtype">float</span> tr, <span class="keywordtype">float</span> va, <span class="keywordtype">float</span> hr, <span class="keywordtype">float</span> met, <span class="keywordtype">float</span> clo) {</div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> pa = hr * 10.0f * exp(16.6536f - 4030.183f / (ta + 235.0f));</div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> icl = 0.155f * clo;</div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> m = met * 58.15f;</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> fcl = icl &lt;= 0.078f ? 1.0f + 1.29f * icl : 1.05f + 0.645f * icl;</div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> hcf = 12.1f * sqrt(va);</div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> taa = ta + 273.0f, tra = tr + 273.0f;</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> tcla = taa + (35.5f - ta) / (3.5f * (6.45f * icl + 0.1f));</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> p1 = icl * fcl, p2 = p1 * 3.96f, p3 = p1 * 100.0f, p4 = p1 * taa;</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> p5 = 308.7f - 0.028f * m + p2 * pow(tra / 100.0f, 4);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>  <span class="keywordtype">float</span> xn = tcla / 100.0f, xf = tcla / 50.0f, hc = hcf;</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  <span class="keywordflow">for</span> (<span class="keywordtype">int</span> n = 0; n &lt; 150 &amp;&amp; fabs(xn - xf) &gt; 0.00015f; n++) {</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    xf = (xf + xn) / 2.0f;</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>    <span class="keywordtype">float</span> hcn = 2.38f * pow(fabs(100.0f * xf - taa), 0.25f);</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    hc = hcf &gt; hcn ? hcf : hcn;</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>    xn = (p5 + p4 * hc - p2 * pow(xf, 4)) / (100.0f + p3 * hc);</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>  }</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> tcl = 100.0f * xn - 273.0f;</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> hl1 = 3.05e-3f * (5733.0f - 6.99f * m - pa);</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> hl2 = m &gt; 58.15f ? 0.42f * (m - 58.15f) : 0.0f;</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> hl3 = 1.7e-5f * m * (5867.0f - pa);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> hl4 = 0.0014f * m * (34.0f - ta);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> hl5 = 3.96f * fcl * (pow(xn, 4) - pow(tra / 100.0f, 4));</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> hl6 = fcl * hc * (tcl - ta);</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>  <span class="keyword">const</span> <span class="keywordtype">float</span> ts = 0.303f * exp(-0.036f * m) + 0.028f;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>  <span class="keywordflow">return</span> ts * (m - hl1 - hl2 - hl3 - hl4 - hl5 - hl6);</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>}</div>
+</div>
+<div class="ttc" id="apmv_8cpp_html_a60eb5da0a781c54523f64f3fc22d1687"><div class="ttname"><a href="pmv_8cpp.html#a60eb5da0a781c54523f64f3fc22d1687">calcularPmv</a></div><div class="ttdeci">float calcularPmv(float ta, float tr, float va, float hr, float met, float clo)</div><div class="ttdoc">Calcula el voto medio previsto.</div><div class="ttdef"><b>Definition</b> <a href="pmv_8cpp_source.html#l00005">pmv.cpp:5</a></div></div>
+<div class="ttc" id="apmv_8h_html"><div class="ttname"><a href="pmv_8h.html">pmv.h</a></div><div class="ttdoc">Modelo de Fanger (PMV) segun ISO 7730.</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

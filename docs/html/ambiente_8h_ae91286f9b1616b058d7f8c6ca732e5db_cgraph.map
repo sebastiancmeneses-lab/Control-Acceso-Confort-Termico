@@ -1,0 +1,5 @@
+<map id="ambienteIniciar" name="ambienteIniciar">
+<area shape="rect" id="Node000001" title="Fija el rele apagado, habilita su pin e inicia el DHT." alt="" coords="5,5,129,31"/>
+<area shape="rect" id="Node000002" href="$ambiente_8cpp.html#a4b7ea6433b47464de24232975b2ecb17" title="Sensor de temperatura y humedad." alt="" coords="177,5,220,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="130,15,163,15,163,21,130,21"/>
+</map>

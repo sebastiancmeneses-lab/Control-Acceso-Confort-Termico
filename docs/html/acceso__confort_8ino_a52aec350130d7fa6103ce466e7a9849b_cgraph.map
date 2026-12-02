@@ -1,0 +1,5 @@
+<map id="avisar" name="avisar">
+<area shape="rect" id="Node000001" title="Muestra un mensaje breve (1,5 s) en la segunda linea de la LCD." alt="" coords="5,5,68,31"/>
+<area shape="rect" id="Node000002" href="$structTemporizador.html#a847dcd635f5955505555b4b065bed837" title=" " alt="" coords="116,5,275,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="68,15,102,15,102,21,68,21"/>
+</map>

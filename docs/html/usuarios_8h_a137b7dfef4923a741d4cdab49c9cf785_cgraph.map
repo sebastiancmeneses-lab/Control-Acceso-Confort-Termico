@@ -1,0 +1,9 @@
+<map id="usuarioAsignarTarjeta" name="usuarioAsignarTarjeta">
+<area shape="rect" id="Node000001" title="Asigna una tarjeta a un puesto y restablece su clave inicial." alt="" coords="5,31,168,56"/>
+<area shape="rect" id="Node000002" href="$usuarios_8cpp.html#adc0b58750a7819a4d3399176eeb0d0c0" title=" " alt="" coords="224,5,337,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,30,210,25,210,30,168,35"/>
+<area shape="rect" id="Node000003" href="$usuarios_8cpp.html#a62edd57d40b70dcb1874144e90c28193" title="Escribe los usuarios en EEPROM (solo bytes que cambian)." alt="" coords="216,55,345,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,51,203,55,202,60,168,56"/>
+<area shape="rect" id="Node000004" href="$usuarios_8cpp.html#a0da9116d77aaf54242ea5b3c063c23a5" title=" " alt="" coords="393,55,499,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="345,65,380,65,380,70,345,70"/>
+</map>

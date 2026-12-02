@@ -1,0 +1,7 @@
+<map id="firmware/acceso_confort/pmv.h" name="firmware/acceso_confort/pmv.h">
+<area shape="rect" id="Node000001" title="Modelo de Fanger (PMV) segun ISO 7730." alt="" coords="108,5,291,45"/>
+<area shape="rect" id="Node000002" href="$ambiente_8cpp.html" title="PMV estimado y ventilacion personalizada por perfil y ocupacion." alt="" coords="5,93,188,133"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="168,56,121,95,118,91,164,52"/>
+<area shape="rect" id="Node000003" href="$pmv_8cpp.html" title="Algoritmo iterativo de la norma ISO 7730." alt="" coords="212,93,395,133"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="235,52,282,91,279,95,231,56"/>
+</map>

@@ -1,0 +1,195 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Archivo de código fuente firmware/acceso_confort/interfaz.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - RFID, clave, PMV y ventilacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a class="el" href="dir_1e9a161b12b4d4d56e2d72b53e0f20c4.html">acceso_confort</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">interfaz.cpp</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="interfaz_8cpp.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &quot;<a class="code" href="interfaz_8h.html">interfaz.h</a>&quot;</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &lt;LiquidCrystal.h&gt;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="config_8h.html">config.h</a>&quot;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#a3365eddba83d004db359a0a33482d254">    6</a></span><span class="keyword">static</span> LiquidCrystal <a class="code hl_function" href="interfaz_8cpp.html#a3365eddba83d004db359a0a33482d254">lcd</a>(<a class="code hl_variable" href="config_8h.html#a122546ed012fb4e1a30d3e5eb4c68bc5">PIN_LCD_RS</a>, <a class="code hl_variable" href="config_8h.html#a9e0662166caae5ae41459cf73cf5e208">PIN_LCD_E</a>, <a class="code hl_variable" href="config_8h.html#a8ccb3413b133ad2d2ffb61655fbba4b5">PIN_LCD_D4</a>, <a class="code hl_variable" href="config_8h.html#af77a2bf4190b655599d5a9762bfa84aa">PIN_LCD_D5</a>, <a class="code hl_variable" href="config_8h.html#a579374f655e4bc3dd5c1707837d77541">PIN_LCD_D6</a>, <a class="code hl_variable" href="config_8h.html#ae6659a66509a1952a3bbe473405c6598">PIN_LCD_D7</a>); </div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#ab70efc90bd10af0f17f6a89dca4a20e2">    7</a></span><span class="keyword">static</span> <span class="keywordtype">char</span> <a class="code hl_variable" href="interfaz_8cpp.html#ab70efc90bd10af0f17f6a89dca4a20e2">pantalla</a>[2][17];        </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#ab34e6b9a9bb9c37d4e5d77cc33932a21">    8</a></span><span class="keyword">static</span> <a class="code hl_enumeration" href="interfaz_8h.html#ad94d109e2a4c138fb5e53390d16341c8">Senal</a> <a class="code hl_variable" href="interfaz_8cpp.html#ab34e6b9a9bb9c37d4e5d77cc33932a21">actual</a> = SENAL_REPOSO; </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#afffe194b4ee601dc31793bf8eaa72803">    9</a></span><span class="keyword">static</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> <a class="code hl_variable" href="interfaz_8cpp.html#afffe194b4ee601dc31793bf8eaa72803">inicioSenal</a> = 0; </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#a0874d1978023710dbb9727b1f30c41ca">   10</a></span><span class="keyword">static</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="interfaz_8cpp.html#a0874d1978023710dbb9727b1f30c41ca">frecuencia</a> = 0; </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="foldopen" id="foldopen00012" data-start="{" data-end="}">
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#a7f71d3f25f5fb8cc1b9bc5e193fa627a">   12</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="interfaz_8cpp.html#a7f71d3f25f5fb8cc1b9bc5e193fa627a">interfazIniciar</a>() {</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>  <a class="code hl_function" href="interfaz_8cpp.html#a3365eddba83d004db359a0a33482d254">lcd</a>.begin(16, 2);</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>  pinMode(<a class="code hl_variable" href="config_8h.html#a68f0ff1b1fa655ba481cb5c6df3c7300">PIN_RGB_R</a>, OUTPUT);</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>  pinMode(<a class="code hl_variable" href="config_8h.html#a6f57d998ecadf34613955be49ff7ee12">PIN_RGB_G</a>, OUTPUT);</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>  pinMode(<a class="code hl_variable" href="config_8h.html#ad0e651acd687d69537002013e08ecca9">PIN_RGB_B</a>, OUTPUT);</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>  pinMode(<a class="code hl_variable" href="config_8h.html#a4efc8393d12a9f5a9689e8786e596386">PIN_BUZZER</a>, OUTPUT);</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>}</div>
+</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="}">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#a60b9190345026cd2f46bbd886a14d7cb">   20</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="interfaz_8cpp.html#a60b9190345026cd2f46bbd886a14d7cb">interfazLinea</a>(uint8_t fila, <span class="keyword">const</span> <span class="keywordtype">char</span> *texto) {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span>  <span class="keywordtype">char</span> linea[17];</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>  snprintf(linea, <span class="keyword">sizeof</span>(linea), <span class="stringliteral">&quot;%-16s&quot;</span>, texto);</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>  <span class="keywordflow">if</span> (strcmp(linea, <a class="code hl_variable" href="interfaz_8cpp.html#ab70efc90bd10af0f17f6a89dca4a20e2">pantalla</a>[fila]) == 0) <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>  strcpy(<a class="code hl_variable" href="interfaz_8cpp.html#ab70efc90bd10af0f17f6a89dca4a20e2">pantalla</a>[fila], linea);</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>  <a class="code hl_function" href="interfaz_8cpp.html#a3365eddba83d004db359a0a33482d254">lcd</a>.setCursor(0, fila);</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span>  <a class="code hl_function" href="interfaz_8cpp.html#a3365eddba83d004db359a0a33482d254">lcd</a>.print(linea);</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>}</div>
+</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+<div class="foldopen" id="foldopen00029" data-start="{" data-end="}">
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#a6c520c0ba2f3f5a7477762d1a76f1494">   29</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="interfaz_8cpp.html#a6c520c0ba2f3f5a7477762d1a76f1494">interfazSenal</a>(<a class="code hl_enumeration" href="interfaz_8h.html#ad94d109e2a4c138fb5e53390d16341c8">Senal</a> s) {</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>  <a class="code hl_variable" href="interfaz_8cpp.html#ab34e6b9a9bb9c37d4e5d77cc33932a21">actual</a> = s;</div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span>  <a class="code hl_variable" href="interfaz_8cpp.html#afffe194b4ee601dc31793bf8eaa72803">inicioSenal</a> = millis();</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>  <a class="code hl_function" href="interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a">interfazActualizarSenales</a>();</div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span>}</div>
+</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span> </div>
+<div class="foldopen" id="foldopen00036" data-start="{" data-end="}">
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805">   36</a></span><span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805">color</a>(uint8_t r, uint8_t g, uint8_t b) {</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span><span class="preprocessor">#if RGB_ANODO_COMUN</span></div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>  r = 255 - r; g = 255 - g; b = 255 - b;</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>  analogWrite(<a class="code hl_variable" href="config_8h.html#a68f0ff1b1fa655ba481cb5c6df3c7300">PIN_RGB_R</a>, r);</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>  analogWrite(<a class="code hl_variable" href="config_8h.html#a6f57d998ecadf34613955be49ff7ee12">PIN_RGB_G</a>, g);</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>  analogWrite(<a class="code hl_variable" href="config_8h.html#ad0e651acd687d69537002013e08ecca9">PIN_RGB_B</a>, b);</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>}</div>
+</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span> </div>
+<div class="foldopen" id="foldopen00046" data-start="{" data-end="}">
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727">   46</a></span><span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727">sonido</a>(<span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> hz) {</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>  <span class="keywordflow">if</span> (hz == <a class="code hl_variable" href="interfaz_8cpp.html#a0874d1978023710dbb9727b1f30c41ca">frecuencia</a>) <span class="keywordflow">return</span>;</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>  <a class="code hl_variable" href="interfaz_8cpp.html#a0874d1978023710dbb9727b1f30c41ca">frecuencia</a> = hz;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>  <span class="keywordflow">if</span> (hz) tone(<a class="code hl_variable" href="config_8h.html#a4efc8393d12a9f5a9689e8786e596386">PIN_BUZZER</a>, hz);</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>  <span class="keywordflow">else</span> noTone(<a class="code hl_variable" href="config_8h.html#a4efc8393d12a9f5a9689e8786e596386">PIN_BUZZER</a>);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>}</div>
+</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span> </div>
+<div class="foldopen" id="foldopen00053" data-start="{" data-end="}">
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a">   53</a></span><span class="keywordtype">void</span> <a class="code hl_function" href="interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a">interfazActualizarSenales</a>() {</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>  <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> t = millis() - <a class="code hl_variable" href="interfaz_8cpp.html#afffe194b4ee601dc31793bf8eaa72803">inicioSenal</a>;</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>  <span class="keywordflow">switch</span> (<a class="code hl_variable" href="interfaz_8cpp.html#ab34e6b9a9bb9c37d4e5d77cc33932a21">actual</a>) {</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span>    <span class="keywordflow">case</span> SENAL_REPOSO: <a class="code hl_function" href="interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805">color</a>(0, 0, 80);    <a class="code hl_function" href="interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727">sonido</a>(0); <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="keywordflow">case</span> SENAL_ESPERA: <a class="code hl_function" href="interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805">color</a>(255, 120, 0); <a class="code hl_function" href="interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727">sonido</a>(t &lt; 80 ? 1500 : 0); <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="keywordflow">case</span> SENAL_ACCESO: <a class="code hl_function" href="interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805">color</a>(0, 255, 0);   <a class="code hl_function" href="interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727">sonido</a>(t &lt; 600 ? 2000 : 0); <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="keywordflow">case</span> SENAL_ERROR:  <a class="code hl_function" href="interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805">color</a>(255, 0, 0);   <a class="code hl_function" href="interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727">sonido</a>(t &lt; 400 ? 300 : 0); <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keywordflow">case</span> SENAL_BLOQUEO:</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>      <a class="code hl_function" href="interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805">color</a>(255, 0, 0);</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>      <a class="code hl_function" href="interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727">sonido</a>(t % 1000 &lt; 200 ? 500 : 0);</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span>      <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keywordflow">case</span> SENAL_ALARMA:</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>      <a class="code hl_function" href="interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805">color</a>(t % 400 &lt; 200 ? 255 : 0, 0, 0);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>      <a class="code hl_function" href="interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727">sonido</a>(t % 400 &lt; 200 ? 2500 : 1200);</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>      <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>    <span class="keywordflow">case</span> SENAL_ADMIN:  <a class="code hl_function" href="interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805">color</a>(180, 0, 255); <a class="code hl_function" href="interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727">sonido</a>(0); <span class="keywordflow">break</span>;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>  }</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>}</div>
+</div>
+<div class="ttc" id="aconfig_8h_html"><div class="ttname"><a href="config_8h.html">config.h</a></div><div class="ttdoc">Pines, tiempos y opciones de hardware. Es el unico archivo que cambia entre la simulacion y el montaj...</div></div>
+<div class="ttc" id="aconfig_8h_html_a122546ed012fb4e1a30d3e5eb4c68bc5"><div class="ttname"><a href="config_8h.html#a122546ed012fb4e1a30d3e5eb4c68bc5">PIN_LCD_RS</a></div><div class="ttdeci">const uint8_t PIN_LCD_RS</div><div class="ttdoc">LCD: seleccion de registro.</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00034">config.h:34</a></div></div>
+<div class="ttc" id="aconfig_8h_html_a4efc8393d12a9f5a9689e8786e596386"><div class="ttname"><a href="config_8h.html#a4efc8393d12a9f5a9689e8786e596386">PIN_BUZZER</a></div><div class="ttdeci">const uint8_t PIN_BUZZER</div><div class="ttdoc">Buzzer activo por modulo.</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00047">config.h:47</a></div></div>
+<div class="ttc" id="aconfig_8h_html_a579374f655e4bc3dd5c1707837d77541"><div class="ttname"><a href="config_8h.html#a579374f655e4bc3dd5c1707837d77541">PIN_LCD_D6</a></div><div class="ttdeci">const uint8_t PIN_LCD_D6</div><div class="ttdoc">LCD: dato 6.</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00038">config.h:38</a></div></div>
+<div class="ttc" id="aconfig_8h_html_a68f0ff1b1fa655ba481cb5c6df3c7300"><div class="ttname"><a href="config_8h.html#a68f0ff1b1fa655ba481cb5c6df3c7300">PIN_RGB_R</a></div><div class="ttdeci">const uint8_t PIN_RGB_R</div><div class="ttdoc">LED RGB: rojo (con 220 ohm)</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00044">config.h:44</a></div></div>
+<div class="ttc" id="aconfig_8h_html_a6f57d998ecadf34613955be49ff7ee12"><div class="ttname"><a href="config_8h.html#a6f57d998ecadf34613955be49ff7ee12">PIN_RGB_G</a></div><div class="ttdeci">const uint8_t PIN_RGB_G</div><div class="ttdoc">LED RGB: verde (con 220 ohm)</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00045">config.h:45</a></div></div>
+<div class="ttc" id="aconfig_8h_html_a8ccb3413b133ad2d2ffb61655fbba4b5"><div class="ttname"><a href="config_8h.html#a8ccb3413b133ad2d2ffb61655fbba4b5">PIN_LCD_D4</a></div><div class="ttdeci">const uint8_t PIN_LCD_D4</div><div class="ttdoc">LCD: dato 4.</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00036">config.h:36</a></div></div>
+<div class="ttc" id="aconfig_8h_html_a9e0662166caae5ae41459cf73cf5e208"><div class="ttname"><a href="config_8h.html#a9e0662166caae5ae41459cf73cf5e208">PIN_LCD_E</a></div><div class="ttdeci">const uint8_t PIN_LCD_E</div><div class="ttdoc">LCD: habilitacion.</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00035">config.h:35</a></div></div>
+<div class="ttc" id="aconfig_8h_html_ad0e651acd687d69537002013e08ecca9"><div class="ttname"><a href="config_8h.html#ad0e651acd687d69537002013e08ecca9">PIN_RGB_B</a></div><div class="ttdeci">const uint8_t PIN_RGB_B</div><div class="ttdoc">LED RGB: azul (con 220 ohm)</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00046">config.h:46</a></div></div>
+<div class="ttc" id="aconfig_8h_html_ae6659a66509a1952a3bbe473405c6598"><div class="ttname"><a href="config_8h.html#ae6659a66509a1952a3bbe473405c6598">PIN_LCD_D7</a></div><div class="ttdeci">const uint8_t PIN_LCD_D7</div><div class="ttdoc">LCD: dato 7.</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00039">config.h:39</a></div></div>
+<div class="ttc" id="aconfig_8h_html_af77a2bf4190b655599d5a9762bfa84aa"><div class="ttname"><a href="config_8h.html#af77a2bf4190b655599d5a9762bfa84aa">PIN_LCD_D5</a></div><div class="ttdeci">const uint8_t PIN_LCD_D5</div><div class="ttdoc">LCD: dato 5.</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00037">config.h:37</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_a0874d1978023710dbb9727b1f30c41ca"><div class="ttname"><a href="interfaz_8cpp.html#a0874d1978023710dbb9727b1f30c41ca">frecuencia</a></div><div class="ttdeci">static unsigned int frecuencia</div><div class="ttdoc">Tono que suena ahora (0 = silencio)</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00010">interfaz.cpp:10</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_a0c4320349fcd38098a84637ce54fc72a"><div class="ttname"><a href="interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a">interfazActualizarSenales</a></div><div class="ttdeci">void interfazActualizarSenales()</div><div class="ttdoc">Tarea: actualiza parpadeos y pitidos.</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00053">interfaz.cpp:53</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_a3365eddba83d004db359a0a33482d254"><div class="ttname"><a href="interfaz_8cpp.html#a3365eddba83d004db359a0a33482d254">lcd</a></div><div class="ttdeci">static LiquidCrystal lcd(PIN_LCD_RS, PIN_LCD_E, PIN_LCD_D4, PIN_LCD_D5, PIN_LCD_D6, PIN_LCD_D7)</div><div class="ttdoc">Pantalla 16x2.</div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_a60b9190345026cd2f46bbd886a14d7cb"><div class="ttname"><a href="interfaz_8cpp.html#a60b9190345026cd2f46bbd886a14d7cb">interfazLinea</a></div><div class="ttdeci">void interfazLinea(uint8_t fila, const char *texto)</div><div class="ttdoc">Escribe una linea completa; solo toca la LCD si el texto cambia.</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00020">interfaz.cpp:20</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_a6c520c0ba2f3f5a7477762d1a76f1494"><div class="ttname"><a href="interfaz_8cpp.html#a6c520c0ba2f3f5a7477762d1a76f1494">interfazSenal</a></div><div class="ttdeci">void interfazSenal(Senal s)</div><div class="ttdoc">Selecciona el patron de LED y buzzer.</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00029">interfaz.cpp:29</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_a7f71d3f25f5fb8cc1b9bc5e193fa627a"><div class="ttname"><a href="interfaz_8cpp.html#a7f71d3f25f5fb8cc1b9bc5e193fa627a">interfazIniciar</a></div><div class="ttdeci">void interfazIniciar()</div><div class="ttdoc">Inicia la LCD y configura los pines del LED y del buzzer.</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00012">interfaz.cpp:12</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_aac03b147df31d310beeb0565bac1d805"><div class="ttname"><a href="interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805">color</a></div><div class="ttdeci">static void color(uint8_t r, uint8_t g, uint8_t b)</div><div class="ttdoc">Fija el color del LED RGB (0 a 255 por canal).</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00036">interfaz.cpp:36</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_ab34e6b9a9bb9c37d4e5d77cc33932a21"><div class="ttname"><a href="interfaz_8cpp.html#ab34e6b9a9bb9c37d4e5d77cc33932a21">actual</a></div><div class="ttdeci">static Senal actual</div><div class="ttdoc">Patron activo.</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00008">interfaz.cpp:8</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_ab70efc90bd10af0f17f6a89dca4a20e2"><div class="ttname"><a href="interfaz_8cpp.html#ab70efc90bd10af0f17f6a89dca4a20e2">pantalla</a></div><div class="ttdeci">static char pantalla[2][17]</div><div class="ttdoc">Texto que ya esta en la LCD.</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00007">interfaz.cpp:7</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_abfecddb299a3d05c55a2a28edf0e9727"><div class="ttname"><a href="interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727">sonido</a></div><div class="ttdeci">static void sonido(unsigned int hz)</div><div class="ttdoc">Emite un tono con tone() o lo detiene con 0; evita reiniciarlo si no cambia.</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00046">interfaz.cpp:46</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_afffe194b4ee601dc31793bf8eaa72803"><div class="ttname"><a href="interfaz_8cpp.html#afffe194b4ee601dc31793bf8eaa72803">inicioSenal</a></div><div class="ttdeci">static unsigned long inicioSenal</div><div class="ttdoc">Instante en que empezo el patron.</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00009">interfaz.cpp:9</a></div></div>
+<div class="ttc" id="ainterfaz_8h_html"><div class="ttname"><a href="interfaz_8h.html">interfaz.h</a></div><div class="ttdoc">LCD 16x2, LED RGB y buzzer sin bloqueos.</div></div>
+<div class="ttc" id="ainterfaz_8h_html_ad94d109e2a4c138fb5e53390d16341c8"><div class="ttname"><a href="interfaz_8h.html#ad94d109e2a4c138fb5e53390d16341c8">Senal</a></div><div class="ttdeci">Senal</div><div class="ttdoc">Patron visual y sonoro.</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8h_source.html#l00007">interfaz.h:7</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<map id="usuarioPorUid" name="usuarioPorUid">
+<area shape="rect" id="Node000001" title=" " alt="" coords="531,29,644,55"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#ae90be72bd1876328a29eaa1d0dd6875e" title="Reacciona a una tarjeta leida segun el estado: registro, asignacion o acceso." alt="" coords="149,5,272,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="517,40,272,25,272,19,517,35"/>
+<area shape="rect" id="Node000004" href="$usuarios_8cpp.html#a137b7dfef4923a741d4cdab49c9cf785" title="Asigna una tarjeta a un puesto y restablece su clave inicial." alt="" coords="320,55,483,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="517,54,483,59,482,54,517,49"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#a962527199e1a144cb05ae59712a2f846" title="Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s." alt="" coords="5,5,101,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="136,21,102,21,102,15,136,15"/>
+<area shape="poly" id="edge4_Node000004_Node000002" title=" " alt="" coords="338,54,260,33,262,28,339,49"/>
+<area shape="rect" id="Node000005" href="$usuarios_8cpp.html#a951975a32f1fdccd581175d7a82a05cc" title=" " alt="" coords="152,55,269,80"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="306,70,270,70,270,65,306,65"/>
+<area shape="rect" id="Node000006" href="$acceso__confort_8ino.html#a4fc01d736fe50cf5b977f755b675f11d" title="Inicializa perifericos, carga usuarios, configura la FSM y arranca las tareas." alt="" coords="24,55,83,80"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="138,70,83,70,83,65,138,65"/>
+</map>

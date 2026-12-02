@@ -1,0 +1,38 @@
+<map id="tareaLector" name="tareaLector">
+<area shape="rect" id="Node000001" title="Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s." alt="" coords="5,56,101,81"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#a3d4e9ef139913ca8bcfdee11b93511a4" title="Inicializa el RC522 con la antena a ganancia maxima." alt="" coords="159,5,262,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,53,156,33,158,38,95,58"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#a3ead1ff7021a192ca7fd03c9975a992e" title="Lector RFID RC522." alt="" coords="372,5,431,31"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="101,61,272,39,358,24,359,29,272,45,102,66"/>
+<area shape="rect" id="Node000004" href="$acceso__confort_8ino.html#ae90be72bd1876328a29eaa1d0dd6875e" title="Reacciona a una tarjeta leida segun el estado: registro, asignacion o acceso." alt="" coords="149,279,272,304"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="66,80,195,266,190,269,62,83"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="262,15,358,15,358,21,262,21"/>
+<area shape="rect" id="Node000005" href="$ambiente_8cpp.html#af5fe88f94d4ee3162db8d23d92b3d1a0" title="Marca si el usuario i esta dentro." alt="" coords="328,55,475,80"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="213,278,224,241,245,190,276,136,296,111,318,89,325,84,328,89,322,93,300,115,280,139,250,192,229,242,218,279"/>
+<area shape="rect" id="Node000006" href="$acceso__confort_8ino.html#a52aec350130d7fa6103ce466e7a9849b" title="Muestra un mensaje breve (1,5 s) en la segunda linea de la LCD." alt="" coords="370,104,433,129"/>
+<area shape="poly" id="edge6_Node000004_Node000006" title=" " alt="" coords="216,277,254,216,284,179,318,146,356,127,358,131,322,151,288,183,259,219,221,280"/>
+<area shape="rect" id="Node000007" href="$structTemporizador.html#a847dcd635f5955505555b4b065bed837" title=" " alt="" coords="531,129,689,155"/>
+<area shape="poly" id="edge11_Node000004_Node000007" title=" " alt="" coords="220,277,259,234,287,210,319,190,368,171,419,157,516,142,517,148,420,162,369,176,321,195,291,214,263,237,224,280"/>
+<area shape="rect" id="Node000008" href="$acceso__confort_8ino.html#ae0247bcf4a7dbc8b3f1fdd9ffef2d9e3" title="Denegacion que no cuenta como intento (horario, tarjeta inactiva)." alt="" coords="364,205,439,231"/>
+<area shape="poly" id="edge8_Node000004_Node000008" title=" " alt="" coords="236,276,319,240,350,229,352,234,321,244,238,281"/>
+<area shape="rect" id="Node000009" href="$acceso__confort_8ino.html#ae735842c448fb9174f4b2922b28896db" title="Cuenta un intento fallido y decide entre ERR y bloqueo." alt="" coords="376,255,427,280"/>
+<area shape="poly" id="edge9_Node000004_Node000009" title=" " alt="" coords="272,281,362,269,363,275,272,286"/>
+<area shape="rect" id="Node000010" href="$acceso__confort_8ino.html#a7082961dd0f57b75e36eb4b3f89768f8" title="Maquina de estados (hasta 32 transiciones)" alt="" coords="378,304,425,329"/>
+<area shape="poly" id="edge10_Node000004_Node000010" title=" " alt="" coords="272,297,365,309,364,315,272,302"/>
+<area shape="rect" id="Node000011" href="$reloj_8cpp.html#a6b3bfb3cf59e8b02c49a1db45ced9434" title=" " alt="" coords="350,353,453,379"/>
+<area shape="poly" id="edge12_Node000004_Node000011" title=" " alt="" coords="239,302,321,338,344,346,342,352,319,343,237,307"/>
+<area shape="rect" id="Node000012" href="$usuarios_8cpp.html#a9444690a92d99ea68c1e0123e24977f8" title=" " alt="" coords="366,403,437,428"/>
+<area shape="poly" id="edge13_Node000004_Node000012" title=" " alt="" coords="225,302,265,344,292,367,321,388,354,402,352,407,319,392,288,372,261,348,221,306"/>
+<area shape="rect" id="Node000013" href="$usuarios_8cpp.html#a137b7dfef4923a741d4cdab49c9cf785" title="Asigna una tarjeta a un puesto y restablece su clave inicial." alt="" coords="320,504,483,529"/>
+<area shape="poly" id="edge14_Node000004_Node000013" title=" " alt="" coords="218,303,231,338,252,386,282,438,322,483,342,496,339,500,318,487,278,441,247,389,226,340,213,305"/>
+<area shape="rect" id="Node000014" href="$usuarios_8cpp.html#adc0b58750a7819a4d3399176eeb0d0c0" title=" " alt="" coords="553,453,667,479"/>
+<area shape="poly" id="edge19_Node000004_Node000014" title=" " alt="" coords="219,303,233,332,254,369,284,407,321,437,375,459,432,471,489,474,540,472,540,478,489,479,432,476,373,464,319,442,280,411,250,372,228,335,215,305"/>
+<area shape="rect" id="Node000017" href="$usuarios_8cpp.html#ab8c4a22c93b48fe3be6cc6bc253f1f33" title=" " alt="" coords="334,553,469,579"/>
+<area shape="poly" id="edge18_Node000004_Node000017" title=" " alt="" coords="216,304,225,349,243,413,275,481,296,513,322,540,327,544,324,548,318,544,292,516,270,484,238,415,220,350,211,305"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="433,118,518,128,517,133,433,123"/>
+<area shape="poly" id="edge15_Node000013_Node000014" title=" " alt="" coords="454,501,543,479,544,485,455,506"/>
+<area shape="rect" id="Node000015" href="$usuarios_8cpp.html#a62edd57d40b70dcb1874144e90c28193" title="Escribe los usuarios en EEPROM (solo bytes que cambian)." alt="" coords="545,504,675,529"/>
+<area shape="poly" id="edge16_Node000013_Node000015" title=" " alt="" coords="483,514,531,514,531,519,483,519"/>
+<area shape="rect" id="Node000016" href="$usuarios_8cpp.html#a0da9116d77aaf54242ea5b3c063c23a5" title=" " alt="" coords="737,504,843,529"/>
+<area shape="poly" id="edge17_Node000015_Node000016" title=" " alt="" coords="675,514,724,514,724,519,675,519"/>
+</map>

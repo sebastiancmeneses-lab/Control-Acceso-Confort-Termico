@@ -1,0 +1,7 @@
+<map id="iniciarLector" name="iniciarLector">
+<area shape="rect" id="Node000001" title="Inicializa el RC522 con la antena a ganancia maxima." alt="" coords="149,31,252,56"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#a4fc01d736fe50cf5b977f755b675f11d" title="Inicializa perifericos, carga usuarios, configura la FSM y arranca las tareas." alt="" coords="24,5,83,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="135,35,82,26,83,20,136,30"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#a962527199e1a144cb05ae59712a2f846" title="Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s." alt="" coords="5,55,101,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="136,57,102,62,101,57,135,51"/>
+</map>

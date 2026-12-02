@@ -1,0 +1,21 @@
+<map id="tareaPantalla" name="tareaPantalla">
+<area shape="rect" id="Node000001" title="Tarea (200 ms): arma las dos lineas de la LCD segun el estado." alt="" coords="5,179,113,204"/>
+<area shape="rect" id="Node000002" href="$ambiente_8cpp.html#af7a89541e8e0a9c82894098256c4b68c" title=" " alt="" coords="217,5,301,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="63,178,76,149,96,111,124,73,160,40,181,29,203,22,205,27,183,34,163,44,128,76,101,114,81,151,68,180"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#a7082961dd0f57b75e36eb4b3f89768f8" title="Maquina de estados (hasta 32 transiciones)" alt="" coords="236,55,283,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="68,177,105,133,131,109,160,89,191,76,221,69,223,74,192,81,163,94,134,114,109,137,72,180"/>
+<area shape="rect" id="Node000004" href="$interfaz_8cpp.html#a60b9190345026cd2f46bbd886a14d7cb" title="Escribe una linea completa; solo toca la LCD si el texto cambia." alt="" coords="206,104,313,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="81,176,118,157,160,138,192,128,193,133,162,143,120,162,84,181"/>
+<area shape="rect" id="Node000006" href="$acceso__confort_8ino.html#a326e57f6359179927742eb487716e41b" title="Copia en destino un asterisco por cada digito escrito." alt="" coords="220,153,299,179"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="113,182,206,170,207,175,114,187"/>
+<area shape="rect" id="Node000007" href="$reloj_8cpp.html#a6b3bfb3cf59e8b02c49a1db45ced9434" title=" " alt="" coords="208,203,311,228"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="114,195,195,205,194,210,113,200"/>
+<area shape="rect" id="Node000008" href="$structTemporizador.html#a9ff5ac92bbfa7cf1b39a08fb01325f10" title=" " alt="" coords="161,252,357,277"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="85,202,162,237,190,246,189,251,160,242,83,207"/>
+<area shape="rect" id="Node000009" href="$usuarios_8cpp.html#a9444690a92d99ea68c1e0123e24977f8" title=" " alt="" coords="224,301,295,327"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="72,202,109,244,134,267,163,286,186,297,211,304,210,309,185,302,160,291,131,271,105,248,68,206"/>
+<area shape="rect" id="Node000010" href="$structTemporizador.html#a3c290a118fe001c20f8edb02789e0053" title=" " alt="" coords="175,351,344,376"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="68,203,101,267,129,304,163,336,175,343,172,347,160,340,125,308,97,270,63,205"/>
+<area shape="rect" id="Node000005" href="$interfaz_8cpp.html#a3365eddba83d004db359a0a33482d254" title="Pantalla 16x2." alt="" coords="405,104,447,129"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="313,114,392,114,392,119,313,119"/>
+</map>

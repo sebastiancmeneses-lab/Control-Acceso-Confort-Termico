@@ -1,0 +1,17 @@
+<map id="ambientePresencia" name="ambientePresencia">
+<area shape="rect" id="Node000001" title="Marca si el usuario i esta dentro." alt="" coords="445,55,592,80"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#aecc8e69e6e4e28f42ae4b0c963b128ed" title="Entrada a OPEN: registra la presencia y enciende el LED verde." alt="" coords="289,5,383,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="457,54,383,33,384,28,459,48"/>
+<area shape="rect" id="Node000005" href="$acceso__confort_8ino.html#ae90be72bd1876328a29eaa1d0dd6875e" title="Reacciona a una tarjeta leida segun el estado: registro, asignacion o acceso." alt="" coords="275,55,397,80"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="432,70,397,70,397,65,432,65"/>
+<area shape="rect" id="Node000007" href="$acceso__confort_8ino.html#ab79e2e2f7d07aa3f06ba84ad17a1ee3d" title="Procesa una tecla dentro del menu de administrador." alt="" coords="288,104,384,129"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="459,86,385,106,383,101,457,81"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#ae08b4b4c0cfef0496e200d6c8368045f" title="Define transiciones y acciones. Compatible con StateMachineLib 1.0 y 1.1." alt="" coords="112,5,227,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="275,21,227,21,227,15,275,15"/>
+<area shape="rect" id="Node000004" href="$acceso__confort_8ino.html#a4fc01d736fe50cf5b977f755b675f11d" title="Inicializa perifericos, carga usuarios, configura la FSM y arranca las tareas." alt="" coords="5,5,64,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="98,21,64,21,64,15,98,15"/>
+<area shape="rect" id="Node000006" href="$acceso__confort_8ino.html#a962527199e1a144cb05ae59712a2f846" title="Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s." alt="" coords="121,55,217,80"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="261,70,217,70,217,65,261,65"/>
+<area shape="rect" id="Node000008" href="$acceso__confort_8ino.html#a2fbef092d4af63fd0e2b913a60d68f49" title="Tarea (10 ms): lee el teclado y actua segun el estado de la FSM." alt="" coords="117,104,222,129"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="274,119,222,119,222,114,274,114"/>
+</map>
