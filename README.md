@@ -3,7 +3,9 @@
 Proyecto de Arquitectura Computacional, Universidad del Cauca (Ingeniería de Sistemas).
 Control de acceso con tarjeta RFID y clave por teclado, y ventilación según el PMV (ISO 7730).
 
-**Integrantes:** [nombres y códigos]
+**Integrantes:** Sebastian Camilo Meneses Hernandez, Issa Camila Campo Alegria, Sergio Alexander Quiñonez
+
+**Docente:** Fulvio Yesid Vivas Cantero
 
 ## Estructura
 | Carpeta | Contenido |
