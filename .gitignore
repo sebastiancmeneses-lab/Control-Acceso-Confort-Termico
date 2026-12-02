@@ -1,0 +1,5 @@
+*.o
+sim
+latex/
+docs/advertencias.txt
+.DS_Store
