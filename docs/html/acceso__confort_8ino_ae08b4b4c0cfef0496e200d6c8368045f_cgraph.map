@@ -1,0 +1,59 @@
+<map id="configurarFsm" name="configurarFsm">
+<area shape="rect" id="Node000001" title="Define transiciones y acciones. Compatible con StateMachineLib 1.0 y 1.1." alt="" coords="5,277,120,303"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#a6105cbedbba5a73232d8b3277e120e28" title="Entrada a ADMIN." alt="" coords="178,203,281,228"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,275,167,238,183,231,185,236,169,243,91,280"/>
+<area shape="rect" id="Node000008" href="$acceso__confort_8ino.html#ac918c6e007d72f112b25a88fdb35f0e6" title="Entrada a ALARMA." alt="" coords="175,55,283,80"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="65,276,76,240,97,190,126,137,145,112,166,89,172,85,175,89,170,93,149,115,131,140,101,192,81,242,70,278"/>
+<area shape="rect" id="Node000009" href="$acceso__confort_8ino.html#a9ffdcb9e28e635f49f24f215ca40fb17" title="Entrada a BLOQUEO." alt="" coords="172,104,287,129"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="68,276,104,212,132,174,166,140,175,134,178,138,170,144,136,177,108,215,72,278"/>
+<area shape="rect" id="Node000010" href="$acceso__confort_8ino.html#ac3e0eb0e30aed38f629ab7c624ac7bb9" title="Entrada a ENROLAR." alt="" coords="176,351,283,376"/>
+<area shape="poly" id="edge13_Node000001_Node000010" title=" " alt="" coords="91,300,169,337,183,343,181,348,167,342,89,305"/>
+<area shape="rect" id="Node000011" href="$acceso__confort_8ino.html#a5ee439236a8612dcc2c5f3b8f3b2d6a8" title="Entrada a ERR." alt="" coords="190,153,269,179"/>
+<area shape="poly" id="edge15_Node000001_Node000011" title=" " alt="" coords="73,275,112,234,166,189,178,182,181,187,170,194,116,238,77,279"/>
+<area shape="rect" id="Node000012" href="$acceso__confort_8ino.html#aa948c905f8a1e48c9ca3669c7b567d6a" title="Entrada a HORA." alt="" coords="183,400,275,425"/>
+<area shape="poly" id="edge18_Node000001_Node000012" title=" " alt="" coords="77,301,115,342,170,386,178,392,176,396,166,391,112,346,73,305"/>
+<area shape="rect" id="Node000014" href="$acceso__confort_8ino.html#a07f686b94c741c1cab82e3b6687fde74" title="Entrada a IDLE: limpia el estado y deja el LED en reposo." alt="" coords="187,449,272,475"/>
+<area shape="poly" id="edge21_Node000001_Node000014" title=" " alt="" coords="72,302,108,365,136,403,170,436,176,441,173,445,166,440,132,406,103,368,68,304"/>
+<area shape="rect" id="Node000015" href="$acceso__confort_8ino.html#aecc8e69e6e4e28f42ae4b0c963b128ed" title="Entrada a OPEN: registra la presencia y enciende el LED verde." alt="" coords="182,5,277,31"/>
+<area shape="poly" id="edge24_Node000001_Node000015" title=" " alt="" coords="63,277,72,233,90,170,121,101,141,69,166,40,171,36,174,40,170,44,146,72,125,104,95,172,77,234,68,278"/>
+<area shape="rect" id="Node000017" href="$acceso__confort_8ino.html#aede369cde3dae114f9ee0f336cb395b8" title="Entrada a PIN: inicia el limite de 15 s." alt="" coords="189,252,270,277"/>
+<area shape="poly" id="edge28_Node000001_Node000017" title=" " alt="" coords="120,279,175,270,175,275,121,284"/>
+<area shape="rect" id="Node000018" href="$acceso__confort_8ino.html#a6c8411bf48509fa27c4e7bfcd99e8c1d" title="Entrada a PIN_NUEVO." alt="" coords="168,301,291,327"/>
+<area shape="poly" id="edge32_Node000001_Node000018" title=" " alt="" coords="121,296,155,301,154,306,120,301"/>
+<area shape="rect" id="Node000019" href="$acceso__confort_8ino.html#a7082961dd0f57b75e36eb4b3f89768f8" title="Maquina de estados (hasta 32 transiciones)" alt="" coords="206,499,253,524"/>
+<area shape="poly" id="edge36_Node000001_Node000019" title=" " alt="" coords="70,302,81,338,101,387,131,439,149,464,170,485,194,499,191,504,166,489,145,467,126,442,97,389,76,340,65,304"/>
+<area shape="rect" id="Node000020" href="$acceso__confort_8ino.html#a494b7c337f3f96b7cd4148e30ed9b14d" title="Salida de BLOQUEO: reinicia el contador de intentos." alt="" coords="178,548,281,573"/>
+<area shape="poly" id="edge37_Node000001_Node000020" title=" " alt="" coords="68,302,77,346,95,408,125,475,146,507,170,535,174,539,171,543,166,539,141,510,121,478,90,410,72,347,63,303"/>
+<area shape="rect" id="Node000003" href="$structTemporizador.html#a847dcd635f5955505555b4b065bed837" title=" " alt="" coords="339,153,497,179"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="278,200,355,180,356,185,279,205"/>
+<area shape="rect" id="Node000004" href="$interfaz_8cpp.html#a6c520c0ba2f3f5a7477762d1a76f1494" title="Selecciona el patron de LED y buzzer." alt="" coords="364,228,472,253"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="281,220,350,229,350,234,281,225"/>
+<area shape="rect" id="Node000005" href="$interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a" title="Tarea: actualiza parpadeos y pitidos." alt="" coords="545,228,733,253"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="472,238,532,238,532,243,472,243"/>
+<area shape="rect" id="Node000006" href="$interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805" title="Fija el color del LED RGB (0 a 255 por canal)." alt="" coords="787,203,841,228"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="727,225,773,219,773,224,728,231"/>
+<area shape="rect" id="Node000007" href="$interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727" title="Emite un tono con tone() o lo detiene con 0; evita reiniciarlo si no cambia." alt="" coords="781,252,847,277"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="732,251,768,256,767,261,731,256"/>
+<area shape="poly" id="edge8_Node000008_Node000003" title=" " alt="" coords="266,78,292,89,387,144,384,148,289,94,264,83"/>
+<area shape="poly" id="edge9_Node000008_Node000004" title=" " alt="" coords="276,78,293,89,311,115,318,139,325,164,341,190,358,206,378,219,375,223,355,210,337,193,320,166,313,141,306,117,289,93,273,82"/>
+<area shape="poly" id="edge11_Node000009_Node000003" title=" " alt="" coords="279,127,356,147,355,152,278,132"/>
+<area shape="poly" id="edge12_Node000009_Node000004" title=" " alt="" coords="269,127,292,140,317,164,340,189,383,219,380,223,337,193,313,168,289,144,266,132"/>
+<area shape="poly" id="edge14_Node000010_Node000004" title=" " alt="" coords="266,348,289,337,345,299,391,261,395,265,349,303,292,342,269,353"/>
+<area shape="poly" id="edge16_Node000011_Node000003" title=" " alt="" coords="269,163,325,163,325,169,269,169"/>
+<area shape="poly" id="edge17_Node000011_Node000004" title=" " alt="" coords="264,176,373,220,371,225,262,181"/>
+<area shape="poly" id="edge19_Node000012_Node000004" title=" " alt="" coords="270,397,289,387,335,336,396,263,400,266,339,339,292,391,272,402"/>
+<area shape="rect" id="Node000013" href="$acceso__confort_8ino.html#a3b8bcf8231280a23ce4617b665bc095f" title="Borra los digitos escritos." alt="" coords="359,351,477,376"/>
+<area shape="poly" id="edge20_Node000012_Node000013" title=" " alt="" coords="275,398,355,377,356,382,276,403"/>
+<area shape="poly" id="edge22_Node000014_Node000004" title=" " alt="" coords="271,448,289,436,307,413,316,391,323,367,336,338,366,297,394,262,398,265,370,300,341,341,328,368,321,393,312,416,292,440,274,452"/>
+<area shape="poly" id="edge23_Node000014_Node000013" title=" " alt="" coords="264,447,289,436,384,381,387,386,292,440,266,452"/>
+<area shape="poly" id="edge26_Node000015_Node000003" title=" " alt="" coords="270,28,292,40,324,64,354,91,400,141,396,144,350,95,321,68,289,44,268,33"/>
+<area shape="poly" id="edge27_Node000015_Node000004" title=" " alt="" coords="278,29,293,40,307,59,315,78,319,115,322,151,329,170,341,190,357,206,376,219,373,224,354,210,337,193,324,172,317,152,314,115,310,80,302,62,289,44,274,33"/>
+<area shape="rect" id="Node000016" href="$ambiente_8cpp.html#af5fe88f94d4ee3162db8d23d92b3d1a0" title="Marca si el usuario i esta dentro." alt="" coords="345,5,491,31"/>
+<area shape="poly" id="edge25_Node000015_Node000016" title=" " alt="" coords="277,15,331,15,331,21,277,21"/>
+<area shape="poly" id="edge29_Node000017_Node000003" title=" " alt="" coords="264,249,289,238,384,184,387,188,292,243,266,254"/>
+<area shape="poly" id="edge30_Node000017_Node000004" title=" " alt="" coords="270,257,350,247,351,252,270,262"/>
+<area shape="poly" id="edge31_Node000017_Node000013" title=" " alt="" coords="264,275,292,288,387,341,384,346,289,292,262,280"/>
+<area shape="poly" id="edge33_Node000018_Node000003" title=" " alt="" coords="271,299,289,288,305,271,313,253,321,235,337,215,378,183,381,188,341,219,326,238,318,256,309,273,292,292,274,303"/>
+<area shape="poly" id="edge34_Node000018_Node000004" title=" " alt="" coords="262,299,370,256,372,261,264,304"/>
+<area shape="poly" id="edge35_Node000018_Node000013" title=" " alt="" coords="279,324,356,344,355,350,278,329"/>
+</map>

@@ -1,0 +1,15 @@
+<map id="entrarOpen" name="entrarOpen">
+<area shape="rect" id="Node000001" title="Entrada a OPEN: registra la presencia y enciende el LED verde." alt="" coords="5,55,100,80"/>
+<area shape="rect" id="Node000002" href="$ambiente_8cpp.html#af5fe88f94d4ee3162db8d23d92b3d1a0" title="Marca si el usuario i esta dentro." alt="" coords="154,5,301,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,52,167,32,169,37,99,57"/>
+<area shape="rect" id="Node000003" href="$structTemporizador.html#a847dcd635f5955505555b4b065bed837" title=" " alt="" coords="148,55,307,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="100,65,134,65,134,70,100,70"/>
+<area shape="rect" id="Node000004" href="$interfaz_8cpp.html#a6c520c0ba2f3f5a7477762d1a76f1494" title="Selecciona el patron de LED y buzzer." alt="" coords="173,104,281,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="99,77,169,98,167,103,98,83"/>
+<area shape="rect" id="Node000005" href="$interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a" title="Tarea: actualiza parpadeos y pitidos." alt="" coords="355,104,543,129"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="282,114,341,114,341,119,282,119"/>
+<area shape="rect" id="Node000006" href="$interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805" title="Fija el color del LED RGB (0 a 255 por canal)." alt="" coords="596,79,651,104"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="536,101,582,95,583,100,537,107"/>
+<area shape="rect" id="Node000007" href="$interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727" title="Emite un tono con tone() o lo detiene con 0; evita reiniciarlo si no cambia." alt="" coords="591,128,656,153"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="541,127,577,132,577,137,541,132"/>
+</map>

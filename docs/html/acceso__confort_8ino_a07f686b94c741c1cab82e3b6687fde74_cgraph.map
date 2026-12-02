@@ -1,0 +1,13 @@
+<map id="entrarIdle" name="entrarIdle">
+<area shape="rect" id="Node000001" title="Entrada a IDLE: limpia el estado y deja el LED en reposo." alt="" coords="5,56,91,81"/>
+<area shape="rect" id="Node000002" href="$interfaz_8cpp.html#a6c520c0ba2f3f5a7477762d1a76f1494" title="Selecciona el patron de LED y buzzer." alt="" coords="144,31,252,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="90,59,130,52,131,57,91,64"/>
+<area shape="rect" id="Node000006" href="$acceso__confort_8ino.html#a3b8bcf8231280a23ce4617b665bc095f" title="Borra los digitos escritos." alt="" coords="139,80,257,105"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="91,73,126,78,125,84,90,78"/>
+<area shape="rect" id="Node000003" href="$interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a" title="Tarea: actualiza parpadeos y pitidos." alt="" coords="305,31,493,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="252,41,291,41,291,46,252,46"/>
+<area shape="rect" id="Node000004" href="$interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805" title="Fija el color del LED RGB (0 a 255 por canal)." alt="" coords="547,5,601,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="487,28,533,21,533,26,488,33"/>
+<area shape="rect" id="Node000005" href="$interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727" title="Emite un tono con tone() o lo detiene con 0; evita reiniciarlo si no cambia." alt="" coords="541,55,607,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="492,53,528,58,527,64,491,59"/>
+</map>

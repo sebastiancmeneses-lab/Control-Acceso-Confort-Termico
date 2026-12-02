@@ -1,0 +1,38 @@
+<map id="interfazActualizarSenales" name="interfazActualizarSenales">
+<area shape="rect" id="Node000001" title="Tarea: actualiza parpadeos y pitidos." alt="" coords="601,228,789,253"/>
+<area shape="rect" id="Node000002" href="$interfaz_8cpp.html#a6c520c0ba2f3f5a7477762d1a76f1494" title="Selecciona el patron de LED y buzzer." alt="" coords="445,228,553,253"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="588,243,554,243,554,238,588,238"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#a6105cbedbba5a73232d8b3277e120e28" title="Entrada a ADMIN." alt="" coords="285,5,387,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="489,215,476,178,457,132,430,85,396,44,379,33,382,28,399,40,435,82,462,130,481,176,494,214"/>
+<area shape="rect" id="Node000006" href="$acceso__confort_8ino.html#ac918c6e007d72f112b25a88fdb35f0e6" title="Entrada a ALARMA." alt="" coords="282,55,390,80"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="485,217,450,156,425,122,396,93,378,83,381,78,399,89,429,119,454,153,489,214"/>
+<area shape="rect" id="Node000007" href="$acceso__confort_8ino.html#a9ffdcb9e28e635f49f24f215ca40fb17" title="Entrada a BLOQUEO." alt="" coords="279,104,393,129"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="478,219,442,181,396,143,375,132,377,127,399,138,445,177,481,216"/>
+<area shape="rect" id="Node000008" href="$acceso__confort_8ino.html#ac3e0eb0e30aed38f629ab7c624ac7bb9" title="Entrada a ENROLAR." alt="" coords="283,153,389,179"/>
+<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="460,224,396,192,370,181,372,176,398,188,463,219"/>
+<area shape="rect" id="Node000009" href="$acceso__confort_8ino.html#a5ee439236a8612dcc2c5f3b8f3b2d6a8" title="Entrada a ERR." alt="" coords="297,203,375,228"/>
+<area shape="poly" id="edge11_Node000002_Node000009" title=" " alt="" coords="431,233,375,224,376,219,432,228"/>
+<area shape="rect" id="Node000010" href="$acceso__confort_8ino.html#aa948c905f8a1e48c9ca3669c7b567d6a" title="Entrada a HORA." alt="" coords="290,252,382,277"/>
+<area shape="poly" id="edge13_Node000002_Node000010" title=" " alt="" coords="432,253,383,261,382,255,431,248"/>
+<area shape="rect" id="Node000011" href="$acceso__confort_8ino.html#a07f686b94c741c1cab82e3b6687fde74" title="Entrada a IDLE: limpia el estado y deja el LED en reposo." alt="" coords="293,301,379,327"/>
+<area shape="poly" id="edge15_Node000002_Node000011" title=" " alt="" coords="461,262,398,291,370,304,368,299,396,286,459,257"/>
+<area shape="rect" id="Node000012" href="$acceso__confort_8ino.html#aecc8e69e6e4e28f42ae4b0c963b128ed" title="Entrada a OPEN: registra la presencia y enciende el LED verde." alt="" coords="289,351,383,376"/>
+<area shape="poly" id="edge17_Node000002_Node000012" title=" " alt="" coords="481,266,445,303,399,340,375,353,373,348,396,336,441,299,477,262"/>
+<area shape="rect" id="Node000013" href="$acceso__confort_8ino.html#aede369cde3dae114f9ee0f336cb395b8" title="Entrada a PIN: inicia el limite de 15 s." alt="" coords="295,400,377,425"/>
+<area shape="poly" id="edge19_Node000002_Node000013" title=" " alt="" coords="489,267,454,327,429,360,399,389,378,402,375,398,396,385,425,357,449,324,484,264"/>
+<area shape="rect" id="Node000014" href="$acceso__confort_8ino.html#a6c8411bf48509fa27c4e7bfcd99e8c1d" title="Entrada a PIN_NUEVO." alt="" coords="275,449,397,475"/>
+<area shape="poly" id="edge21_Node000002_Node000014" title=" " alt="" coords="493,268,481,305,461,350,434,397,399,439,380,451,377,447,396,435,430,394,456,348,476,303,488,266"/>
+<area shape="rect" id="Node000004" href="$acceso__confort_8ino.html#ae08b4b4c0cfef0496e200d6c8368045f" title="Define transiciones y acciones. Compatible con StateMachineLib 1.0 y 1.1." alt="" coords="112,228,227,253"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="282,40,276,44,256,66,237,90,208,143,188,192,177,228,172,227,183,190,203,141,233,87,252,62,273,40,278,36"/>
+<area shape="rect" id="Node000005" href="$acceso__confort_8ino.html#a4fc01d736fe50cf5b977f755b675f11d" title="Inicializa perifericos, carga usuarios, configura la FSM y arranca las tareas." alt="" coords="5,228,64,253"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="98,243,64,243,64,238,98,238"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="283,89,276,93,242,127,214,165,179,229,174,227,210,162,238,124,273,89,280,84"/>
+<area shape="poly" id="edge8_Node000007_Node000004" title=" " alt="" coords="285,138,276,143,248,164,222,188,183,230,179,226,218,184,244,160,273,138,282,133"/>
+<area shape="poly" id="edge10_Node000008_Node000004" title=" " alt="" coords="290,186,276,192,197,230,194,225,274,188,288,181"/>
+<area shape="poly" id="edge12_Node000009_Node000004" title=" " alt="" coords="283,226,228,235,227,229,283,221"/>
+<area shape="poly" id="edge14_Node000010_Node000004" title=" " alt="" coords="276,259,227,252,228,246,277,253"/>
+<area shape="poly" id="edge16_Node000011_Node000004" title=" " alt="" coords="291,299,274,291,196,256,199,251,276,286,293,294"/>
+<area shape="poly" id="edge18_Node000012_Node000004" title=" " alt="" coords="285,347,273,340,219,296,180,255,184,252,222,292,276,336,288,342"/>
+<area shape="poly" id="edge20_Node000013_Node000004" title=" " alt="" coords="282,396,273,389,239,356,210,318,174,255,179,252,215,315,243,352,276,385,285,391"/>
+<area shape="poly" id="edge22_Node000014_Node000004" title=" " alt="" coords="280,444,273,439,233,392,204,339,183,290,172,254,177,253,188,288,209,337,238,389,277,435,284,440"/>
+</map>

@@ -1,0 +1,9 @@
+<map id="Temporizador::vencido" name="Temporizador::vencido">
+<area shape="rect" id="Node000001" title=" " alt="" coords="197,55,367,80"/>
+<area shape="rect" id="Node000002" href="$ambiente_8cpp.html#a74c5728cb4b02bd390b015f2e47ded1e" title="Tarea: PMV y ventilador." alt="" coords="5,5,149,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,54,130,33,131,28,216,49"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#abafb43f1f3080d065ab50e90cfd37866" title="Genera eventos por intrusion y por vencimiento, y actualiza la FSM." alt="" coords="35,55,119,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,70,120,70,120,65,183,65"/>
+<area shape="rect" id="Node000004" href="$acceso__confort_8ino.html#ae254b2ab066de754468d37cdb4f942c9" title="Tarea (200 ms): arma las dos lineas de la LCD segun el estado." alt="" coords="23,104,131,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="216,86,131,107,130,101,215,81"/>
+</map>

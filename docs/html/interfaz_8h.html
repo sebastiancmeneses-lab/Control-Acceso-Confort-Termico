@@ -1,0 +1,297 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Referencia del archivo firmware/acceso_confort/interfaz.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - RFID, clave, PMV y ventilacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a class="el" href="dir_1e9a161b12b4d4d56e2d72b53e0f20c4.html">acceso_confort</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#enum-members">Enumeraciones</a> &#124;
+<a href="#func-members">Funciones</a>  </div>
+  <div class="headertitle"><div class="title">Referencia del archivo interfaz.h</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>LCD 16x2, LED RGB y buzzer sin bloqueos.  
+<a href="#details">Más...</a></p>
+<div class="textblock"><code>#include &lt;Arduino.h&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependencias incluidas en interfaz.h:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="interfaz_8h__incl.svg" width="194" height="124"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Gráfico de los archivos que directa o indirectamente incluyen a este archivo:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="interfaz_8h__dep__incl.svg" width="400" height="139"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="interfaz_8h_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumeraciones</h2></td></tr>
+<tr class="memitem:ad94d109e2a4c138fb5e53390d16341c8" id="r_ad94d109e2a4c138fb5e53390d16341c8"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="interfaz_8h.html#ad94d109e2a4c138fb5e53390d16341c8">Senal</a> : uint8_t { <br />
+&#160;&#160;<b>SENAL_REPOSO</b>
+, <b>SENAL_ESPERA</b>
+, <b>SENAL_ACCESO</b>
+, <b>SENAL_ERROR</b>
+, <br />
+&#160;&#160;<b>SENAL_BLOQUEO</b>
+, <b>SENAL_ALARMA</b>
+, <b>SENAL_ADMIN</b>
+<br />
+ }</td></tr>
+<tr class="memdesc:ad94d109e2a4c138fb5e53390d16341c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Patron visual y sonoro.  <a href="interfaz_8h.html#ad94d109e2a4c138fb5e53390d16341c8">Más...</a><br /></td></tr>
+<tr class="separator:ad94d109e2a4c138fb5e53390d16341c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:a7f71d3f25f5fb8cc1b9bc5e193fa627a" id="r_a7f71d3f25f5fb8cc1b9bc5e193fa627a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="interfaz_8h.html#a7f71d3f25f5fb8cc1b9bc5e193fa627a">interfazIniciar</a> ()</td></tr>
+<tr class="memdesc:a7f71d3f25f5fb8cc1b9bc5e193fa627a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicia la LCD y configura los pines del LED y del buzzer.  <br /></td></tr>
+<tr class="separator:a7f71d3f25f5fb8cc1b9bc5e193fa627a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a60b9190345026cd2f46bbd886a14d7cb" id="r_a60b9190345026cd2f46bbd886a14d7cb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="interfaz_8h.html#a60b9190345026cd2f46bbd886a14d7cb">interfazLinea</a> (uint8_t fila, const char *texto)</td></tr>
+<tr class="memdesc:a60b9190345026cd2f46bbd886a14d7cb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Escribe una linea completa; solo toca la LCD si el texto cambia.  <br /></td></tr>
+<tr class="separator:a60b9190345026cd2f46bbd886a14d7cb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c520c0ba2f3f5a7477762d1a76f1494" id="r_a6c520c0ba2f3f5a7477762d1a76f1494"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="interfaz_8h.html#a6c520c0ba2f3f5a7477762d1a76f1494">interfazSenal</a> (<a class="el" href="interfaz_8h.html#ad94d109e2a4c138fb5e53390d16341c8">Senal</a> s)</td></tr>
+<tr class="memdesc:a6c520c0ba2f3f5a7477762d1a76f1494"><td class="mdescLeft">&#160;</td><td class="mdescRight">Selecciona el patron de LED y buzzer.  <br /></td></tr>
+<tr class="separator:a6c520c0ba2f3f5a7477762d1a76f1494"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0c4320349fcd38098a84637ce54fc72a" id="r_a0c4320349fcd38098a84637ce54fc72a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="interfaz_8h.html#a0c4320349fcd38098a84637ce54fc72a">interfazActualizarSenales</a> ()</td></tr>
+<tr class="memdesc:a0c4320349fcd38098a84637ce54fc72a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea: actualiza parpadeos y pitidos.  <br /></td></tr>
+<tr class="separator:a0c4320349fcd38098a84637ce54fc72a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descripción detallada</h2>
+<div class="textblock"><p>LCD 16x2, LED RGB y buzzer sin bloqueos. </p>
+
+<p class="definition">Definición en el archivo <a class="el" href="interfaz_8h_source.html">interfaz.h</a>.</p>
+</div><h2 class="groupheader">Documentación de enumeraciones</h2>
+<a id="ad94d109e2a4c138fb5e53390d16341c8" name="ad94d109e2a4c138fb5e53390d16341c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad94d109e2a4c138fb5e53390d16341c8">&#9670;&#160;</a></span>Senal</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="interfaz_8h.html#ad94d109e2a4c138fb5e53390d16341c8">Senal</a> : uint8_t</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Patron visual y sonoro. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="interfaz_8h_source.html#l00007">7</a> del archivo <a class="el" href="interfaz_8h_source.html">interfaz.h</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Documentación de funciones</h2>
+<a id="a0c4320349fcd38098a84637ce54fc72a" name="a0c4320349fcd38098a84637ce54fc72a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c4320349fcd38098a84637ce54fc72a">&#9670;&#160;</a></span>interfazActualizarSenales()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void interfazActualizarSenales </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Tarea: actualiza parpadeos y pitidos. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="interfaz_8cpp_source.html#l00053">53</a> del archivo <a class="el" href="interfaz_8cpp_source.html">interfaz.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="interfaz_8h_a0c4320349fcd38098a84637ce54fc72a_cgraph.svg" width="312" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="interfaz_8h_a0c4320349fcd38098a84637ce54fc72a_icgraph.svg" width="795" height="480"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a7f71d3f25f5fb8cc1b9bc5e193fa627a" name="a7f71d3f25f5fb8cc1b9bc5e193fa627a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f71d3f25f5fb8cc1b9bc5e193fa627a">&#9670;&#160;</a></span>interfazIniciar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void interfazIniciar </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicia la LCD y configura los pines del LED y del buzzer. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="interfaz_8cpp_source.html#l00012">12</a> del archivo <a class="el" href="interfaz_8cpp_source.html">interfaz.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="interfaz_8h_a7f71d3f25f5fb8cc1b9bc5e193fa627a_cgraph.svg" width="212" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="interfaz_8h_a7f71d3f25f5fb8cc1b9bc5e193fa627a_icgraph.svg" width="230" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a60b9190345026cd2f46bbd886a14d7cb" name="a60b9190345026cd2f46bbd886a14d7cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60b9190345026cd2f46bbd886a14d7cb">&#9670;&#160;</a></span>interfazLinea()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void interfazLinea </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>fila</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>texto</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Escribe una linea completa; solo toca la LCD si el texto cambia. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="interfaz_8cpp_source.html#l00020">20</a> del archivo <a class="el" href="interfaz_8cpp_source.html">interfaz.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="interfaz_8h_a60b9190345026cd2f46bbd886a14d7cb_cgraph.svg" width="207" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="interfaz_8h_a60b9190345026cd2f46bbd886a14d7cb_icgraph.svg" width="274" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6c520c0ba2f3f5a7477762d1a76f1494" name="a6c520c0ba2f3f5a7477762d1a76f1494"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c520c0ba2f3f5a7477762d1a76f1494">&#9670;&#160;</a></span>interfazSenal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void interfazSenal </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="interfaz_8h.html#ad94d109e2a4c138fb5e53390d16341c8">Senal</a>&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Selecciona el patron de LED y buzzer. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="interfaz_8cpp_source.html#l00029">29</a> del archivo <a class="el" href="interfaz_8cpp_source.html">interfaz.cpp</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="interfaz_8h_a6c520c0ba2f3f5a7477762d1a76f1494_cgraph.svg" width="468" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="interfaz_8h_a6c520c0ba2f3f5a7477762d1a76f1494_icgraph.svg" width="559" height="480"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

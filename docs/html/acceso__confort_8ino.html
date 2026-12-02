@@ -1,0 +1,2212 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Referencia del archivo firmware/acceso_confort/acceso_confort.ino</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - RFID, clave, PMV y ventilacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a class="el" href="dir_1e9a161b12b4d4d56e2d72b53e0f20c4.html">acceso_confort</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#enum-members">Enumeraciones</a> &#124;
+<a href="#func-members">Funciones</a> &#124;
+<a href="#var-members">Variables</a>  </div>
+  <div class="headertitle"><div class="title">Referencia del archivo acceso_confort.ino</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;AsyncTaskLib.h&gt;</code><br />
+<code>#include &lt;Keypad.h&gt;</code><br />
+<code>#include &lt;MFRC522.h&gt;</code><br />
+<code>#include &lt;SPI.h&gt;</code><br />
+<code>#include &quot;StateMachineLib.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="ambiente_8h_source.html">ambiente.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="config_8h_source.html">config.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="interfaz_8h_source.html">interfaz.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="reloj_8h_source.html">reloj.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="usuarios_8h_source.html">usuarios.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Gráfico de dependencias incluidas en acceso_confort.ino:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino__incl.svg" width="964" height="271"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+</div>
+<p><a href="acceso__confort_8ino_source.html">Ir al código fuente de este archivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumeraciones</h2></td></tr>
+<tr class="memitem:a629a397efa2ed44ab144d9e7f423da8b" id="r_a629a397efa2ed44ab144d9e7f423da8b"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8b">Estado</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8ba0b17c791eed2d9a219368bb9105854f7">ST_HORA</a>
+, <a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8ba51259aa3f18da00c6f22b30426f9f5ae">ST_ENROLAR</a>
+, <a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8bac32b2b265eef91b3005187d235c2cfd6">ST_IDLE</a>
+, <a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8bab7ba0e74195937c031fcb0089b9d388d">ST_PIN</a>
+, <br />
+&#160;&#160;<a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8ba2a4f007e78fea342e154ad3d396e2b08">ST_PIN_NUEVO</a>
+, <a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8bad5fffe5ef68831e1d57e9e8a5a5c8bfe">ST_OPEN</a>
+, <a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8ba8f643417f5a8b1b67a16a0db3959cb10">ST_ERR</a>
+, <a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8ba388c915263289ce62c50a394621b1b8e">ST_BLOQUEO</a>
+, <br />
+&#160;&#160;<a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8ba653a8d5730f3869202e3818d405a6c7b">ST_ALARMA</a>
+, <a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8ba33d2a4a332c124ba6bd114ab0e72725e">ST_ADMIN</a>
+, <a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8bac29f43ff912d044fcae451aac2686636">NUM_ESTADOS</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:a629a397efa2ed44ab144d9e7f423da8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Estados de la FSM.  <a href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8b">Más...</a><br /></td></tr>
+<tr class="separator:a629a397efa2ed44ab144d9e7f423da8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7a8537c1146cf24680a8ae1208959bb" id="r_af7a8537c1146cf24680a8ae1208959bb"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bb">Evento</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bbabfe18a12e47d3bfecebb491862272beb">EV_NADA</a>
+, <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bbab9b4637521bfcf1ae8da37630197f4a1">EV_HORA_OK</a>
+, <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bbaeb6a847b60a184cd57938e5034fde1d9">EV_ENROLAR</a>
+, <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bba5545b3cf3ca9612790f9e4f0ad833c1c">EV_ENROLADO</a>
+, <br />
+&#160;&#160;<a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bba4870f6e8edcf54c5ff6235ecca6153f3">EV_TARJETA</a>
+, <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bba6c366cb22182487046674af0dbf25e15">EV_ACCESO</a>
+, <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bba249fdfb54db06083ff9e49868978879f">EV_CAMBIAR_PIN</a>
+, <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bbae4cf1f27fd4b75d24098e931f2e93bd9">EV_ERROR</a>
+, <br />
+&#160;&#160;<a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bba8a9a06aad88d9ea815b935f12b4253aa">EV_BLOQUEAR</a>
+, <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bba36e5603c97c3e4fb4d3a40d937c0914d">EV_FIN</a>
+, <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bba776b93047144b5d8bf002b5d987d1235">EV_INTRUSION</a>
+, <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bba985bae7d2cc763628530771d61f7a08f">EV_ADMIN</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:af7a8537c1146cf24680a8ae1208959bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Eventos que disparan transiciones.  <a href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bb">Más...</a><br /></td></tr>
+<tr class="separator:af7a8537c1146cf24680a8ae1208959bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a459c6c063acff67419c258bd5339733a" id="r_a459c6c063acff67419c258bd5339733a"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733a">PasoAdmin</a> : uint8_t { <br />
+&#160;&#160;<a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733aa398d979ce38cef9310ad38b572b6580b">AD_MENU</a>
+, <a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733aa05bb3b67639a6ae6c88faa1d53aa7937">AD_USUARIO</a>
+, <a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733aaccb99f0ddb56950cb7dfc2a503d2cd2e">AD_TARJETA</a>
+, <a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733aa0e3e0afb1a972731c22ecc34d77828f0">AD_ROL</a>
+, <br />
+&#160;&#160;<a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733aa43c8208a9c0be9a80ca34dd7ea9982f0">AD_HORA</a>
+<br />
+ }</td></tr>
+<tr class="memdesc:a459c6c063acff67419c258bd5339733a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pasos internos del menu de administrador.  <a href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733a">Más...</a><br /></td></tr>
+<tr class="separator:a459c6c063acff67419c258bd5339733a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funciones</h2></td></tr>
+<tr class="memitem:a7082961dd0f57b75e36eb4b3f89768f8" id="r_a7082961dd0f57b75e36eb4b3f89768f8"><td class="memItemLeft" align="right" valign="top"><a id="a7082961dd0f57b75e36eb4b3f89768f8" name="a7082961dd0f57b75e36eb4b3f89768f8"></a>
+static StateMachine&#160;</td><td class="memItemRight" valign="bottom"><b>fsm</b> (<a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8bac29f43ff912d044fcae451aac2686636">NUM_ESTADOS</a>, 32)</td></tr>
+<tr class="memdesc:a7082961dd0f57b75e36eb4b3f89768f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maquina de estados (hasta 32 transiciones) <br /></td></tr>
+<tr class="separator:a7082961dd0f57b75e36eb4b3f89768f8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a54789aac4565e59a84ec414b9ba89507" id="r_a54789aac4565e59a84ec414b9ba89507"><td class="memItemLeft" align="right" valign="top"><a id="a54789aac4565e59a84ec414b9ba89507" name="a54789aac4565e59a84ec414b9ba89507"></a>
+static Keypad&#160;</td><td class="memItemRight" valign="bottom"><b>teclado</b> (makeKeymap(<a class="el" href="acceso__confort_8ino.html#af74574d1f206ad7749528b8e4e48494b">filas4x4</a>), <a class="el" href="acceso__confort_8ino.html#aea307bf585ff23400dcdb9eabff8af30">pinesFilas</a>, <a class="el" href="acceso__confort_8ino.html#a59a36c138f051793bac262f2c32343db">pinesCols</a>, 4, 4)</td></tr>
+<tr class="memdesc:a54789aac4565e59a84ec414b9ba89507"><td class="mdescLeft">&#160;</td><td class="mdescRight">Teclado matricial. <br /></td></tr>
+<tr class="separator:a54789aac4565e59a84ec414b9ba89507"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3ead1ff7021a192ca7fd03c9975a992e" id="r_a3ead1ff7021a192ca7fd03c9975a992e"><td class="memItemLeft" align="right" valign="top"><a id="a3ead1ff7021a192ca7fd03c9975a992e" name="a3ead1ff7021a192ca7fd03c9975a992e"></a>
+static MFRC522&#160;</td><td class="memItemRight" valign="bottom"><b>lector</b> (<a class="el" href="config_8h.html#aa1df9bb9b85de38e2f4ca530e214e5d1">PIN_RFID_SS</a>, <a class="el" href="config_8h.html#a2935462261bbe8fcfa4b82a28797b16c">PIN_RFID_RST</a>)</td></tr>
+<tr class="memdesc:a3ead1ff7021a192ca7fd03c9975a992e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lector RFID RC522. <br /></td></tr>
+<tr class="separator:a3ead1ff7021a192ca7fd03c9975a992e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a52aec350130d7fa6103ce466e7a9849b" id="r_a52aec350130d7fa6103ce466e7a9849b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a52aec350130d7fa6103ce466e7a9849b">avisar</a> (const char *texto)</td></tr>
+<tr class="memdesc:a52aec350130d7fa6103ce466e7a9849b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Muestra un mensaje breve (1,5 s) en la segunda linea de la LCD.  <br /></td></tr>
+<tr class="separator:a52aec350130d7fa6103ce466e7a9849b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3b8bcf8231280a23ce4617b665bc095f" id="r_a3b8bcf8231280a23ce4617b665bc095f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a3b8bcf8231280a23ce4617b665bc095f">limpiarEntrada</a> ()</td></tr>
+<tr class="memdesc:a3b8bcf8231280a23ce4617b665bc095f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Borra los digitos escritos.  <br /></td></tr>
+<tr class="separator:a3b8bcf8231280a23ce4617b665bc095f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1f88d432b9bccae1c7c4c8bfe4a8b1a7" id="r_a1f88d432b9bccae1c7c4c8bfe4a8b1a7"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a1f88d432b9bccae1c7c4c8bfe4a8b1a7">agregarDigito</a> (char c, uint8_t maximo)</td></tr>
+<tr class="memdesc:a1f88d432b9bccae1c7c4c8bfe4a8b1a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Agrega un digito a la entrada si no se supera <code>maximo</code>.  <br /></td></tr>
+<tr class="separator:a1f88d432b9bccae1c7c4c8bfe4a8b1a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5a968314ea36454fcc04c7a6ee7a447a" id="r_a5a968314ea36454fcc04c7a6ee7a447a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a5a968314ea36454fcc04c7a6ee7a447a">borrarDigito</a> ()</td></tr>
+<tr class="memdesc:a5a968314ea36454fcc04c7a6ee7a447a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Borra el ultimo digito escrito.  <br /></td></tr>
+<tr class="separator:a5a968314ea36454fcc04c7a6ee7a447a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae735842c448fb9174f4b2922b28896db" id="r_ae735842c448fb9174f4b2922b28896db"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#ae735842c448fb9174f4b2922b28896db">fallo</a> (const char *texto)</td></tr>
+<tr class="memdesc:ae735842c448fb9174f4b2922b28896db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cuenta un intento fallido y decide entre ERR y bloqueo.  <br /></td></tr>
+<tr class="separator:ae735842c448fb9174f4b2922b28896db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae0247bcf4a7dbc8b3f1fdd9ffef2d9e3" id="r_ae0247bcf4a7dbc8b3f1fdd9ffef2d9e3"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#ae0247bcf4a7dbc8b3f1fdd9ffef2d9e3">denegar</a> (const char *texto)</td></tr>
+<tr class="memdesc:ae0247bcf4a7dbc8b3f1fdd9ffef2d9e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Denegacion que no cuenta como intento (horario, tarjeta inactiva).  <br /></td></tr>
+<tr class="separator:ae0247bcf4a7dbc8b3f1fdd9ffef2d9e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6b7a0c72d4424a891b127bda2bd12ae9" id="r_a6b7a0c72d4424a891b127bda2bd12ae9"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a6b7a0c72d4424a891b127bda2bd12ae9">leerHora</a> (const char *s)</td></tr>
+<tr class="separator:a6b7a0c72d4424a891b127bda2bd12ae9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab79e2e2f7d07aa3f06ba84ad17a1ee3d" id="r_ab79e2e2f7d07aa3f06ba84ad17a1ee3d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#ab79e2e2f7d07aa3f06ba84ad17a1ee3d">teclaAdmin</a> (char k)</td></tr>
+<tr class="memdesc:ab79e2e2f7d07aa3f06ba84ad17a1ee3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Procesa una tecla dentro del menu de administrador.  <br /></td></tr>
+<tr class="separator:ab79e2e2f7d07aa3f06ba84ad17a1ee3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2fbef092d4af63fd0e2b913a60d68f49" id="r_a2fbef092d4af63fd0e2b913a60d68f49"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a2fbef092d4af63fd0e2b913a60d68f49">tareaTeclado</a> ()</td></tr>
+<tr class="memdesc:a2fbef092d4af63fd0e2b913a60d68f49"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea (10 ms): lee el teclado y actua segun el estado de la FSM.  <br /></td></tr>
+<tr class="separator:a2fbef092d4af63fd0e2b913a60d68f49"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae90be72bd1876328a29eaa1d0dd6875e" id="r_ae90be72bd1876328a29eaa1d0dd6875e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#ae90be72bd1876328a29eaa1d0dd6875e">procesarTarjeta</a> (const uint8_t *uid, uint8_t len)</td></tr>
+<tr class="memdesc:ae90be72bd1876328a29eaa1d0dd6875e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reacciona a una tarjeta leida segun el estado: registro, asignacion o acceso.  <br /></td></tr>
+<tr class="separator:ae90be72bd1876328a29eaa1d0dd6875e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3d4e9ef139913ca8bcfdee11b93511a4" id="r_a3d4e9ef139913ca8bcfdee11b93511a4"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a3d4e9ef139913ca8bcfdee11b93511a4">iniciarLector</a> ()</td></tr>
+<tr class="memdesc:a3d4e9ef139913ca8bcfdee11b93511a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa el RC522 con la antena a ganancia maxima.  <br /></td></tr>
+<tr class="separator:a3d4e9ef139913ca8bcfdee11b93511a4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a962527199e1a144cb05ae59712a2f846" id="r_a962527199e1a144cb05ae59712a2f846"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a962527199e1a144cb05ae59712a2f846">tareaLector</a> ()</td></tr>
+<tr class="memdesc:a962527199e1a144cb05ae59712a2f846"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s.  <br /></td></tr>
+<tr class="separator:a962527199e1a144cb05ae59712a2f846"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a154ad5cfb85d23782c8c37e89543d7fb" id="r_a154ad5cfb85d23782c8c37e89543d7fb"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a154ad5cfb85d23782c8c37e89543d7fb">leerPuertaAbierta</a> ()</td></tr>
+<tr class="separator:a154ad5cfb85d23782c8c37e89543d7fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af3e6ec6f7e057ebf63c0841cf73b5c26" id="r_af3e6ec6f7e057ebf63c0841cf73b5c26"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#af3e6ec6f7e057ebf63c0841cf73b5c26">tareaPuerta</a> ()</td></tr>
+<tr class="memdesc:af3e6ec6f7e057ebf63c0841cf73b5c26"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea (50 ms): lee la puerta y confirma el cambio con 3 lecturas iguales.  <br /></td></tr>
+<tr class="separator:af3e6ec6f7e057ebf63c0841cf73b5c26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abafb43f1f3080d065ab50e90cfd37866" id="r_abafb43f1f3080d065ab50e90cfd37866"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#abafb43f1f3080d065ab50e90cfd37866">tareaFsm</a> ()</td></tr>
+<tr class="memdesc:abafb43f1f3080d065ab50e90cfd37866"><td class="mdescLeft">&#160;</td><td class="mdescRight">Genera eventos por intrusion y por vencimiento, y actualiza la FSM.  <br /></td></tr>
+<tr class="separator:abafb43f1f3080d065ab50e90cfd37866"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa948c905f8a1e48c9ca3669c7b567d6a" id="r_aa948c905f8a1e48c9ca3669c7b567d6a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#aa948c905f8a1e48c9ca3669c7b567d6a">entrarHora</a> ()</td></tr>
+<tr class="memdesc:aa948c905f8a1e48c9ca3669c7b567d6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada a HORA.  <br /></td></tr>
+<tr class="separator:aa948c905f8a1e48c9ca3669c7b567d6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac3e0eb0e30aed38f629ab7c624ac7bb9" id="r_ac3e0eb0e30aed38f629ab7c624ac7bb9"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#ac3e0eb0e30aed38f629ab7c624ac7bb9">entrarEnrolar</a> ()</td></tr>
+<tr class="memdesc:ac3e0eb0e30aed38f629ab7c624ac7bb9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada a ENROLAR.  <br /></td></tr>
+<tr class="separator:ac3e0eb0e30aed38f629ab7c624ac7bb9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a07f686b94c741c1cab82e3b6687fde74" id="r_a07f686b94c741c1cab82e3b6687fde74"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a07f686b94c741c1cab82e3b6687fde74">entrarIdle</a> ()</td></tr>
+<tr class="memdesc:a07f686b94c741c1cab82e3b6687fde74"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada a IDLE: limpia el estado y deja el LED en reposo.  <br /></td></tr>
+<tr class="separator:a07f686b94c741c1cab82e3b6687fde74"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aede369cde3dae114f9ee0f336cb395b8" id="r_aede369cde3dae114f9ee0f336cb395b8"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#aede369cde3dae114f9ee0f336cb395b8">entrarPin</a> ()</td></tr>
+<tr class="memdesc:aede369cde3dae114f9ee0f336cb395b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada a PIN: inicia el limite de 15 s.  <br /></td></tr>
+<tr class="separator:aede369cde3dae114f9ee0f336cb395b8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6c8411bf48509fa27c4e7bfcd99e8c1d" id="r_a6c8411bf48509fa27c4e7bfcd99e8c1d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a6c8411bf48509fa27c4e7bfcd99e8c1d">entrarPinNuevo</a> ()</td></tr>
+<tr class="memdesc:a6c8411bf48509fa27c4e7bfcd99e8c1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada a PIN_NUEVO.  <br /></td></tr>
+<tr class="separator:a6c8411bf48509fa27c4e7bfcd99e8c1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aecc8e69e6e4e28f42ae4b0c963b128ed" id="r_aecc8e69e6e4e28f42ae4b0c963b128ed"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#aecc8e69e6e4e28f42ae4b0c963b128ed">entrarOpen</a> ()</td></tr>
+<tr class="memdesc:aecc8e69e6e4e28f42ae4b0c963b128ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada a OPEN: registra la presencia y enciende el LED verde.  <br /></td></tr>
+<tr class="separator:aecc8e69e6e4e28f42ae4b0c963b128ed"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5ee439236a8612dcc2c5f3b8f3b2d6a8" id="r_a5ee439236a8612dcc2c5f3b8f3b2d6a8"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a5ee439236a8612dcc2c5f3b8f3b2d6a8">entrarErr</a> ()</td></tr>
+<tr class="memdesc:a5ee439236a8612dcc2c5f3b8f3b2d6a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada a ERR.  <br /></td></tr>
+<tr class="separator:a5ee439236a8612dcc2c5f3b8f3b2d6a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9ffdcb9e28e635f49f24f215ca40fb17" id="r_a9ffdcb9e28e635f49f24f215ca40fb17"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a9ffdcb9e28e635f49f24f215ca40fb17">entrarBloqueo</a> ()</td></tr>
+<tr class="memdesc:a9ffdcb9e28e635f49f24f215ca40fb17"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada a BLOQUEO.  <br /></td></tr>
+<tr class="separator:a9ffdcb9e28e635f49f24f215ca40fb17"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a494b7c337f3f96b7cd4148e30ed9b14d" id="r_a494b7c337f3f96b7cd4148e30ed9b14d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a494b7c337f3f96b7cd4148e30ed9b14d">salirBloqueo</a> ()</td></tr>
+<tr class="memdesc:a494b7c337f3f96b7cd4148e30ed9b14d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Salida de BLOQUEO: reinicia el contador de intentos.  <br /></td></tr>
+<tr class="separator:a494b7c337f3f96b7cd4148e30ed9b14d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac918c6e007d72f112b25a88fdb35f0e6" id="r_ac918c6e007d72f112b25a88fdb35f0e6"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#ac918c6e007d72f112b25a88fdb35f0e6">entrarAlarma</a> ()</td></tr>
+<tr class="memdesc:ac918c6e007d72f112b25a88fdb35f0e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada a ALARMA.  <br /></td></tr>
+<tr class="separator:ac918c6e007d72f112b25a88fdb35f0e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6105cbedbba5a73232d8b3277e120e28" id="r_a6105cbedbba5a73232d8b3277e120e28"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a6105cbedbba5a73232d8b3277e120e28">entrarAdmin</a> ()</td></tr>
+<tr class="memdesc:a6105cbedbba5a73232d8b3277e120e28"><td class="mdescLeft">&#160;</td><td class="mdescRight">Entrada a ADMIN.  <br /></td></tr>
+<tr class="separator:a6105cbedbba5a73232d8b3277e120e28"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae08b4b4c0cfef0496e200d6c8368045f" id="r_ae08b4b4c0cfef0496e200d6c8368045f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#ae08b4b4c0cfef0496e200d6c8368045f">configurarFsm</a> ()</td></tr>
+<tr class="memdesc:ae08b4b4c0cfef0496e200d6c8368045f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Define transiciones y acciones. Compatible con StateMachineLib 1.0 y 1.1.  <br /></td></tr>
+<tr class="separator:ae08b4b4c0cfef0496e200d6c8368045f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a326e57f6359179927742eb487716e41b" id="r_a326e57f6359179927742eb487716e41b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a326e57f6359179927742eb487716e41b">mascara</a> (char *destino)</td></tr>
+<tr class="memdesc:a326e57f6359179927742eb487716e41b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copia en <code>destino</code> un asterisco por cada digito escrito.  <br /></td></tr>
+<tr class="separator:a326e57f6359179927742eb487716e41b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae254b2ab066de754468d37cdb4f942c9" id="r_ae254b2ab066de754468d37cdb4f942c9"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#ae254b2ab066de754468d37cdb4f942c9">tareaPantalla</a> ()</td></tr>
+<tr class="memdesc:ae254b2ab066de754468d37cdb4f942c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tarea (200 ms): arma las dos lineas de la LCD segun el estado.  <br /></td></tr>
+<tr class="separator:ae254b2ab066de754468d37cdb4f942c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4fc01d736fe50cf5b977f755b675f11d" id="r_a4fc01d736fe50cf5b977f755b675f11d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a4fc01d736fe50cf5b977f755b675f11d">setup</a> ()</td></tr>
+<tr class="memdesc:a4fc01d736fe50cf5b977f755b675f11d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inicializa perifericos, carga usuarios, configura la FSM y arranca las tareas.  <br /></td></tr>
+<tr class="separator:a4fc01d736fe50cf5b977f755b675f11d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afe461d27b9c48d5921c00d521181f12f" id="r_afe461d27b9c48d5921c00d521181f12f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#afe461d27b9c48d5921c00d521181f12f">loop</a> ()</td></tr>
+<tr class="memdesc:afe461d27b9c48d5921c00d521181f12f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ejecuta el planificador: actualiza cada tarea.  <br /></td></tr>
+<tr class="separator:afe461d27b9c48d5921c00d521181f12f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:adcb4ac00bbc5dbe0419be8cefa483212" id="r_adcb4ac00bbc5dbe0419be8cefa483212"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bb">Evento</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#adcb4ac00bbc5dbe0419be8cefa483212">evento</a> = <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bbabfe18a12e47d3bfecebb491862272beb">EV_NADA</a></td></tr>
+<tr class="memdesc:adcb4ac00bbc5dbe0419be8cefa483212"><td class="mdescLeft">&#160;</td><td class="mdescRight">Evento pendiente de procesar.  <br /></td></tr>
+<tr class="separator:adcb4ac00bbc5dbe0419be8cefa483212"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af74574d1f206ad7749528b8e4e48494b" id="r_af74574d1f206ad7749528b8e4e48494b"><td class="memItemLeft" align="right" valign="top">static char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#af74574d1f206ad7749528b8e4e48494b">filas4x4</a> [4][4]</td></tr>
+<tr class="memdesc:af74574d1f206ad7749528b8e4e48494b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disposicion de las teclas del teclado 4x4.  <br /></td></tr>
+<tr class="separator:af74574d1f206ad7749528b8e4e48494b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea307bf585ff23400dcdb9eabff8af30" id="r_aea307bf585ff23400dcdb9eabff8af30"><td class="memItemLeft" align="right" valign="top">static byte&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#aea307bf585ff23400dcdb9eabff8af30">pinesFilas</a> [4] = {<a class="el" href="config_8h.html#a0c33378ecf7e293591cd9f766df065a1">PIN_FILAS</a>[0], <a class="el" href="config_8h.html#a0c33378ecf7e293591cd9f766df065a1">PIN_FILAS</a>[1], <a class="el" href="config_8h.html#a0c33378ecf7e293591cd9f766df065a1">PIN_FILAS</a>[2], <a class="el" href="config_8h.html#a0c33378ecf7e293591cd9f766df065a1">PIN_FILAS</a>[3]}</td></tr>
+<tr class="memdesc:aea307bf585ff23400dcdb9eabff8af30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pines de las filas, en el formato que pide Keypad.  <br /></td></tr>
+<tr class="separator:aea307bf585ff23400dcdb9eabff8af30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59a36c138f051793bac262f2c32343db" id="r_a59a36c138f051793bac262f2c32343db"><td class="memItemLeft" align="right" valign="top">static byte&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a59a36c138f051793bac262f2c32343db">pinesCols</a> [4] = {<a class="el" href="config_8h.html#a9317d895cea521c380356b2a37d86291">PIN_COLUMNAS</a>[0], <a class="el" href="config_8h.html#a9317d895cea521c380356b2a37d86291">PIN_COLUMNAS</a>[1], <a class="el" href="config_8h.html#a9317d895cea521c380356b2a37d86291">PIN_COLUMNAS</a>[2], <a class="el" href="config_8h.html#a9317d895cea521c380356b2a37d86291">PIN_COLUMNAS</a>[3]}</td></tr>
+<tr class="memdesc:a59a36c138f051793bac262f2c32343db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pines de las columnas, en el formato que pide Keypad.  <br /></td></tr>
+<tr class="separator:a59a36c138f051793bac262f2c32343db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2d6ca9a2204c880d14d3384a61c36c71" id="r_a2d6ca9a2204c880d14d3384a61c36c71"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structTemporizador.html">Temporizador</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a2d6ca9a2204c880d14d3384a61c36c71">tEstado</a></td></tr>
+<tr class="memdesc:a2d6ca9a2204c880d14d3384a61c36c71"><td class="mdescLeft">&#160;</td><td class="mdescRight">Limite del estado actual.  <br /></td></tr>
+<tr class="separator:a2d6ca9a2204c880d14d3384a61c36c71"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af8ebd84b76e9a1af26739b5f45fbda0d" id="r_af8ebd84b76e9a1af26739b5f45fbda0d"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structTemporizador.html">Temporizador</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#af8ebd84b76e9a1af26739b5f45fbda0d">tSalida</a></td></tr>
+<tr class="memdesc:af8ebd84b76e9a1af26739b5f45fbda0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ventana para registrar una salida.  <br /></td></tr>
+<tr class="separator:af8ebd84b76e9a1af26739b5f45fbda0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9a8285b7f06be36d75b9841fd98800d2" id="r_a9a8285b7f06be36d75b9841fd98800d2"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structTemporizador.html">Temporizador</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a9a8285b7f06be36d75b9841fd98800d2">tAviso</a></td></tr>
+<tr class="memdesc:a9a8285b7f06be36d75b9841fd98800d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mensaje breve sobre la pantalla.  <br /></td></tr>
+<tr class="separator:a9a8285b7f06be36d75b9841fd98800d2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2cc9a6d75f0431d8a067bc115a47e1cf" id="r_a2cc9a6d75f0431d8a067bc115a47e1cf"><td class="memItemLeft" align="right" valign="top">static char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a2cc9a6d75f0431d8a067bc115a47e1cf">aviso</a> [17] = &quot;&quot;</td></tr>
+<tr class="memdesc:a2cc9a6d75f0431d8a067bc115a47e1cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto del mensaje breve.  <br /></td></tr>
+<tr class="separator:a2cc9a6d75f0431d8a067bc115a47e1cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a701ad62b296745db280efcf1e34bdd1b" id="r_a701ad62b296745db280efcf1e34bdd1b"><td class="memItemLeft" align="right" valign="top">static char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a701ad62b296745db280efcf1e34bdd1b">entrada</a> [<a class="el" href="config_8h.html#a9fcded597259c646a0e3460f442ee72c">PIN_MAX</a>+1] = &quot;&quot;</td></tr>
+<tr class="memdesc:a701ad62b296745db280efcf1e34bdd1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Digitos ingresados.  <br /></td></tr>
+<tr class="separator:a701ad62b296745db280efcf1e34bdd1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aed9ffac2e8733d42a71d3f153e54e0e2" id="r_aed9ffac2e8733d42a71d3f153e54e0e2"><td class="memItemLeft" align="right" valign="top">static char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#aed9ffac2e8733d42a71d3f153e54e0e2">primero</a> [<a class="el" href="config_8h.html#a9fcded597259c646a0e3460f442ee72c">PIN_MAX</a>+1] = &quot;&quot;</td></tr>
+<tr class="memdesc:aed9ffac2e8733d42a71d3f153e54e0e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Primera captura de la clave nueva.  <br /></td></tr>
+<tr class="separator:aed9ffac2e8733d42a71d3f153e54e0e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa14abf44af0c6342bbd21f2d0c6a3478" id="r_aa14abf44af0c6342bbd21f2d0c6a3478"><td class="memItemLeft" align="right" valign="top">static char&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#aa14abf44af0c6342bbd21f2d0c6a3478">motivo</a> [17] = &quot;&quot;</td></tr>
+<tr class="memdesc:aa14abf44af0c6342bbd21f2d0c6a3478"><td class="mdescLeft">&#160;</td><td class="mdescRight">Texto del estado ERR.  <br /></td></tr>
+<tr class="separator:aa14abf44af0c6342bbd21f2d0c6a3478"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a97415564e899e2933c86261876924c0c" id="r_a97415564e899e2933c86261876924c0c"><td class="memItemLeft" align="right" valign="top">static int8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a97415564e899e2933c86261876924c0c">actualU</a> = -1</td></tr>
+<tr class="memdesc:a97415564e899e2933c86261876924c0c"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structUsuario.html" title="Registro que se guarda en EEPROM.">Usuario</a> en proceso.  <br /></td></tr>
+<tr class="separator:a97415564e899e2933c86261876924c0c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad41a97e45df306b96038a3ff9b4f3154" id="r_ad41a97e45df306b96038a3ff9b4f3154"><td class="memItemLeft" align="right" valign="top">static uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#ad41a97e45df306b96038a3ff9b4f3154">intentos</a> = 0</td></tr>
+<tr class="memdesc:ad41a97e45df306b96038a3ff9b4f3154"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fallos acumulados.  <br /></td></tr>
+<tr class="separator:ad41a97e45df306b96038a3ff9b4f3154"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa18e2e5617ed7f5e18d89e20d6f63c2b" id="r_aa18e2e5617ed7f5e18d89e20d6f63c2b"><td class="memItemLeft" align="right" valign="top">static uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#aa18e2e5617ed7f5e18d89e20d6f63c2b">enrolando</a> = 0</td></tr>
+<tr class="memdesc:aa18e2e5617ed7f5e18d89e20d6f63c2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Puesto que se esta registrando.  <br /></td></tr>
+<tr class="separator:aa18e2e5617ed7f5e18d89e20d6f63c2b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa84ef7064ca775e7b61492cddce80ce8" id="r_aa84ef7064ca775e7b61492cddce80ce8"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#aa84ef7064ca775e7b61492cddce80ce8">modoSalida</a> = false</td></tr>
+<tr class="memdesc:aa84ef7064ca775e7b61492cddce80ce8"><td class="mdescLeft">&#160;</td><td class="mdescRight">true si se pulso B para salir  <br /></td></tr>
+<tr class="separator:aa84ef7064ca775e7b61492cddce80ce8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a829fede8e280137139649c9c32d7c933" id="r_a829fede8e280137139649c9c32d7c933"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a829fede8e280137139649c9c32d7c933">sinUsuarios</a> = false</td></tr>
+<tr class="memdesc:a829fede8e280137139649c9c32d7c933"><td class="mdescLeft">&#160;</td><td class="mdescRight">Falta registrar las tarjetas.  <br /></td></tr>
+<tr class="separator:a829fede8e280137139649c9c32d7c933"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a465f2899be44008fd5753488b98057a5" id="r_a465f2899be44008fd5753488b98057a5"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a465f2899be44008fd5753488b98057a5">salidaEnCurso</a> = false</td></tr>
+<tr class="memdesc:a465f2899be44008fd5753488b98057a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">El OPEN actual es una salida.  <br /></td></tr>
+<tr class="separator:a465f2899be44008fd5753488b98057a5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20c5fadb8c70f62941b57fd58991f805" id="r_a20c5fadb8c70f62941b57fd58991f805"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a20c5fadb8c70f62941b57fd58991f805">puertaAbierta</a> = false</td></tr>
+<tr class="memdesc:a20c5fadb8c70f62941b57fd58991f805"><td class="mdescLeft">&#160;</td><td class="mdescRight">Estado confirmado de la puerta.  <br /></td></tr>
+<tr class="separator:a20c5fadb8c70f62941b57fd58991f805"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2e6ef2cef50e59d7cc60d3766f45e673" id="r_a2e6ef2cef50e59d7cc60d3766f45e673"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a2e6ef2cef50e59d7cc60d3766f45e673">seAbrio</a> = false</td></tr>
+<tr class="memdesc:a2e6ef2cef50e59d7cc60d3766f45e673"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flanco de apertura pendiente.  <br /></td></tr>
+<tr class="separator:a2e6ef2cef50e59d7cc60d3766f45e673"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa15f5f760b7f543cc1d022df480e3272" id="r_aa15f5f760b7f543cc1d022df480e3272"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733a">PasoAdmin</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#aa15f5f760b7f543cc1d022df480e3272">paso</a> = <a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733aa398d979ce38cef9310ad38b572b6580b">AD_MENU</a></td></tr>
+<tr class="memdesc:aa15f5f760b7f543cc1d022df480e3272"><td class="mdescLeft">&#160;</td><td class="mdescRight">Paso actual del menu de administrador.  <br /></td></tr>
+<tr class="separator:aa15f5f760b7f543cc1d022df480e3272"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a61a7b4d3a08bdfa39aab10cc5abb1ce8" id="r_a61a7b4d3a08bdfa39aab10cc5abb1ce8"><td class="memItemLeft" align="right" valign="top">static uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a61a7b4d3a08bdfa39aab10cc5abb1ce8">elegido</a> = 0</td></tr>
+<tr class="memdesc:a61a7b4d3a08bdfa39aab10cc5abb1ce8"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structUsuario.html" title="Registro que se guarda en EEPROM.">Usuario</a> elegido en el menu.  <br /></td></tr>
+<tr class="separator:a61a7b4d3a08bdfa39aab10cc5abb1ce8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a20e9173ad2627edfde033bd738d9ee30" id="r_a20e9173ad2627edfde033bd738d9ee30"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#a20e9173ad2627edfde033bd738d9ee30">valorHall</a> = 0</td></tr>
+<tr class="memdesc:a20e9173ad2627edfde033bd738d9ee30"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ultima lectura analogica del Hall.  <br /></td></tr>
+<tr class="separator:a20e9173ad2627edfde033bd738d9ee30"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1879a1c394b5103d8a48f1f4c542615" id="r_af1879a1c394b5103d8a48f1f4c542615"><td class="memItemLeft" align="right" valign="top">static AsyncTask&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="acceso__confort_8ino.html#af1879a1c394b5103d8a48f1f4c542615">tareas</a> []</td></tr>
+<tr class="memdesc:af1879a1c394b5103d8a48f1f4c542615"><td class="mdescLeft">&#160;</td><td class="mdescRight">Las diez tareas del sistema, con su periodo en milisegundos.  <br /></td></tr>
+<tr class="separator:af1879a1c394b5103d8a48f1f4c542615"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Documentación de enumeraciones</h2>
+<a id="a629a397efa2ed44ab144d9e7f423da8b" name="a629a397efa2ed44ab144d9e7f423da8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a629a397efa2ed44ab144d9e7f423da8b">&#9670;&#160;</a></span>Estado</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="acceso__confort_8ino.html#a629a397efa2ed44ab144d9e7f423da8b">Estado</a> : uint8_t</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Estados de la FSM. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Valores de enumeraciones</th></tr><tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8ba0b17c791eed2d9a219368bb9105854f7" name="a629a397efa2ed44ab144d9e7f423da8ba0b17c791eed2d9a219368bb9105854f7"></a>ST_HORA&#160;</td><td class="fielddoc"><p>Pide la hora al encender. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8ba51259aa3f18da00c6f22b30426f9f5ae" name="a629a397efa2ed44ab144d9e7f423da8ba51259aa3f18da00c6f22b30426f9f5ae"></a>ST_ENROLAR&#160;</td><td class="fielddoc"><p>Registra las tarjetas de los usuarios. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8bac32b2b265eef91b3005187d235c2cfd6" name="a629a397efa2ed44ab144d9e7f423da8bac32b2b265eef91b3005187d235c2cfd6"></a>ST_IDLE&#160;</td><td class="fielddoc"><p>Reposo: espera tarjeta. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8bab7ba0e74195937c031fcb0089b9d388d" name="a629a397efa2ed44ab144d9e7f423da8bab7ba0e74195937c031fcb0089b9d388d"></a>ST_PIN&#160;</td><td class="fielddoc"><p>Espera la clave del usuario. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8ba2a4f007e78fea342e154ad3d396e2b08" name="a629a397efa2ed44ab144d9e7f423da8ba2a4f007e78fea342e154ad3d396e2b08"></a>ST_PIN_NUEVO&#160;</td><td class="fielddoc"><p>Exige definir una clave nueva. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8bad5fffe5ef68831e1d57e9e8a5a5c8bfe" name="a629a397efa2ed44ab144d9e7f423da8bad5fffe5ef68831e1d57e9e8a5a5c8bfe"></a>ST_OPEN&#160;</td><td class="fielddoc"><p>Cerradura habilitada (LED verde) </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8ba8f643417f5a8b1b67a16a0db3959cb10" name="a629a397efa2ed44ab144d9e7f423da8ba8f643417f5a8b1b67a16a0db3959cb10"></a>ST_ERR&#160;</td><td class="fielddoc"><p>Acceso denegado. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8ba388c915263289ce62c50a394621b1b8e" name="a629a397efa2ed44ab144d9e7f423da8ba388c915263289ce62c50a394621b1b8e"></a>ST_BLOQUEO&#160;</td><td class="fielddoc"><p>Bloqueo temporal tras tres fallos. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8ba653a8d5730f3869202e3818d405a6c7b" name="a629a397efa2ed44ab144d9e7f423da8ba653a8d5730f3869202e3818d405a6c7b"></a>ST_ALARMA&#160;</td><td class="fielddoc"><p>Intrusion o puerta dejada abierta. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8ba33d2a4a332c124ba6bd114ab0e72725e" name="a629a397efa2ed44ab144d9e7f423da8ba33d2a4a332c124ba6bd114ab0e72725e"></a>ST_ADMIN&#160;</td><td class="fielddoc"><p>Menu del gerente. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a629a397efa2ed44ab144d9e7f423da8bac29f43ff912d044fcae451aac2686636" name="a629a397efa2ed44ab144d9e7f423da8bac29f43ff912d044fcae451aac2686636"></a>NUM_ESTADOS&#160;</td><td class="fielddoc"><p>Cantidad de estados. </p>
+</td></tr>
+</table>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00033">33</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="af7a8537c1146cf24680a8ae1208959bb" name="af7a8537c1146cf24680a8ae1208959bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7a8537c1146cf24680a8ae1208959bb">&#9670;&#160;</a></span>Evento</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bb">Evento</a> : uint8_t</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Eventos que disparan transiciones. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Valores de enumeraciones</th></tr><tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bbabfe18a12e47d3bfecebb491862272beb" name="af7a8537c1146cf24680a8ae1208959bbabfe18a12e47d3bfecebb491862272beb"></a>EV_NADA&#160;</td><td class="fielddoc"><p>Sin evento pendiente. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bbab9b4637521bfcf1ae8da37630197f4a1" name="af7a8537c1146cf24680a8ae1208959bbab9b4637521bfcf1ae8da37630197f4a1"></a>EV_HORA_OK&#160;</td><td class="fielddoc"><p>Hora ingresada. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bbaeb6a847b60a184cd57938e5034fde1d9" name="af7a8537c1146cf24680a8ae1208959bbaeb6a847b60a184cd57938e5034fde1d9"></a>EV_ENROLAR&#160;</td><td class="fielddoc"><p>Faltan tarjetas por registrar. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bba5545b3cf3ca9612790f9e4f0ad833c1c" name="af7a8537c1146cf24680a8ae1208959bba5545b3cf3ca9612790f9e4f0ad833c1c"></a>EV_ENROLADO&#160;</td><td class="fielddoc"><p>Registro terminado. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bba4870f6e8edcf54c5ff6235ecca6153f3" name="af7a8537c1146cf24680a8ae1208959bba4870f6e8edcf54c5ff6235ecca6153f3"></a>EV_TARJETA&#160;</td><td class="fielddoc"><p>Tarjeta valida en horario: pedir clave. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bba6c366cb22182487046674af0dbf25e15" name="af7a8537c1146cf24680a8ae1208959bba6c366cb22182487046674af0dbf25e15"></a>EV_ACCESO&#160;</td><td class="fielddoc"><p>Clave correcta o salida autorizada. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bba249fdfb54db06083ff9e49868978879f" name="af7a8537c1146cf24680a8ae1208959bba249fdfb54db06083ff9e49868978879f"></a>EV_CAMBIAR_PIN&#160;</td><td class="fielddoc"><p>Cuarto uso de la clave. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bbae4cf1f27fd4b75d24098e931f2e93bd9" name="af7a8537c1146cf24680a8ae1208959bbae4cf1f27fd4b75d24098e931f2e93bd9"></a>EV_ERROR&#160;</td><td class="fielddoc"><p>Denegacion que no bloquea. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bba8a9a06aad88d9ea815b935f12b4253aa" name="af7a8537c1146cf24680a8ae1208959bba8a9a06aad88d9ea815b935f12b4253aa"></a>EV_BLOQUEAR&#160;</td><td class="fielddoc"><p>Tercer intento fallido. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bba36e5603c97c3e4fb4d3a40d937c0914d" name="af7a8537c1146cf24680a8ae1208959bba36e5603c97c3e4fb4d3a40d937c0914d"></a>EV_FIN&#160;</td><td class="fielddoc"><p>Se agoto el tiempo del estado o se cancelo. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bba776b93047144b5d8bf002b5d987d1235" name="af7a8537c1146cf24680a8ae1208959bba776b93047144b5d8bf002b5d987d1235"></a>EV_INTRUSION&#160;</td><td class="fielddoc"><p>Puerta abierta sin autorizacion. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af7a8537c1146cf24680a8ae1208959bba985bae7d2cc763628530771d61f7a08f" name="af7a8537c1146cf24680a8ae1208959bba985bae7d2cc763628530771d61f7a08f"></a>EV_ADMIN&#160;</td><td class="fielddoc"><p>El gerente pidio el menu. </p>
+</td></tr>
+</table>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00048">48</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a459c6c063acff67419c258bd5339733a" name="a459c6c063acff67419c258bd5339733a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a459c6c063acff67419c258bd5339733a">&#9670;&#160;</a></span>PasoAdmin</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733a">PasoAdmin</a> : uint8_t</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Pasos internos del menu de administrador. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Valores de enumeraciones</th></tr><tr><td class="fieldname"><a id="a459c6c063acff67419c258bd5339733aa398d979ce38cef9310ad38b572b6580b" name="a459c6c063acff67419c258bd5339733aa398d979ce38cef9310ad38b572b6580b"></a>AD_MENU&#160;</td><td class="fielddoc"><p>Menu principal. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a459c6c063acff67419c258bd5339733aa05bb3b67639a6ae6c88faa1d53aa7937" name="a459c6c063acff67419c258bd5339733aa05bb3b67639a6ae6c88faa1d53aa7937"></a>AD_USUARIO&#160;</td><td class="fielddoc"><p>Opciones de un usuario. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a459c6c063acff67419c258bd5339733aaccb99f0ddb56950cb7dfc2a503d2cd2e" name="a459c6c063acff67419c258bd5339733aaccb99f0ddb56950cb7dfc2a503d2cd2e"></a>AD_TARJETA&#160;</td><td class="fielddoc"><p>Espera una tarjeta nueva. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a459c6c063acff67419c258bd5339733aa0e3e0afb1a972731c22ecc34d77828f0" name="a459c6c063acff67419c258bd5339733aa0e3e0afb1a972731c22ecc34d77828f0"></a>AD_ROL&#160;</td><td class="fielddoc"><p>Elige el perfil. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a459c6c063acff67419c258bd5339733aa43c8208a9c0be9a80ca34dd7ea9982f0" name="a459c6c063acff67419c258bd5339733aa43c8208a9c0be9a80ca34dd7ea9982f0"></a>AD_HORA&#160;</td><td class="fielddoc"><p>Ajusta la hora. </p>
+</td></tr>
+</table>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00064">64</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Documentación de funciones</h2>
+<a id="a1f88d432b9bccae1c7c4c8bfe4a8b1a7" name="a1f88d432b9bccae1c7c4c8bfe4a8b1a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f88d432b9bccae1c7c4c8bfe4a8b1a7">&#9670;&#160;</a></span>agregarDigito()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void agregarDigito </td>
+          <td>(</td>
+          <td class="paramtype">char&#160;</td>
+          <td class="paramname"><em>c</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>maximo</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Agrega un digito a la entrada si no se supera <code>maximo</code>. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00116">116</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a1f88d432b9bccae1c7c4c8bfe4a8b1a7_icgraph.svg" width="419" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a52aec350130d7fa6103ce466e7a9849b" name="a52aec350130d7fa6103ce466e7a9849b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52aec350130d7fa6103ce466e7a9849b">&#9670;&#160;</a></span>avisar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void avisar </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>texto</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Muestra un mensaje breve (1,5 s) en la segunda linea de la LCD. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00106">106</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a52aec350130d7fa6103ce466e7a9849b_cgraph.svg" width="280" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a52aec350130d7fa6103ce466e7a9849b_icgraph.svg" width="398" height="138"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a5a968314ea36454fcc04c7a6ee7a447a" name="a5a968314ea36454fcc04c7a6ee7a447a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5a968314ea36454fcc04c7a6ee7a447a">&#9670;&#160;</a></span>borrarDigito()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void borrarDigito </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Borra el ultimo digito escrito. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00122">122</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a5a968314ea36454fcc04c7a6ee7a447a_icgraph.svg" width="408" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae08b4b4c0cfef0496e200d6c8368045f" name="ae08b4b4c0cfef0496e200d6c8368045f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae08b4b4c0cfef0496e200d6c8368045f">&#9670;&#160;</a></span>configurarFsm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void configurarFsm </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Define transiciones y acciones. Compatible con StateMachineLib 1.0 y 1.1. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00419">419</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ae08b4b4c0cfef0496e200d6c8368045f_cgraph.svg" width="852" height="579"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ae08b4b4c0cfef0496e200d6c8368045f_icgraph.svg" width="232" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae0247bcf4a7dbc8b3f1fdd9ffef2d9e3" name="ae0247bcf4a7dbc8b3f1fdd9ffef2d9e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0247bcf4a7dbc8b3f1fdd9ffef2d9e3">&#9670;&#160;</a></span>denegar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void denegar </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>texto</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Denegacion que no cuenta como intento (horario, tarjeta inactiva). </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00135">135</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ae0247bcf4a7dbc8b3f1fdd9ffef2d9e3_icgraph.svg" width="400" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6105cbedbba5a73232d8b3277e120e28" name="a6105cbedbba5a73232d8b3277e120e28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6105cbedbba5a73232d8b3277e120e28">&#9670;&#160;</a></span>entrarAdmin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void entrarAdmin </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entrada a ADMIN. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00412">412</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a6105cbedbba5a73232d8b3277e120e28_cgraph.svg" width="670" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a6105cbedbba5a73232d8b3277e120e28_icgraph.svg" width="383" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ac918c6e007d72f112b25a88fdb35f0e6" name="ac918c6e007d72f112b25a88fdb35f0e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac918c6e007d72f112b25a88fdb35f0e6">&#9670;&#160;</a></span>entrarAlarma()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void entrarAlarma </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entrada a ALARMA. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00410">410</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ac918c6e007d72f112b25a88fdb35f0e6_cgraph.svg" width="675" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ac918c6e007d72f112b25a88fdb35f0e6_icgraph.svg" width="388" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a9ffdcb9e28e635f49f24f215ca40fb17" name="a9ffdcb9e28e635f49f24f215ca40fb17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ffdcb9e28e635f49f24f215ca40fb17">&#9670;&#160;</a></span>entrarBloqueo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void entrarBloqueo </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entrada a BLOQUEO. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00406">406</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a9ffdcb9e28e635f49f24f215ca40fb17_cgraph.svg" width="682" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a9ffdcb9e28e635f49f24f215ca40fb17_icgraph.svg" width="395" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ac3e0eb0e30aed38f629ab7c624ac7bb9" name="ac3e0eb0e30aed38f629ab7c624ac7bb9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3e0eb0e30aed38f629ab7c624ac7bb9">&#9670;&#160;</a></span>entrarEnrolar()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void entrarEnrolar </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entrada a ENROLAR. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00379">379</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ac3e0eb0e30aed38f629ab7c624ac7bb9_cgraph.svg" width="623" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ac3e0eb0e30aed38f629ab7c624ac7bb9_icgraph.svg" width="387" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a5ee439236a8612dcc2c5f3b8f3b2d6a8" name="a5ee439236a8612dcc2c5f3b8f3b2d6a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ee439236a8612dcc2c5f3b8f3b2d6a8">&#9670;&#160;</a></span>entrarErr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void entrarErr </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entrada a ERR. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00404">404</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a5ee439236a8612dcc2c5f3b8f3b2d6a8_cgraph.svg" width="646" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a5ee439236a8612dcc2c5f3b8f3b2d6a8_icgraph.svg" width="359" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aa948c905f8a1e48c9ca3669c7b567d6a" name="aa948c905f8a1e48c9ca3669c7b567d6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa948c905f8a1e48c9ca3669c7b567d6a">&#9670;&#160;</a></span>entrarHora()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void entrarHora </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entrada a HORA. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00377">377</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_aa948c905f8a1e48c9ca3669c7b567d6a_cgraph.svg" width="619" height="111"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_aa948c905f8a1e48c9ca3669c7b567d6a_icgraph.svg" width="372" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a07f686b94c741c1cab82e3b6687fde74" name="a07f686b94c741c1cab82e3b6687fde74"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07f686b94c741c1cab82e3b6687fde74">&#9670;&#160;</a></span>entrarIdle()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void entrarIdle </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entrada a IDLE: limpia el estado y deja el LED en reposo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00381">381</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a07f686b94c741c1cab82e3b6687fde74_cgraph.svg" width="612" height="111"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a07f686b94c741c1cab82e3b6687fde74_icgraph.svg" width="366" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aecc8e69e6e4e28f42ae4b0c963b128ed" name="aecc8e69e6e4e28f42ae4b0c963b128ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecc8e69e6e4e28f42ae4b0c963b128ed">&#9670;&#160;</a></span>entrarOpen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void entrarOpen </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entrada a OPEN: registra la presencia y enciende el LED verde. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00398">398</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_aecc8e69e6e4e28f42ae4b0c963b128ed_cgraph.svg" width="662" height="159"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_aecc8e69e6e4e28f42ae4b0c963b128ed_icgraph.svg" width="375" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="aede369cde3dae114f9ee0f336cb395b8" name="aede369cde3dae114f9ee0f336cb395b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aede369cde3dae114f9ee0f336cb395b8">&#9670;&#160;</a></span>entrarPin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void entrarPin </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entrada a PIN: inicia el limite de 15 s. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00389">389</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_aede369cde3dae114f9ee0f336cb395b8_cgraph.svg" width="648" height="135"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_aede369cde3dae114f9ee0f336cb395b8_icgraph.svg" width="362" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6c8411bf48509fa27c4e7bfcd99e8c1d" name="a6c8411bf48509fa27c4e7bfcd99e8c1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c8411bf48509fa27c4e7bfcd99e8c1d">&#9670;&#160;</a></span>entrarPinNuevo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void entrarPinNuevo </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Entrada a PIN_NUEVO. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00391">391</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a6c8411bf48509fa27c4e7bfcd99e8c1d_cgraph.svg" width="690" height="135"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a6c8411bf48509fa27c4e7bfcd99e8c1d_icgraph.svg" width="403" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae735842c448fb9174f4b2922b28896db" name="ae735842c448fb9174f4b2922b28896db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae735842c448fb9174f4b2922b28896db">&#9670;&#160;</a></span>fallo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void fallo </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>texto</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Cuenta un intento fallido y decide entre ERR y bloqueo. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00128">128</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ae735842c448fb9174f4b2922b28896db_icgraph.svg" width="376" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a3d4e9ef139913ca8bcfdee11b93511a4" name="a3d4e9ef139913ca8bcfdee11b93511a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3d4e9ef139913ca8bcfdee11b93511a4">&#9670;&#160;</a></span>iniciarLector()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void iniciarLector </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Inicializa el RC522 con la antena a ganancia maxima. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00292">292</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a3d4e9ef139913ca8bcfdee11b93511a4_cgraph.svg" width="220" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a3d4e9ef139913ca8bcfdee11b93511a4_icgraph.svg" width="258" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a6b7a0c72d4424a891b127bda2bd12ae9" name="a6b7a0c72d4424a891b127bda2bd12ae9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b7a0c72d4424a891b127bda2bd12ae9">&#9670;&#160;</a></span>leerHora()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static int leerHora </td>
+          <td>(</td>
+          <td class="paramtype">const char *&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Devuelve</dt><dd>Minutos del dia para "HHMM", o -1 si no es valida. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00142">142</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a6b7a0c72d4424a891b127bda2bd12ae9_icgraph.svg" width="387" height="62"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a154ad5cfb85d23782c8c37e89543d7fb" name="a154ad5cfb85d23782c8c37e89543d7fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a154ad5cfb85d23782c8c37e89543d7fb">&#9670;&#160;</a></span>leerPuertaAbierta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static bool leerPuertaAbierta </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<dl class="section return"><dt>Devuelve</dt><dd>true si el sensor Hall indica puerta abierta. </dd></dl>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00318">318</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a154ad5cfb85d23782c8c37e89543d7fb_icgraph.svg" width="294" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a3b8bcf8231280a23ce4617b665bc095f" name="a3b8bcf8231280a23ce4617b665bc095f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b8bcf8231280a23ce4617b665bc095f">&#9670;&#160;</a></span>limpiarEntrada()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void limpiarEntrada </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Borra los digitos escritos. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00113">113</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a3b8bcf8231280a23ce4617b665bc095f_icgraph.svg" width="570" height="286"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="afe461d27b9c48d5921c00d521181f12f" name="afe461d27b9c48d5921c00d521181f12f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe461d27b9c48d5921c00d521181f12f">&#9670;&#160;</a></span>loop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void loop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Ejecuta el planificador: actualiza cada tarea. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00591">591</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a326e57f6359179927742eb487716e41b" name="a326e57f6359179927742eb487716e41b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a326e57f6359179927742eb487716e41b">&#9670;&#160;</a></span>mascara()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void mascara </td>
+          <td>(</td>
+          <td class="paramtype">char *&#160;</td>
+          <td class="paramname"><em>destino</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Copia en <code>destino</code> un asterisco por cada digito escrito. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00468">468</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a326e57f6359179927742eb487716e41b_icgraph.svg" width="246" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae90be72bd1876328a29eaa1d0dd6875e" name="ae90be72bd1876328a29eaa1d0dd6875e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae90be72bd1876328a29eaa1d0dd6875e">&#9670;&#160;</a></span>procesarTarjeta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void procesarTarjeta </td>
+          <td>(</td>
+          <td class="paramtype">const uint8_t *&#160;</td>
+          <td class="paramname"><em>uid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>len</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Reacciona a una tarjeta leida segun el estado: registro, asignacion o acceso. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00259">259</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ae90be72bd1876328a29eaa1d0dd6875e_cgraph.svg" width="704" height="535"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ae90be72bd1876328a29eaa1d0dd6875e_icgraph.svg" width="278" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a494b7c337f3f96b7cd4148e30ed9b14d" name="a494b7c337f3f96b7cd4148e30ed9b14d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a494b7c337f3f96b7cd4148e30ed9b14d">&#9670;&#160;</a></span>salirBloqueo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void salirBloqueo </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Salida de BLOQUEO: reinicia el contador de intentos. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00408">408</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a494b7c337f3f96b7cd4148e30ed9b14d_icgraph.svg" width="383" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a4fc01d736fe50cf5b977f755b675f11d" name="a4fc01d736fe50cf5b977f755b675f11d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4fc01d736fe50cf5b977f755b675f11d">&#9670;&#160;</a></span>setup()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void setup </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Inicializa perifericos, carga usuarios, configura la FSM y arranca las tareas. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00577">577</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a4fc01d736fe50cf5b977f755b675f11d_cgraph.svg" width="1008" height="878"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="abafb43f1f3080d065ab50e90cfd37866" name="abafb43f1f3080d065ab50e90cfd37866"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abafb43f1f3080d065ab50e90cfd37866">&#9670;&#160;</a></span>tareaFsm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void tareaFsm </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Genera eventos por intrusion y por vencimiento, y actualiza la FSM. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00346">346</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_abafb43f1f3080d065ab50e90cfd37866_cgraph.svg" width="312" height="86"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a962527199e1a144cb05ae59712a2f846" name="a962527199e1a144cb05ae59712a2f846"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a962527199e1a144cb05ae59712a2f846">&#9670;&#160;</a></span>tareaLector()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void tareaLector </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00300">300</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a962527199e1a144cb05ae59712a2f846_cgraph.svg" width="848" height="584"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ae254b2ab066de754468d37cdb4f942c9" name="ae254b2ab066de754468d37cdb4f942c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae254b2ab066de754468d37cdb4f942c9">&#9670;&#160;</a></span>tareaPantalla()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void tareaPantalla </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tarea (200 ms): arma las dos lineas de la LCD segun el estado. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00475">475</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ae254b2ab066de754468d37cdb4f942c9_cgraph.svg" width="452" height="382"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="af3e6ec6f7e057ebf63c0841cf73b5c26" name="af3e6ec6f7e057ebf63c0841cf73b5c26"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3e6ec6f7e057ebf63c0841cf73b5c26">&#9670;&#160;</a></span>tareaPuerta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void tareaPuerta </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tarea (50 ms): lee la puerta y confirma el cambio con 3 lecturas iguales. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00334">334</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_af3e6ec6f7e057ebf63c0841cf73b5c26_cgraph.svg" width="294" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="a2fbef092d4af63fd0e2b913a60d68f49" name="a2fbef092d4af63fd0e2b913a60d68f49"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fbef092d4af63fd0e2b913a60d68f49">&#9670;&#160;</a></span>tareaTeclado()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void tareaTeclado </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Tarea (10 ms): lee el teclado y actua segun el estado de la FSM. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00198">198</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_a2fbef092d4af63fd0e2b913a60d68f49_cgraph.svg" width="711" height="715"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<a id="ab79e2e2f7d07aa3f06ba84ad17a1ee3d" name="ab79e2e2f7d07aa3f06ba84ad17a1ee3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab79e2e2f7d07aa3f06ba84ad17a1ee3d">&#9670;&#160;</a></span>teclaAdmin()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void teclaAdmin </td>
+          <td>(</td>
+          <td class="paramtype">char&#160;</td>
+          <td class="paramname"><em>k</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Procesa una tecla dentro del menu de administrador. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00151">151</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+<div class="dynheader">
+Gráfico de llamadas de esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ab79e2e2f7d07aa3f06ba84ad17a1ee3d_cgraph.svg" width="508" height="483"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+<div class="dynheader">
+Gráfico de llamadas a esta función:</div>
+<div class="dyncontent">
+<div class="center"><iframe scrolling="no" frameborder="0" src="acceso__confort_8ino_ab79e2e2f7d07aa3f06ba84ad17a1ee3d_icgraph.svg" width="260" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+</div>
+
+</div>
+</div>
+<h2 class="groupheader">Documentación de variables</h2>
+<a id="a97415564e899e2933c86261876924c0c" name="a97415564e899e2933c86261876924c0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97415564e899e2933c86261876924c0c">&#9670;&#160;</a></span>actualU</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int8_t actualU = -1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="structUsuario.html" title="Registro que se guarda en EEPROM.">Usuario</a> en proceso. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00094">94</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a2cc9a6d75f0431d8a067bc115a47e1cf" name="a2cc9a6d75f0431d8a067bc115a47e1cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2cc9a6d75f0431d8a067bc115a47e1cf">&#9670;&#160;</a></span>aviso</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">char aviso[17] = &quot;&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Texto del mensaje breve. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00090">90</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a61a7b4d3a08bdfa39aab10cc5abb1ce8" name="a61a7b4d3a08bdfa39aab10cc5abb1ce8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61a7b4d3a08bdfa39aab10cc5abb1ce8">&#9670;&#160;</a></span>elegido</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t elegido = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="structUsuario.html" title="Registro que se guarda en EEPROM.">Usuario</a> elegido en el menu. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00103">103</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="aa18e2e5617ed7f5e18d89e20d6f63c2b" name="aa18e2e5617ed7f5e18d89e20d6f63c2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa18e2e5617ed7f5e18d89e20d6f63c2b">&#9670;&#160;</a></span>enrolando</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t enrolando = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Puesto que se esta registrando. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00096">96</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a701ad62b296745db280efcf1e34bdd1b" name="a701ad62b296745db280efcf1e34bdd1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a701ad62b296745db280efcf1e34bdd1b">&#9670;&#160;</a></span>entrada</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">char entrada[<a class="el" href="config_8h.html#a9fcded597259c646a0e3460f442ee72c">PIN_MAX</a>+1] = &quot;&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Digitos ingresados. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00091">91</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="adcb4ac00bbc5dbe0419be8cefa483212" name="adcb4ac00bbc5dbe0419be8cefa483212"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcb4ac00bbc5dbe0419be8cefa483212">&#9670;&#160;</a></span>evento</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bb">Evento</a> evento = <a class="el" href="acceso__confort_8ino.html#af7a8537c1146cf24680a8ae1208959bbabfe18a12e47d3bfecebb491862272beb">EV_NADA</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Evento pendiente de procesar. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00073">73</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="af74574d1f206ad7749528b8e4e48494b" name="af74574d1f206ad7749528b8e4e48494b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af74574d1f206ad7749528b8e4e48494b">&#9670;&#160;</a></span>filas4x4</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">char filas4x4[4][4]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Valor inicial:</b><div class="fragment"><div class="line">= {</div>
+<div class="line">  {<span class="charliteral">&#39;1&#39;</span>, <span class="charliteral">&#39;2&#39;</span>, <span class="charliteral">&#39;3&#39;</span>, <span class="charliteral">&#39;A&#39;</span>}, {<span class="charliteral">&#39;4&#39;</span>, <span class="charliteral">&#39;5&#39;</span>, <span class="charliteral">&#39;6&#39;</span>, <span class="charliteral">&#39;B&#39;</span>}, {<span class="charliteral">&#39;7&#39;</span>, <span class="charliteral">&#39;8&#39;</span>, <span class="charliteral">&#39;9&#39;</span>, <span class="charliteral">&#39;C&#39;</span>}, {<span class="charliteral">&#39;*&#39;</span>, <span class="charliteral">&#39;0&#39;</span>, <span class="charliteral">&#39;#&#39;</span>, <span class="charliteral">&#39;D&#39;</span>}}</div>
+</div><!-- fragment -->
+<p>Disposicion de las teclas del teclado 4x4. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00076">76</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="ad41a97e45df306b96038a3ff9b4f3154" name="ad41a97e45df306b96038a3ff9b4f3154"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad41a97e45df306b96038a3ff9b4f3154">&#9670;&#160;</a></span>intentos</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t intentos = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Fallos acumulados. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00095">95</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="aa84ef7064ca775e7b61492cddce80ce8" name="aa84ef7064ca775e7b61492cddce80ce8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa84ef7064ca775e7b61492cddce80ce8">&#9670;&#160;</a></span>modoSalida</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool modoSalida = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>true si se pulso B para salir </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00097">97</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="aa14abf44af0c6342bbd21f2d0c6a3478" name="aa14abf44af0c6342bbd21f2d0c6a3478"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa14abf44af0c6342bbd21f2d0c6a3478">&#9670;&#160;</a></span>motivo</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">char motivo[17] = &quot;&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Texto del estado ERR. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00093">93</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="aa15f5f760b7f543cc1d022df480e3272" name="aa15f5f760b7f543cc1d022df480e3272"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa15f5f760b7f543cc1d022df480e3272">&#9670;&#160;</a></span>paso</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733a">PasoAdmin</a> paso = <a class="el" href="acceso__confort_8ino.html#a459c6c063acff67419c258bd5339733aa398d979ce38cef9310ad38b572b6580b">AD_MENU</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Paso actual del menu de administrador. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00102">102</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a59a36c138f051793bac262f2c32343db" name="a59a36c138f051793bac262f2c32343db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59a36c138f051793bac262f2c32343db">&#9670;&#160;</a></span>pinesCols</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">byte pinesCols[4] = {<a class="el" href="config_8h.html#a9317d895cea521c380356b2a37d86291">PIN_COLUMNAS</a>[0], <a class="el" href="config_8h.html#a9317d895cea521c380356b2a37d86291">PIN_COLUMNAS</a>[1], <a class="el" href="config_8h.html#a9317d895cea521c380356b2a37d86291">PIN_COLUMNAS</a>[2], <a class="el" href="config_8h.html#a9317d895cea521c380356b2a37d86291">PIN_COLUMNAS</a>[3]}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Pines de las columnas, en el formato que pide Keypad. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00081">81</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="aea307bf585ff23400dcdb9eabff8af30" name="aea307bf585ff23400dcdb9eabff8af30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea307bf585ff23400dcdb9eabff8af30">&#9670;&#160;</a></span>pinesFilas</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">byte pinesFilas[4] = {<a class="el" href="config_8h.html#a0c33378ecf7e293591cd9f766df065a1">PIN_FILAS</a>[0], <a class="el" href="config_8h.html#a0c33378ecf7e293591cd9f766df065a1">PIN_FILAS</a>[1], <a class="el" href="config_8h.html#a0c33378ecf7e293591cd9f766df065a1">PIN_FILAS</a>[2], <a class="el" href="config_8h.html#a0c33378ecf7e293591cd9f766df065a1">PIN_FILAS</a>[3]}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Pines de las filas, en el formato que pide Keypad. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00079">79</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="aed9ffac2e8733d42a71d3f153e54e0e2" name="aed9ffac2e8733d42a71d3f153e54e0e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed9ffac2e8733d42a71d3f153e54e0e2">&#9670;&#160;</a></span>primero</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">char primero[<a class="el" href="config_8h.html#a9fcded597259c646a0e3460f442ee72c">PIN_MAX</a>+1] = &quot;&quot;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Primera captura de la clave nueva. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00092">92</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a20c5fadb8c70f62941b57fd58991f805" name="a20c5fadb8c70f62941b57fd58991f805"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20c5fadb8c70f62941b57fd58991f805">&#9670;&#160;</a></span>puertaAbierta</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool puertaAbierta = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Estado confirmado de la puerta. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00100">100</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a465f2899be44008fd5753488b98057a5" name="a465f2899be44008fd5753488b98057a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a465f2899be44008fd5753488b98057a5">&#9670;&#160;</a></span>salidaEnCurso</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool salidaEnCurso = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>El OPEN actual es una salida. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00099">99</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a2e6ef2cef50e59d7cc60d3766f45e673" name="a2e6ef2cef50e59d7cc60d3766f45e673"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e6ef2cef50e59d7cc60d3766f45e673">&#9670;&#160;</a></span>seAbrio</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool seAbrio = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Flanco de apertura pendiente. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00101">101</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a829fede8e280137139649c9c32d7c933" name="a829fede8e280137139649c9c32d7c933"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a829fede8e280137139649c9c32d7c933">&#9670;&#160;</a></span>sinUsuarios</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool sinUsuarios = false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Falta registrar las tarjetas. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00098">98</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="af1879a1c394b5103d8a48f1f4c542615" name="af1879a1c394b5103d8a48f1f4c542615"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1879a1c394b5103d8a48f1f4c542615">&#9670;&#160;</a></span>tareas</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AsyncTask tareas[]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<b>Valor inicial:</b><div class="fragment"><div class="line">= {</div>
+<div class="line">  {10,   <span class="keyword">true</span>, <a class="code hl_function" href="acceso__confort_8ino.html#a2fbef092d4af63fd0e2b913a60d68f49">tareaTeclado</a>},</div>
+<div class="line">  {80,   <span class="keyword">true</span>, <a class="code hl_function" href="acceso__confort_8ino.html#a962527199e1a144cb05ae59712a2f846">tareaLector</a>},</div>
+<div class="line">  {50,   <span class="keyword">true</span>, <a class="code hl_function" href="acceso__confort_8ino.html#af3e6ec6f7e057ebf63c0841cf73b5c26">tareaPuerta</a>},</div>
+<div class="line">  {20,   <span class="keyword">true</span>, <a class="code hl_function" href="acceso__confort_8ino.html#abafb43f1f3080d065ab50e90cfd37866">tareaFsm</a>},</div>
+<div class="line">  {2000, <span class="keyword">true</span>, <a class="code hl_function" href="ambiente_8cpp.html#a6160af8ed50228cc0672ee8e09195254">ambienteLeerDht</a>},</div>
+<div class="line">  {500,  <span class="keyword">true</span>, <a class="code hl_function" href="ambiente_8cpp.html#a1bccd0f76229f24f616925d75916ffa2">ambienteLeerAnalogos</a>},</div>
+<div class="line">  {1000, <span class="keyword">true</span>, <a class="code hl_function" href="ambiente_8cpp.html#a74c5728cb4b02bd390b015f2e47ded1e">ambienteControlar</a>},</div>
+<div class="line">  {200,  <span class="keyword">true</span>, <a class="code hl_function" href="acceso__confort_8ino.html#ae254b2ab066de754468d37cdb4f942c9">tareaPantalla</a>},</div>
+<div class="line">  {20,   <span class="keyword">true</span>, <a class="code hl_function" href="interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a">interfazActualizarSenales</a>},</div>
+<div class="line">  {100,  <span class="keyword">true</span>, <a class="code hl_function" href="reloj_8cpp.html#a1c745572664718c15f7fbb17568402f8">relojActualizar</a>},</div>
+<div class="line">}</div>
+<div class="ttc" id="aacceso__confort_8ino_html_a2fbef092d4af63fd0e2b913a60d68f49"><div class="ttname"><a href="acceso__confort_8ino.html#a2fbef092d4af63fd0e2b913a60d68f49">tareaTeclado</a></div><div class="ttdeci">static void tareaTeclado()</div><div class="ttdoc">Tarea (10 ms): lee el teclado y actua segun el estado de la FSM.</div><div class="ttdef"><b>Definition</b> <a href="acceso__confort_8ino_source.html#l00198">acceso_confort.ino:198</a></div></div>
+<div class="ttc" id="aacceso__confort_8ino_html_a962527199e1a144cb05ae59712a2f846"><div class="ttname"><a href="acceso__confort_8ino.html#a962527199e1a144cb05ae59712a2f846">tareaLector</a></div><div class="ttdeci">static void tareaLector()</div><div class="ttdoc">Tarea (80 ms): busca tarjetas y, en el montaje fisico, reinicia el lector cada 2 s.</div><div class="ttdef"><b>Definition</b> <a href="acceso__confort_8ino_source.html#l00300">acceso_confort.ino:300</a></div></div>
+<div class="ttc" id="aacceso__confort_8ino_html_abafb43f1f3080d065ab50e90cfd37866"><div class="ttname"><a href="acceso__confort_8ino.html#abafb43f1f3080d065ab50e90cfd37866">tareaFsm</a></div><div class="ttdeci">static void tareaFsm()</div><div class="ttdoc">Genera eventos por intrusion y por vencimiento, y actualiza la FSM.</div><div class="ttdef"><b>Definition</b> <a href="acceso__confort_8ino_source.html#l00346">acceso_confort.ino:346</a></div></div>
+<div class="ttc" id="aacceso__confort_8ino_html_ae254b2ab066de754468d37cdb4f942c9"><div class="ttname"><a href="acceso__confort_8ino.html#ae254b2ab066de754468d37cdb4f942c9">tareaPantalla</a></div><div class="ttdeci">static void tareaPantalla()</div><div class="ttdoc">Tarea (200 ms): arma las dos lineas de la LCD segun el estado.</div><div class="ttdef"><b>Definition</b> <a href="acceso__confort_8ino_source.html#l00475">acceso_confort.ino:475</a></div></div>
+<div class="ttc" id="aacceso__confort_8ino_html_af3e6ec6f7e057ebf63c0841cf73b5c26"><div class="ttname"><a href="acceso__confort_8ino.html#af3e6ec6f7e057ebf63c0841cf73b5c26">tareaPuerta</a></div><div class="ttdeci">static void tareaPuerta()</div><div class="ttdoc">Tarea (50 ms): lee la puerta y confirma el cambio con 3 lecturas iguales.</div><div class="ttdef"><b>Definition</b> <a href="acceso__confort_8ino_source.html#l00334">acceso_confort.ino:334</a></div></div>
+<div class="ttc" id="aambiente_8cpp_html_a1bccd0f76229f24f616925d75916ffa2"><div class="ttname"><a href="ambiente_8cpp.html#a1bccd0f76229f24f616925d75916ffa2">ambienteLeerAnalogos</a></div><div class="ttdeci">void ambienteLeerAnalogos()</div><div class="ttdoc">Tarea: luz y temperatura radiante.</div><div class="ttdef"><b>Definition</b> <a href="ambiente_8cpp_source.html#l00048">ambiente.cpp:48</a></div></div>
+<div class="ttc" id="aambiente_8cpp_html_a6160af8ed50228cc0672ee8e09195254"><div class="ttname"><a href="ambiente_8cpp.html#a6160af8ed50228cc0672ee8e09195254">ambienteLeerDht</a></div><div class="ttdeci">void ambienteLeerDht()</div><div class="ttdoc">Tarea: DHT.</div><div class="ttdef"><b>Definition</b> <a href="ambiente_8cpp_source.html#l00034">ambiente.cpp:34</a></div></div>
+<div class="ttc" id="aambiente_8cpp_html_a74c5728cb4b02bd390b015f2e47ded1e"><div class="ttname"><a href="ambiente_8cpp.html#a74c5728cb4b02bd390b015f2e47ded1e">ambienteControlar</a></div><div class="ttdeci">void ambienteControlar()</div><div class="ttdoc">Tarea: PMV y ventilador.</div><div class="ttdef"><b>Definition</b> <a href="ambiente_8cpp_source.html#l00064">ambiente.cpp:64</a></div></div>
+<div class="ttc" id="ainterfaz_8cpp_html_a0c4320349fcd38098a84637ce54fc72a"><div class="ttname"><a href="interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a">interfazActualizarSenales</a></div><div class="ttdeci">void interfazActualizarSenales()</div><div class="ttdoc">Tarea: actualiza parpadeos y pitidos.</div><div class="ttdef"><b>Definition</b> <a href="interfaz_8cpp_source.html#l00053">interfaz.cpp:53</a></div></div>
+<div class="ttc" id="areloj_8cpp_html_a1c745572664718c15f7fbb17568402f8"><div class="ttname"><a href="reloj_8cpp.html#a1c745572664718c15f7fbb17568402f8">relojActualizar</a></div><div class="ttdeci">void relojActualizar()</div><div class="ttdoc">Acumula los segundos transcurridos; llamar con frecuencia.</div><div class="ttdef"><b>Definition</b> <a href="reloj_8cpp_source.html#l00012">reloj.cpp:12</a></div></div>
+</div><!-- fragment -->
+<p>Las diez tareas del sistema, con su periodo en milisegundos. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00563">563</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a9a8285b7f06be36d75b9841fd98800d2" name="a9a8285b7f06be36d75b9841fd98800d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a8285b7f06be36d75b9841fd98800d2">&#9670;&#160;</a></span>tAviso</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structTemporizador.html">Temporizador</a> tAviso</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Mensaje breve sobre la pantalla. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00089">89</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a2d6ca9a2204c880d14d3384a61c36c71" name="a2d6ca9a2204c880d14d3384a61c36c71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d6ca9a2204c880d14d3384a61c36c71">&#9670;&#160;</a></span>tEstado</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structTemporizador.html">Temporizador</a> tEstado</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Limite del estado actual. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00087">87</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="af8ebd84b76e9a1af26739b5f45fbda0d" name="af8ebd84b76e9a1af26739b5f45fbda0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8ebd84b76e9a1af26739b5f45fbda0d">&#9670;&#160;</a></span>tSalida</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structTemporizador.html">Temporizador</a> tSalida</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ventana para registrar una salida. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00088">88</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+<a id="a20e9173ad2627edfde033bd738d9ee30" name="a20e9173ad2627edfde033bd738d9ee30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20e9173ad2627edfde033bd738d9ee30">&#9670;&#160;</a></span>valorHall</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int valorHall = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Ultima lectura analogica del Hall. </p>
+
+<p class="definition">Definición en la línea <a class="el" href="acceso__confort_8ino_source.html#l00315">315</a> del archivo <a class="el" href="acceso__confort_8ino_source.html">acceso_confort.ino</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

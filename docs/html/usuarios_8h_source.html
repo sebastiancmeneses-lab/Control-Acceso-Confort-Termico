@@ -1,0 +1,163 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Control de acceso y confort termico: Archivo de código fuente firmware/acceso_confort/usuarios.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Control de acceso y confort termico
+   </div>
+   <div id="projectbrief">Arduino Mega 2560 - RFID, clave, PMV y ventilacion</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function() { init_codefold(0); });
+/* @license-end */
+</script>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Cargando...</div>
+<div class="SRStatus" id="Searching">Buscando...</div>
+<div class="SRStatus" id="NoMatches">Nada coincide</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d9edf6c004b4a7ff14fe9ae7a92214ee.html">firmware</a></li><li class="navelem"><a class="el" href="dir_1e9a161b12b4d4d56e2d72b53e0f20c4.html">acceso_confort</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle"><div class="title">usuarios.h</div></div>
+</div><!--header-->
+<div class="contents">
+<a href="usuarios_8h.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#ifndef USUARIOS_H</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#define USUARIOS_H</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;Arduino.h&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="preprocessor">#include &quot;<a class="code" href="config_8h.html">config.h</a>&quot;</span></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="usuarios_8h.html#afd946bc9f8ad730840a32317a3ce22cd">   10</a></span><span class="keyword">const</span> uint8_t <a class="code hl_variable" href="usuarios_8h.html#afd946bc9f8ad730840a32317a3ce22cd">NUM_USUARIOS</a> = 3;   </div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno"><a class="line" href="usuarios_8h.html#ad0c1bde23b1972d43c66e1d99d6ed0e8">   11</a></span><span class="keyword">const</span> uint8_t <a class="code hl_variable" href="usuarios_8h.html#ad0c1bde23b1972d43c66e1d99d6ed0e8">NUM_ROLES</a> = 4;      </div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="usuarios_8h.html#ad7f365292a264951a61709d2819aa99d">   12</a></span><span class="keyword">const</span> uint8_t <a class="code hl_variable" href="usuarios_8h.html#ad7f365292a264951a61709d2819aa99d">HISTORIAL</a> = 3;      </div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="};">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="structRol.html">   15</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structRol.html">Rol</a> {</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="structRol.html#a0d467e670f523a2b749660ee66069860">   16</a></span>  <span class="keyword">const</span> <span class="keywordtype">char</span> *<a class="code hl_variable" href="structRol.html#a0d467e670f523a2b749660ee66069860">nombre</a>;         </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="structRol.html#a81adb78c6370701e777558449e85622d">   17</a></span>  <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="structRol.html#a81adb78c6370701e777558449e85622d">desde</a>;         </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="structRol.html#ad50651ae5732497085a371359d161a92">   18</a></span>  <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> <a class="code hl_variable" href="structRol.html#ad50651ae5732497085a371359d161a92">hasta</a>;         </div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="structRol.html#acc84a4e06d930d16f8f24a7fe7ed5864">   19</a></span>  <span class="keywordtype">float</span> <a class="code hl_variable" href="structRol.html#acc84a4e06d930d16f8f24a7fe7ed5864">met</a>;                  </div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="structRol.html#a68541713eb950090b754e39b62a9eae6">   20</a></span>  <span class="keywordtype">float</span> <a class="code hl_variable" href="structRol.html#a68541713eb950090b754e39b62a9eae6">clo</a>;                  </div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="structRol.html#a59d321f0176f7e6b11790a067127f3f6">   21</a></span>  <span class="keywordtype">float</span> <a class="code hl_variable" href="structRol.html#a59d321f0176f7e6b11790a067127f3f6">umbralPmv</a>;            </div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>};</div>
+</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span><span class="keyword">extern</span> <span class="keyword">const</span> <a class="code hl_struct" href="structRol.html">Rol</a> <a class="code hl_variable" href="usuarios_8h.html#a588218957b0724e069bfd4c448865ec1">ROLES</a>[<a class="code hl_variable" href="usuarios_8h.html#ad0c1bde23b1972d43c66e1d99d6ed0e8">NUM_ROLES</a>];</div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
+<div class="foldopen" id="foldopen00027" data-start="{" data-end="};">
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="structUsuario.html">   27</a></span><span class="keyword">struct </span><a class="code hl_struct" href="structUsuario.html">Usuario</a> {</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno"><a class="line" href="structUsuario.html#a5ab9847691e51460a0ed15961688dfd9">   28</a></span>  uint8_t <a class="code hl_variable" href="structUsuario.html#a5ab9847691e51460a0ed15961688dfd9">uidLen</a>;                        </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno"><a class="line" href="structUsuario.html#a3b2cf2a34533fe78691f39307b31672a">   29</a></span>  uint8_t <a class="code hl_variable" href="structUsuario.html#a3b2cf2a34533fe78691f39307b31672a">uid</a>[10];                       </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno"><a class="line" href="structUsuario.html#afded2ab87a349c4cbe0d13931cf9ab2c">   30</a></span>  uint8_t <a class="code hl_variable" href="structUsuario.html#afded2ab87a349c4cbe0d13931cf9ab2c">rol</a>;                           </div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno"><a class="line" href="structUsuario.html#ae23238d0cd5b2feabef3671b1d1918b4">   31</a></span>  uint8_t <a class="code hl_variable" href="structUsuario.html#ae23238d0cd5b2feabef3671b1d1918b4">activo</a>;                        </div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="structUsuario.html#a917959884a57c40c2328e954962f21a4">   32</a></span>  uint8_t <a class="code hl_variable" href="structUsuario.html#a917959884a57c40c2328e954962f21a4">usos</a>;                          </div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="structUsuario.html#a11eec477bebdb6e39b21e9909fbb5ca0">   33</a></span>  <span class="keywordtype">char</span> <a class="code hl_variable" href="structUsuario.html#a11eec477bebdb6e39b21e9909fbb5ca0">pin</a>[<a class="code hl_variable" href="config_8h.html#a9fcded597259c646a0e3460f442ee72c">PIN_MAX</a> + 1];                 </div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="structUsuario.html#a1a7d2e77e1b9e4361ca42d111803b851">   34</a></span>  <span class="keywordtype">char</span> <a class="code hl_variable" href="structUsuario.html#a1a7d2e77e1b9e4361ca42d111803b851">historial</a>[<a class="code hl_variable" href="usuarios_8h.html#ad7f365292a264951a61709d2819aa99d">HISTORIAL</a>][<a class="code hl_variable" href="config_8h.html#a9fcded597259c646a0e3460f442ee72c">PIN_MAX</a> + 1]; </div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>};</div>
+</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span><span class="keywordtype">bool</span> <a class="code hl_function" href="usuarios_8h.html#a951975a32f1fdccd581175d7a82a05cc">usuariosIniciar</a>();</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span><span class="keywordtype">void</span> <a class="code hl_function" href="usuarios_8h.html#a62edd57d40b70dcb1874144e90c28193">usuariosGuardar</a>();</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><a class="code hl_struct" href="structUsuario.html">Usuario</a> &amp;<a class="code hl_function" href="usuarios_8h.html#a9444690a92d99ea68c1e0123e24977f8">usuario</a>(uint8_t i);</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>int8_t <a class="code hl_function" href="usuarios_8h.html#adc0b58750a7819a4d3399176eeb0d0c0">usuarioPorUid</a>(<span class="keyword">const</span> uint8_t *uid, uint8_t len);</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keywordtype">bool</span> <a class="code hl_function" href="usuarios_8h.html#a137b7dfef4923a741d4cdab49c9cf785">usuarioAsignarTarjeta</a>(uint8_t i, <span class="keyword">const</span> uint8_t *uid, uint8_t len, <span class="keywordtype">bool</span> forzarCambio);</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="keywordtype">bool</span> <a class="code hl_function" href="usuarios_8h.html#ab8c4a22c93b48fe3be6cc6bc253f1f33">usuarioEnHorario</a>(uint8_t i, <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> minutos);</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span><span class="keywordtype">bool</span> <a class="code hl_function" href="usuarios_8h.html#a526838221454c366c5c2bd2b8331bcaa">usuarioCambiarPin</a>(uint8_t i, <span class="keyword">const</span> <span class="keywordtype">char</span> *nuevo);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span><span class="keyword">const</span> <span class="keywordtype">char</span> *<a class="code hl_function" href="usuarios_8h.html#a324f3bb913b2cb31590af16aec27bb7c">pinInicial</a>(uint8_t i);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aconfig_8h_html"><div class="ttname"><a href="config_8h.html">config.h</a></div><div class="ttdoc">Pines, tiempos y opciones de hardware. Es el unico archivo que cambia entre la simulacion y el montaj...</div></div>
+<div class="ttc" id="aconfig_8h_html_a9fcded597259c646a0e3460f442ee72c"><div class="ttname"><a href="config_8h.html#a9fcded597259c646a0e3460f442ee72c">PIN_MAX</a></div><div class="ttdeci">const uint8_t PIN_MAX</div><div class="ttdoc">Digitos maximos de la clave.</div><div class="ttdef"><b>Definition</b> <a href="config_8h_source.html#l00075">config.h:75</a></div></div>
+<div class="ttc" id="astructRol_html"><div class="ttname"><a href="structRol.html">Rol</a></div><div class="ttdoc">Perfil de la empresa con su horario y preferencia termica.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00015">usuarios.h:15</a></div></div>
+<div class="ttc" id="astructRol_html_a0d467e670f523a2b749660ee66069860"><div class="ttname"><a href="structRol.html#a0d467e670f523a2b749660ee66069860">Rol::nombre</a></div><div class="ttdeci">const char * nombre</div><div class="ttdoc">Nombre mostrado en la LCD.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00016">usuarios.h:16</a></div></div>
+<div class="ttc" id="astructRol_html_a59d321f0176f7e6b11790a067127f3f6"><div class="ttname"><a href="structRol.html#a59d321f0176f7e6b11790a067127f3f6">Rol::umbralPmv</a></div><div class="ttdeci">float umbralPmv</div><div class="ttdoc">PMV a partir del cual se ventila.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00021">usuarios.h:21</a></div></div>
+<div class="ttc" id="astructRol_html_a68541713eb950090b754e39b62a9eae6"><div class="ttname"><a href="structRol.html#a68541713eb950090b754e39b62a9eae6">Rol::clo</a></div><div class="ttdeci">float clo</div><div class="ttdoc">Aislamiento de la ropa supuesto.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00020">usuarios.h:20</a></div></div>
+<div class="ttc" id="astructRol_html_a81adb78c6370701e777558449e85622d"><div class="ttname"><a href="structRol.html#a81adb78c6370701e777558449e85622d">Rol::desde</a></div><div class="ttdeci">unsigned int desde</div><div class="ttdoc">Inicio de la franja, en minutos del dia.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00017">usuarios.h:17</a></div></div>
+<div class="ttc" id="astructRol_html_acc84a4e06d930d16f8f24a7fe7ed5864"><div class="ttname"><a href="structRol.html#acc84a4e06d930d16f8f24a7fe7ed5864">Rol::met</a></div><div class="ttdeci">float met</div><div class="ttdoc">Actividad metabolica supuesta.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00019">usuarios.h:19</a></div></div>
+<div class="ttc" id="astructRol_html_ad50651ae5732497085a371359d161a92"><div class="ttname"><a href="structRol.html#ad50651ae5732497085a371359d161a92">Rol::hasta</a></div><div class="ttdeci">unsigned int hasta</div><div class="ttdoc">Fin de la franja (exclusivo), en minutos del dia.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00018">usuarios.h:18</a></div></div>
+<div class="ttc" id="astructUsuario_html"><div class="ttname"><a href="structUsuario.html">Usuario</a></div><div class="ttdoc">Registro que se guarda en EEPROM.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00027">usuarios.h:27</a></div></div>
+<div class="ttc" id="astructUsuario_html_a11eec477bebdb6e39b21e9909fbb5ca0"><div class="ttname"><a href="structUsuario.html#a11eec477bebdb6e39b21e9909fbb5ca0">Usuario::pin</a></div><div class="ttdeci">char pin[PIN_MAX+1]</div><div class="ttdoc">Clave vigente.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00033">usuarios.h:33</a></div></div>
+<div class="ttc" id="astructUsuario_html_a1a7d2e77e1b9e4361ca42d111803b851"><div class="ttname"><a href="structUsuario.html#a1a7d2e77e1b9e4361ca42d111803b851">Usuario::historial</a></div><div class="ttdeci">char historial[HISTORIAL][PIN_MAX+1]</div><div class="ttdoc">Claves anteriores, la mas reciente primero.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00034">usuarios.h:34</a></div></div>
+<div class="ttc" id="astructUsuario_html_a3b2cf2a34533fe78691f39307b31672a"><div class="ttname"><a href="structUsuario.html#a3b2cf2a34533fe78691f39307b31672a">Usuario::uid</a></div><div class="ttdeci">uint8_t uid[10]</div><div class="ttdoc">UID de la tarjeta.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00029">usuarios.h:29</a></div></div>
+<div class="ttc" id="astructUsuario_html_a5ab9847691e51460a0ed15961688dfd9"><div class="ttname"><a href="structUsuario.html#a5ab9847691e51460a0ed15961688dfd9">Usuario::uidLen</a></div><div class="ttdeci">uint8_t uidLen</div><div class="ttdoc">Longitud del UID de la tarjeta (0 = sin tarjeta)</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00028">usuarios.h:28</a></div></div>
+<div class="ttc" id="astructUsuario_html_a917959884a57c40c2328e954962f21a4"><div class="ttname"><a href="structUsuario.html#a917959884a57c40c2328e954962f21a4">Usuario::usos</a></div><div class="ttdeci">uint8_t usos</div><div class="ttdoc">Accesos con la clave actual.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00032">usuarios.h:32</a></div></div>
+<div class="ttc" id="astructUsuario_html_ae23238d0cd5b2feabef3671b1d1918b4"><div class="ttname"><a href="structUsuario.html#ae23238d0cd5b2feabef3671b1d1918b4">Usuario::activo</a></div><div class="ttdeci">uint8_t activo</div><div class="ttdoc">1 si la tarjeta esta habilitada</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00031">usuarios.h:31</a></div></div>
+<div class="ttc" id="astructUsuario_html_afded2ab87a349c4cbe0d13931cf9ab2c"><div class="ttname"><a href="structUsuario.html#afded2ab87a349c4cbe0d13931cf9ab2c">Usuario::rol</a></div><div class="ttdeci">uint8_t rol</div><div class="ttdoc">Indice del perfil en ROLES.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00030">usuarios.h:30</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_a137b7dfef4923a741d4cdab49c9cf785"><div class="ttname"><a href="usuarios_8h.html#a137b7dfef4923a741d4cdab49c9cf785">usuarioAsignarTarjeta</a></div><div class="ttdeci">bool usuarioAsignarTarjeta(uint8_t i, const uint8_t *uid, uint8_t len, bool forzarCambio)</div><div class="ttdoc">Asigna una tarjeta a un puesto y restablece su clave inicial.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8cpp_source.html#l00042">usuarios.cpp:42</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_a324f3bb913b2cb31590af16aec27bb7c"><div class="ttname"><a href="usuarios_8h.html#a324f3bb913b2cb31590af16aec27bb7c">pinInicial</a></div><div class="ttdeci">const char * pinInicial(uint8_t i)</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8cpp_source.html#l00040">usuarios.cpp:40</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_a526838221454c366c5c2bd2b8331bcaa"><div class="ttname"><a href="usuarios_8h.html#a526838221454c366c5c2bd2b8331bcaa">usuarioCambiarPin</a></div><div class="ttdeci">bool usuarioCambiarPin(uint8_t i, const char *nuevo)</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8cpp_source.html#l00090">usuarios.cpp:90</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_a588218957b0724e069bfd4c448865ec1"><div class="ttname"><a href="usuarios_8h.html#a588218957b0724e069bfd4c448865ec1">ROLES</a></div><div class="ttdeci">const Rol ROLES[NUM_ROLES]</div><div class="ttdoc">Tabla de perfiles con horario y preferencia termica.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8cpp_source.html#l00005">usuarios.cpp:5</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_a62edd57d40b70dcb1874144e90c28193"><div class="ttname"><a href="usuarios_8h.html#a62edd57d40b70dcb1874144e90c28193">usuariosGuardar</a></div><div class="ttdeci">void usuariosGuardar()</div><div class="ttdoc">Escribe los usuarios en EEPROM (solo bytes que cambian).</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8cpp_source.html#l00033">usuarios.cpp:33</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_a9444690a92d99ea68c1e0123e24977f8"><div class="ttname"><a href="usuarios_8h.html#a9444690a92d99ea68c1e0123e24977f8">usuario</a></div><div class="ttdeci">Usuario &amp; usuario(uint8_t i)</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8cpp_source.html#l00039">usuarios.cpp:39</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_a951975a32f1fdccd581175d7a82a05cc"><div class="ttname"><a href="usuarios_8h.html#a951975a32f1fdccd581175d7a82a05cc">usuariosIniciar</a></div><div class="ttdeci">bool usuariosIniciar()</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8cpp_source.html#l00057">usuarios.cpp:57</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_ab8c4a22c93b48fe3be6cc6bc253f1f33"><div class="ttname"><a href="usuarios_8h.html#ab8c4a22c93b48fe3be6cc6bc253f1f33">usuarioEnHorario</a></div><div class="ttdeci">bool usuarioEnHorario(uint8_t i, unsigned int minutos)</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8cpp_source.html#l00085">usuarios.cpp:85</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_ad0c1bde23b1972d43c66e1d99d6ed0e8"><div class="ttname"><a href="usuarios_8h.html#ad0c1bde23b1972d43c66e1d99d6ed0e8">NUM_ROLES</a></div><div class="ttdeci">const uint8_t NUM_ROLES</div><div class="ttdoc">Perfiles: gerente, coordinador, operario, seguridad.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00011">usuarios.h:11</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_ad7f365292a264951a61709d2819aa99d"><div class="ttname"><a href="usuarios_8h.html#ad7f365292a264951a61709d2819aa99d">HISTORIAL</a></div><div class="ttdeci">const uint8_t HISTORIAL</div><div class="ttdoc">Claves anteriores que no se pueden repetir.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00012">usuarios.h:12</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_adc0b58750a7819a4d3399176eeb0d0c0"><div class="ttname"><a href="usuarios_8h.html#adc0b58750a7819a4d3399176eeb0d0c0">usuarioPorUid</a></div><div class="ttdeci">int8_t usuarioPorUid(const uint8_t *uid, uint8_t len)</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8cpp_source.html#l00079">usuarios.cpp:79</a></div></div>
+<div class="ttc" id="ausuarios_8h_html_afd946bc9f8ad730840a32317a3ce22cd"><div class="ttname"><a href="usuarios_8h.html#afd946bc9f8ad730840a32317a3ce22cd">NUM_USUARIOS</a></div><div class="ttdeci">const uint8_t NUM_USUARIOS</div><div class="ttdoc">El profesor limita a 3 usuarios.</div><div class="ttdef"><b>Definition</b> <a href="usuarios_8h_source.html#l00010">usuarios.h:10</a></div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generado por&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

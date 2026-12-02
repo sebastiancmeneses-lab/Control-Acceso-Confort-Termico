@@ -1,0 +1,13 @@
+<map id="entrarAlarma" name="entrarAlarma">
+<area shape="rect" id="Node000001" title="Entrada a ALARMA." alt="" coords="5,31,113,56"/>
+<area shape="rect" id="Node000002" href="$structTemporizador.html#a847dcd635f5955505555b4b065bed837" title=" " alt="" coords="161,5,320,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="113,33,147,28,148,34,114,38"/>
+<area shape="rect" id="Node000003" href="$interfaz_8cpp.html#a6c520c0ba2f3f5a7477762d1a76f1494" title="Selecciona el patron de LED y buzzer." alt="" coords="187,55,295,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="114,48,173,56,172,61,113,53"/>
+<area shape="rect" id="Node000004" href="$interfaz_8cpp.html#a0c4320349fcd38098a84637ce54fc72a" title="Tarea: actualiza parpadeos y pitidos." alt="" coords="368,55,556,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="295,65,354,65,354,70,295,70"/>
+<area shape="rect" id="Node000005" href="$interfaz_8cpp.html#aac03b147df31d310beeb0565bac1d805" title="Fija el color del LED RGB (0 a 255 por canal)." alt="" coords="609,29,664,55"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="549,52,595,45,596,50,550,57"/>
+<area shape="rect" id="Node000006" href="$interfaz_8cpp.html#abfecddb299a3d05c55a2a28edf0e9727" title="Emite un tono con tone() o lo detiene con 0; evita reiniciarlo si no cambia." alt="" coords="604,79,669,104"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="555,77,591,82,590,88,554,83"/>
+</map>

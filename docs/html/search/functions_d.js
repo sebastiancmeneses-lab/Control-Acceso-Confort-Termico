@@ -1,0 +1,10 @@
+var searchData=
+[
+  ['usuario_0',['usuario',['../usuarios_8cpp.html#a9444690a92d99ea68c1e0123e24977f8',1,'usuario(uint8_t i):&#160;usuarios.cpp'],['../usuarios_8h.html#a9444690a92d99ea68c1e0123e24977f8',1,'usuario(uint8_t i):&#160;usuarios.cpp']]],
+  ['usuarioasignartarjeta_1',['usuarioasignartarjeta',['../usuarios_8cpp.html#a137b7dfef4923a741d4cdab49c9cf785',1,'usuarioAsignarTarjeta(uint8_t i, const uint8_t *uid, uint8_t len, bool forzarCambio):&#160;usuarios.cpp'],['../usuarios_8h.html#a137b7dfef4923a741d4cdab49c9cf785',1,'usuarioAsignarTarjeta(uint8_t i, const uint8_t *uid, uint8_t len, bool forzarCambio):&#160;usuarios.cpp']]],
+  ['usuariocambiarpin_2',['usuariocambiarpin',['../usuarios_8cpp.html#a526838221454c366c5c2bd2b8331bcaa',1,'usuarioCambiarPin(uint8_t i, const char *nuevo):&#160;usuarios.cpp'],['../usuarios_8h.html#a526838221454c366c5c2bd2b8331bcaa',1,'usuarioCambiarPin(uint8_t i, const char *nuevo):&#160;usuarios.cpp']]],
+  ['usuarioenhorario_3',['usuarioenhorario',['../usuarios_8cpp.html#ab8c4a22c93b48fe3be6cc6bc253f1f33',1,'usuarioEnHorario(uint8_t i, unsigned int minutos):&#160;usuarios.cpp'],['../usuarios_8h.html#ab8c4a22c93b48fe3be6cc6bc253f1f33',1,'usuarioEnHorario(uint8_t i, unsigned int minutos):&#160;usuarios.cpp']]],
+  ['usuarioporuid_4',['usuarioporuid',['../usuarios_8cpp.html#adc0b58750a7819a4d3399176eeb0d0c0',1,'usuarioPorUid(const uint8_t *uid, uint8_t len):&#160;usuarios.cpp'],['../usuarios_8h.html#adc0b58750a7819a4d3399176eeb0d0c0',1,'usuarioPorUid(const uint8_t *uid, uint8_t len):&#160;usuarios.cpp']]],
+  ['usuariosguardar_5',['usuariosguardar',['../usuarios_8cpp.html#a62edd57d40b70dcb1874144e90c28193',1,'usuariosGuardar():&#160;usuarios.cpp'],['../usuarios_8h.html#a62edd57d40b70dcb1874144e90c28193',1,'usuariosGuardar():&#160;usuarios.cpp']]],
+  ['usuariosiniciar_6',['usuariosiniciar',['../usuarios_8cpp.html#a951975a32f1fdccd581175d7a82a05cc',1,'usuariosIniciar():&#160;usuarios.cpp'],['../usuarios_8h.html#a951975a32f1fdccd581175d7a82a05cc',1,'usuariosIniciar():&#160;usuarios.cpp']]]
+];

@@ -1,0 +1,8 @@
+<map id="relojAjustar" name="relojAjustar">
+<area shape="rect" id="Node000001" title="Ajusta la hora." alt="" coords="303,5,400,31"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#a2fbef092d4af63fd0e2b913a60d68f49" title="Tarea (10 ms): lee el teclado y actua segun el estado de la FSM." alt="" coords="5,5,111,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="289,21,111,21,111,15,289,15"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#ab79e2e2f7d07aa3f06ba84ad17a1ee3d" title="Procesa una tecla dentro del menu de administrador." alt="" coords="159,31,255,56"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="290,31,255,38,254,32,289,26"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="145,36,110,30,111,24,146,30"/>
+</map>

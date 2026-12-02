@@ -1,0 +1,23 @@
+<map id="limpiarEntrada" name="limpiarEntrada">
+<area shape="rect" id="Node000001" title="Borra los digitos escritos." alt="" coords="445,129,564,155"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#aa948c905f8a1e48c9ca3669c7b567d6a" title="Entrada a HORA." alt="" coords="290,5,382,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="481,120,443,82,396,44,375,33,377,29,399,40,447,78,485,116"/>
+<area shape="rect" id="Node000005" href="$acceso__confort_8ino.html#a07f686b94c741c1cab82e3b6687fde74" title="Entrada a IDLE: limpia el estado y deja el LED en reposo." alt="" coords="293,55,379,80"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="464,126,396,94,369,83,372,78,398,89,467,121"/>
+<area shape="rect" id="Node000006" href="$acceso__confort_8ino.html#aede369cde3dae114f9ee0f336cb395b8" title="Entrada a PIN: inicia el limite de 15 s." alt="" coords="295,104,377,129"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="431,134,376,125,377,120,432,128"/>
+<area shape="rect" id="Node000007" href="$acceso__confort_8ino.html#a6c8411bf48509fa27c4e7bfcd99e8c1d" title="Entrada a PIN_NUEVO." alt="" coords="275,153,397,179"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="432,155,398,160,398,155,431,150"/>
+<area shape="rect" id="Node000008" href="$acceso__confort_8ino.html#a2fbef092d4af63fd0e2b913a60d68f49" title="Tarea (10 ms): lee el teclado y actua segun el estado de la FSM." alt="" coords="117,229,222,255"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="468,163,398,193,306,218,223,236,222,231,305,213,396,187,466,158"/>
+<area shape="rect" id="Node000009" href="$acceso__confort_8ino.html#ab79e2e2f7d07aa3f06ba84ad17a1ee3d" title="Procesa una tecla dentro del menu de administrador." alt="" coords="288,255,384,280"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="483,167,445,202,399,238,366,257,363,252,396,233,441,197,479,163"/>
+<area shape="rect" id="Node000003" href="$acceso__confort_8ino.html#ae08b4b4c0cfef0496e200d6c8368045f" title="Define transiciones y acciones. Compatible con StateMachineLib 1.0 y 1.1." alt="" coords="112,80,227,105"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="290,38,276,44,197,82,194,77,274,40,288,33"/>
+<area shape="rect" id="Node000004" href="$acceso__confort_8ino.html#a4fc01d736fe50cf5b977f755b675f11d" title="Inicializa perifericos, carga usuarios, configura la FSM y arranca las tareas." alt="" coords="5,80,64,105"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="98,95,64,95,64,90,98,90"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="280,78,227,87,226,81,280,73"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="281,112,226,104,227,98,282,106"/>
+<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="291,151,274,143,196,108,199,103,276,138,293,146"/>
+<area shape="poly" id="edge12_Node000009_Node000008" title=" " alt="" coords="274,261,222,253,223,247,275,255"/>
+</map>

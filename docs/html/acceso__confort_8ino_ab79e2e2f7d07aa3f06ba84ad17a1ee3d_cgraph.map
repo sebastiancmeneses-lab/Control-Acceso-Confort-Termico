@@ -1,0 +1,26 @@
+<map id="teclaAdmin" name="teclaAdmin">
+<area shape="rect" id="Node000001" title="Procesa una tecla dentro del menu de administrador." alt="" coords="5,231,101,256"/>
+<area shape="rect" id="Node000002" href="$acceso__confort_8ino.html#a1f88d432b9bccae1c7c4c8bfe4a8b1a7" title="Agrega un digito a la entrada si no se supera maximo." alt="" coords="167,5,278,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="54,230,64,193,81,142,108,88,126,62,148,40,153,35,157,40,151,44,130,66,113,90,86,144,69,194,60,231"/>
+<area shape="rect" id="Node000003" href="$ambiente_8cpp.html#af5fe88f94d4ee3162db8d23d92b3d1a0" title="Marca si el usuario i esta dentro." alt="" coords="149,55,296,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="57,230,88,163,114,124,148,89,155,84,158,88,151,93,118,127,92,166,62,232"/>
+<area shape="rect" id="Node000004" href="$acceso__confort_8ino.html#a52aec350130d7fa6103ce466e7a9849b" title="Muestra un mensaje breve (1,5 s) en la segunda linea de la LCD." alt="" coords="191,104,254,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="63,228,98,189,148,146,178,130,180,135,151,151,102,193,67,232"/>
+<area shape="rect" id="Node000005" href="$structTemporizador.html#a847dcd635f5955505555b4b065bed837" title=" " alt="" coords="344,129,503,155"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="73,228,107,209,148,190,241,165,330,149,331,154,242,170,150,195,110,213,75,233"/>
+<area shape="rect" id="Node000006" href="$acceso__confort_8ino.html#a5a968314ea36454fcc04c7a6ee7a447a" title="Borra el ultimo digito escrito." alt="" coords="173,205,273,231"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="101,234,159,225,159,230,102,239"/>
+<area shape="rect" id="Node000007" href="$acceso__confort_8ino.html#a6b7a0c72d4424a891b127bda2bd12ae9" title=" " alt="" coords="183,255,262,280"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="102,247,170,257,169,263,101,253"/>
+<area shape="rect" id="Node000008" href="$acceso__confort_8ino.html#a3b8bcf8231280a23ce4617b665bc095f" title="Borra los digitos escritos." alt="" coords="163,304,282,329"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="79,254,150,289,170,297,168,302,148,294,76,258"/>
+<area shape="rect" id="Node000009" href="$reloj_8cpp.html#a536ac0c327c87325e11eb581cc7381df" title="Ajusta la hora." alt="" coords="174,353,271,379"/>
+<area shape="poly" id="edge9_Node000001_Node000009" title=" " alt="" coords="66,255,101,296,125,319,151,338,164,346,161,350,148,343,121,323,97,299,62,258"/>
+<area shape="rect" id="Node000010" href="$usuarios_8cpp.html#a9444690a92d99ea68c1e0123e24977f8" title=" " alt="" coords="187,403,258,428"/>
+<area shape="poly" id="edge10_Node000001_Node000010" title=" " alt="" coords="62,255,93,318,119,356,151,388,176,401,173,406,148,392,115,359,89,321,57,258"/>
+<area shape="rect" id="Node000011" href="$usuarios_8cpp.html#a62edd57d40b70dcb1874144e90c28193" title="Escribe los usuarios en EEPROM (solo bytes que cambian)." alt="" coords="158,452,287,477"/>
+<area shape="poly" id="edge11_Node000001_Node000011" title=" " alt="" coords="60,255,69,291,86,341,113,393,131,417,151,439,157,443,153,447,148,443,127,421,109,396,81,343,64,293,55,257"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="254,118,331,128,330,133,254,123"/>
+<area shape="rect" id="Node000012" href="$usuarios_8cpp.html#a0da9116d77aaf54242ea5b3c063c23a5" title=" " alt="" coords="371,452,476,477"/>
+<area shape="poly" id="edge12_Node000011_Node000012" title=" " alt="" coords="288,462,357,462,357,467,288,467"/>
+</map>
