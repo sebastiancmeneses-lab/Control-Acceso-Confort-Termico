@@ -1,0 +1,24 @@
+# Uso: desde la raiz del repositorio ejecutar  doxygen docs/Doxyfile
+# Salida: docs/html/index.html
+PROJECT_NAME           = "Control de acceso y confort termico"
+PROJECT_BRIEF          = "Arduino Mega 2560 - RFID, clave, PMV y ventilacion"
+INPUT                  = firmware/acceso_confort
+FILE_PATTERNS          = *.h *.cpp *.ino
+EXTENSION_MAPPING      = ino=C++
+EXCLUDE                = firmware/acceso_confort/StateMachineLib.h \
+                         firmware/acceso_confort/StateMachineLib.cpp
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Spanish
+EXTRACT_ALL            = NO
+EXTRACT_STATIC         = YES
+EXTRACT_PRIVATE        = YES
+WARN_IF_UNDOCUMENTED   = YES
+WARN_LOGFILE           = docs/advertencias.txt
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+SOURCE_BROWSER         = YES
+HAVE_DOT               = YES
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+INCLUDE_GRAPH          = YES
+DOT_IMAGE_FORMAT       = svg
