@@ -1,0 +1,6 @@
+{
+  "name": "Ventilador",
+  "author": "Proyecto ARQ",
+  "pins": ["MAS", "GND", "", ""],
+  "display": { "width": 64, "height": 64 }
+}
