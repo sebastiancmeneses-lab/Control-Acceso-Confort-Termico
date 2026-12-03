@@ -27,6 +27,8 @@ AsyncTaskLib, Keypad, MFRC522, DHT sensor library (con Adafruit Unified Sensor).
 ## Documentación
 La documentación Doxygen ya está generada en `docs/html/index.html`. Para regenerarla: `doxygen docs/Doxyfile` desde la raíz.
 
+El video del funcionamiento del montaje físico está en `docs/video/demo_funcionamiento.mp4`.
+
 ## Estado de las pruebas
 El informe lista las pruebas hechas en el montaje físico y las que siguen pendientes. Las claves iniciales de prueba son 1234, 2345 y 3456.
 
