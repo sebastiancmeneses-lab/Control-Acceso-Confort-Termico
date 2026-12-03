@@ -9,12 +9,51 @@
  *
  * @dot
  * digraph FSM {
- *   HORA -> ENROLAR; HORA -> IDLE; ENROLAR -> IDLE;
- *   IDLE -> PIN; IDLE -> OPEN [label="salida"]; IDLE -> ERR; IDLE -> BLOQUEO;
- *   PIN -> OPEN; PIN -> PIN_NUEVO; PIN -> ERR; PIN -> BLOQUEO; PIN -> IDLE;
- *   PIN_NUEVO -> OPEN; PIN_NUEVO -> IDLE;
- *   OPEN -> IDLE; OPEN -> ADMIN; OPEN -> ALARMA; ADMIN -> IDLE;
- *   ERR -> IDLE; BLOQUEO -> IDLE; ALARMA -> IDLE; IDLE -> ALARMA [label="intrusion"];
+ *   rankdir=TB; compound=true; newrank=true;
+ *   nodesep=0.45; ranksep=0.55; splines=true; pad=0.3;
+ *   graph [fontname="DejaVu Sans", fontsize=13, labeljust=l, labelloc=b,
+ *     label=<<table border="1" cellborder="0" cellspacing="0" cellpadding="5" color="#888888" bgcolor="#fafafa">
+ *       <tr><td align="left"><b>Regreso automático a IDLE (evento EV_FIN)</b></td></tr>
+ *       <tr><td align="left">ERR: 2,5 s  |  BLOQUEO: 30 s  |  PIN: 15 s o D  |  PIN_NUEVO: 30 s o D  |  OPEN: 8 s  |  ADMIN: 20 s o D</td></tr>
+ *       <tr><td align="left"><font color="#b22222">Desde cualquier estado dentro del recuadro rojo, la puerta abierta sin autorización lleva a ALARMA.</font></td></tr>
+ *     </table>>];
+ *   node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=14, fillcolor="#ffffff", color="#444444", penwidth=1.4, margin="0.18,0.10"];
+ *   edge [fontname="DejaVu Sans", fontsize=12, color="#555555", arrowsize=0.8];
+ *
+ *   inicio [shape=circle, label="", width=0.2, style=filled, fillcolor="#444444"];
+ *   HORA    [label=<<b>HORA</b><br/><font point-size="11">pide la hora</font>>];
+ *   ENROLAR [label=<<b>ENROLAR</b><br/><font point-size="11">registra tarjetas</font>>];
+ *
+ *   subgraph cluster_v {
+ *     label="Con la puerta vigilada (Hall)"; style="dashed,rounded"; color="#b22222"; fontcolor="#b22222";
+ *     IDLE      [label=<<b>IDLE</b><br/><font point-size="11">reposo</font>>, fillcolor="#fff3b0", penwidth=2];
+ *     PIN       [label=<<b>PIN</b><br/><font point-size="11">clave, 15 s</font>>];
+ *     PIN_NUEVO [label=<<b>PIN_NUEVO</b><br/><font point-size="11">clave nueva, 30 s</font>>];
+ *     OPEN      [label=<<b>OPEN</b><br/><font point-size="11">LED verde, 8 s</font>>, fillcolor="#c9efc9"];
+ *     ADMIN     [label=<<b>ADMIN</b><br/><font point-size="11">menú del gerente, 20 s</font>>, fillcolor="#e1d4f5"];
+ *     ERR       [label=<<b>ERR</b><br/><font point-size="11">denegado, 2,5 s</font>>, fillcolor="#f8d0d0"];
+ *     BLOQUEO   [label=<<b>BLOQUEO</b><br/><font point-size="11">3 fallos, 30 s</font>>, fillcolor="#f8d0d0"];
+ *   }
+ *   ALARMA [label=<<b>ALARMA</b><br/><font point-size="11">intrusión, mínimo 15 s</font>>, fillcolor="#f4a6a6", color="#b22222", penwidth=2];
+ *
+ *   inicio -> HORA;
+ *   HORA -> IDLE [label="hora ingresada"];
+ *   IDLE -> ENROLAR [label="faltan tarjetas", constraint=false];
+ *   ENROLAR -> IDLE [label="registro terminado"];
+ *   IDLE -> PIN [label="tarjeta válida"];
+ *   PIN -> PIN_NUEVO [label="4.º uso"];
+ *   PIN -> OPEN [label="clave correcta"];
+ *   PIN_NUEVO -> OPEN [label="clave nueva válida"];
+ *   IDLE -> OPEN [label="salida (B + tarjeta)"];
+ *   OPEN -> ADMIN [label="tecla A (gerente)"];
+ *   IDLE -> ERR [label=<tarjeta inactiva o<br/>fuera de horario>];
+ *   PIN -> ERR [label="clave errada"];
+ *   IDLE -> BLOQUEO [label="3.er fallo"];
+ *   PIN -> BLOQUEO [label="3.er intento"];
+ *
+ *
+ *   OPEN -> ALARMA [ltail=cluster_v, label=<puerta abierta<br/>sin autorización>, color="#b22222", fontcolor="#b22222", style=dashed, penwidth=1.6];
+ *   ALARMA -> IDLE [label=<puerta cerrada<br/>y 15 s>, color="#b22222", fontcolor="#b22222", constraint=false];
  * }
  * @enddot
  */
